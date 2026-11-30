@@ -1,0 +1,11 @@
+{
+ "format": 1,
+ "id": "metiers.elevage.poulet-chair.m01.l02",
+ "titre": "Combien de bandes par an ?",
+ "categorie": "metiers",
+ "domaine": "elevage",
+ "parcours": "poulet-chair",
+ "module": 1,
+ "ordre": 2,
+ "statut": "publiee"
+}
