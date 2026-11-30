@@ -1,0 +1,546 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-01-quiz",
+ "pour_scene": "poulet-chair-scene-01",
+ "segments": [
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce qu'une bande, dans un élevage de poulets ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Dans un élevage, que veut dire le mot bande ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Tu as pensé à une race. Mais une race, c'est le type de poulet, par exemple le poulet de chair. La bande, elle, c'est un groupe de poulets.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Tu as pensé au bâtiment. C'est logique, car la bande vit dans un bâtiment. Mais le mot bande désigne les poulets eux-mêmes, pas l'endroit où ils vivent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Regarde une classe d'école. Les élèves arrivent le même jour, apprennent ensemble, et terminent l'année ensemble. Personne ne dirait que la classe, c'est le bâtiment. La classe, ce sont les élèves. Une bande, c'est pareil : ce sont les poulets élevés ensemble, du premier jour jusqu'à la vente.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Imagine un éleveur à Koudougou. Lundi matin, il reçoit cinq cents poussins. Il les nourrit ensemble, les surveille ensemble, et six semaines plus tard, il les vend ensemble. Ces cinq cents poulets, c'est sa bande. Quand ils partent, il nettoie, puis il accueille une nouvelle bande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Pense à une équipe de football. Les joueurs entrent sur le terrain ensemble, et ils sortent ensemble à la fin du match. Une bande de poulets fonctionne comme cette équipe : ils entrent ensemble dans l'élevage, et ils en sortent ensemble. Donc, une bande, c'est un groupe.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pourquoi choisit-on une souche de poulet de chair ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Quelle qualité recherche-t-on dans une souche de poulet de chair ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Tu as pensé aux œufs. Mais les poules qui pondent beaucoup sont d'un autre type : on les appelle les pondeuses. Le poulet de chair, lui, est choisi pour sa viande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Tu as pensé à une longue vie. En fait, c'est presque l'inverse : on veut un poulet qui grandit si vite qu'il est prêt en quelques semaines.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Pense au maïs. Un paysan peut semer une variété qui pousse vite, ou une autre qui met beaucoup plus de temps. S'il veut récolter tôt, il choisit la variété rapide. L'éleveur fait exactement le même choix : il prend la souche qui grandit vite. C'est ça, le poulet de chair.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Compare deux poulets du même âge. Le poulet de chair est déjà gros, et prêt pour la vente vers six semaines. Le poulet local, au même âge, est encore petit : il lui faut plusieurs mois. Cette différence ne vient pas de la chance. Elle vient de la souche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Retiens une idée simple : on ne choisit pas une souche au hasard. On la choisit pour ce qu'elle sait bien faire. La pondeuse sait bien pondre. Le poulet de chair, lui, sait bien grandir, et vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Vers quel âge vend-on souvent un poulet de chair ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Au bout de combien de temps un poulet de chair est-il souvent vendu ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Six mois, c'est plutôt le temps d'un poulet local. Le poulet de chair, lui, va beaucoup plus vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Un an, c'est beaucoup trop long pour un poulet de chair. À cet âge, il aurait été vendu depuis longtemps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Comptons ensemble. Une semaine, c'est sept jours. Six semaines, c'est quarante-deux jours, à peu près un mois et demi. En un mois et demi, le petit poussin d'un jour devient un poulet prêt à être vendu. C'est très rapide, et c'est tout l'intérêt du poulet de chair.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Prends un calendrier. Si tes poussins arrivent au début du mois de janvier, tu pourras les vendre vers la mi-février. Pas en juin, pas l'année suivante : seulement six semaines plus tard.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Rappelle-toi la flèche du tableau : jour un, environ six semaines, puis la vente. Trois étapes, et c'est tout. Le chemin est court, et c'est ce qui fait la force du poulet de chair.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que veut dire : environ six semaines ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Quand on dit environ six semaines, qu'est-ce que cela signifie ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Tu as fait le calcul : six fois sept, quarante-deux. Bien vu ! Mais le mot environ change tout : ce n'est pas un nombre exact.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Six mois, c'est beaucoup trop long. Environ six semaines veut dire autour de six semaines, pas six mois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Quand on te dit que le marché est à environ dix minutes de marche, tu peux arriver en huit minutes, ou en douze. Personne ne compte les secondes. Environ six semaines, c'est pareil : c'est un repère pour s'organiser, pas une règle fixe.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Dans la réalité, tout dépend de l'élevage. Avec une bonne alimentation, certains poulets sont prêts en cinq semaines. Quand il fait très chaud, ils mangent moins, et grandissent un peu moins vite : il faut parfois sept semaines. Six semaines reste le repère, au milieu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Retiens le petit signe du tableau, celui qui ressemble à deux vagues. Il veut dire environ. Chaque fois que tu le vois, pense : à peu près, pas exactement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  }
+ ],
+ "quiz": {
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'une bande, dans un élevage de poulets ?",
+     "Dans un élevage, que veut dire le mot bande ?"
+    ],
+    "bonne": "Un groupe de poulets élevés ensemble",
+    "fausses": [
+     "Une race de poulet",
+     "Le bâtiment de l'élevage"
+    ],
+    "refutations": {
+     "Une race de poulet": "q1-n1",
+     "Le bâtiment de l'élevage": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Bande = les poulets, pas le bâtiment",
+     "Même arrivée, même élevage, même vente",
+     "Une bande = une équipe"
+    ],
+    "pourquoi": "Une bande, c'est un groupe de poulets élevés ensemble, du début jusqu'à la vente.",
+    "figures": [
+     {
+      "type": "groupe",
+      "n": 10,
+      "label": "10 poulets ensemble = 1 bande"
+     },
+     {
+      "type": "groupe",
+      "n": 12,
+      "label": "500 poussins le même jour = 1 bande"
+     },
+     {
+      "type": "groupe",
+      "n": 8,
+      "label": "une équipe = une bande"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi choisit-on une souche de poulet de chair ?",
+     "Quelle qualité recherche-t-on dans une souche de poulet de chair ?"
+    ],
+    "bonne": "Elle grandit vite",
+    "fausses": [
+     "Elle pond beaucoup d'œufs",
+     "Elle vit très longtemps"
+    ],
+    "refutations": {
+     "Elle pond beaucoup d'œufs": "q2-n1",
+     "Elle vit très longtemps": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "On choisit la souche qui grandit vite",
+     "Poulet de chair : prêt vers 6 semaines",
+     "Chaque souche a son talent : le poulet de chair grandit vite"
+    ],
+    "pourquoi": "On choisit la souche de poulet de chair parce qu'elle grandit vite.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "souche rapide",
+        "taille": 1.0
+       },
+       {
+        "label": "souche lente",
+        "taille": 0.45
+       }
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "poulet de chair",
+        "taille": 1.0
+       },
+       {
+        "label": "poulet local",
+        "taille": 0.5
+       }
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pondeuse : œufs",
+        "taille": 0.6
+       },
+       {
+        "label": "chair : grandit vite",
+        "taille": 1.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Vers quel âge vend-on souvent un poulet de chair ?",
+     "Au bout de combien de temps un poulet de chair est-il souvent vendu ?"
+    ],
+    "bonne": "Vers six semaines",
+    "fausses": [
+     "Vers six mois",
+     "Vers un an"
+    ],
+    "refutations": {
+     "Vers six mois": "q3-n1",
+     "Vers un an": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "6 semaines = 42 jours ≈ 1 mois et demi",
+     "Arrivée début janvier → vente mi-février",
+     "Jour 1 → ≈ 6 semaines → vente"
+    ],
+    "pourquoi": "Grâce à sa croissance rapide, le poulet de chair est souvent vendu vers six semaines.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Jour 1",
+       "42 jours",
+       "Vente"
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Début janvier",
+       "Mi-février",
+       "Vente"
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Jour 1",
+       "≈ 6 semaines",
+       "Vente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que veut dire : environ six semaines ?",
+     "Quand on dit environ six semaines, qu'est-ce que cela signifie ?"
+    ],
+    "bonne": "C'est un repère, pas une règle fixe",
+    "fausses": [
+     "Exactement quarante-deux jours",
+     "Au moins six mois"
+    ],
+    "refutations": {
+     "Exactement quarante-deux jours": "q4-n1",
+     "Au moins six mois": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Environ = un repère, pas une règle",
+     "Entre 5 et 7 semaines selon l'élevage",
+     "≈ veut dire environ : à peu près, pas exactement"
+    ],
+    "pourquoi": "« Environ » veut dire que six semaines est un repère, pas une durée fixe.",
+    "figures": [
+     {
+      "type": "intervalle",
+      "min": "8 min",
+      "centre": "10 min",
+      "max": "12 min",
+      "label": "environ 10 minutes"
+     },
+     {
+      "type": "intervalle",
+      "min": "5 sem.",
+      "centre": "6 sem.",
+      "max": "7 sem.",
+      "label": "environ 6 semaines"
+     },
+     {
+      "type": "symbole",
+      "label": "≈ = environ"
+     }
+    ]
+   }
+  ],
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "questions_par_quiz": 3,
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ]
+ }
+}
