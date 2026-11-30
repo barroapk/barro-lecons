@@ -82,7 +82,7 @@
      "ancre": {
       "mot": "sortent"
      },
-     "texte": "= même âge, même entrée, même sortie",
+     "texte": "= même âge, ensemble",
      "style": "explication",
      "animation": "ecriture_manuscrite"
     }
@@ -305,7 +305,7 @@
      "ancre": {
       "mot": "toi"
      },
-     "texte": "À faire : 2 vendeurs de poussins, 2 d'aliment",
+     "texte": "À faire : noter 4 vendeurs",
      "style": "note",
      "animation": "ecriture_manuscrite"
     },
@@ -317,7 +317,7 @@
       "mot": "prochaine",
       "n": 2
      },
-     "texte": "Prochaine leçon : aménager son poulailler",
+     "texte": "Suite : le poulailler",
      "style": "note",
      "animation": "ecriture_manuscrite"
     }
