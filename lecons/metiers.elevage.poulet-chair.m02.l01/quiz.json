@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-07-quiz",
+ "pour_scene": "poulet-chair-scene-07",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Jusqu'à quel âge donne-t-on l'aliment de démarrage ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "L'aliment de démarrage se donne jusqu'à quel âge ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Trois jours, c'est trop court : les poussins ont encore besoin de cet aliment très riche jusqu'à environ dix jours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Trente jours, c'est bien trop long : à cet âge, le poulet mange déjà l'aliment de finition.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Retiens les trois étapes : démarrage de zéro à dix jours, croissance de dix à vingt-deux jours, finition jusqu'à la vente.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Pense à un enfant : un bébé ne mange pas comme un adolescent. Le poussin, c'est pareil : chaque âge a son aliment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "L'étiquette du sac te le dit toujours : démarrage, croissance ou finition. Lis-la avant de servir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Comment faut-il changer d'aliment ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Pour passer d'un aliment à l'autre, que faut-il faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Changer d'un coup dérange le ventre des poulets : ils mangent moins pendant quelques jours. On mélange petit à petit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Jamais : un poulet sans aliment perd du poids. On passe d'un aliment à l'autre en mélangeant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Pense à un changement de plat : on goûte d'abord un peu, puis on s'habitue. Le poulet a besoin du même temps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Par exemple : un jour trois quarts d'ancien et un quart de nouveau, puis moitié-moitié, puis tout nouveau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Un changement doux, c'est un poulet qui continue de bien manger et de bien grandir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Où ranger l'aliment ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Comment bien garder tes sacs d'aliment ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Le soleil chauffe l'aliment et l'abîme. On le garde au sec et à l'ombre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Par terre, l'humidité monte dans les sacs et l'aliment moisit. Les rats y ont aussi accès.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Une palette garde les sacs loin du sol : l'humidité ne monte pas, et l'aliment ne moisit pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Un aliment moisi rend les poulets malades. S'il sent mauvais ou s'il a des taches, on ne le donne pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Les rats mangent l'aliment et salissent les sacs. Range dans un endroit fermé, à l'abri.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Dans la formule d'aliment, combien de sel au maximum pour cent kilos ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Pour cent kilos d'aliment, quelle quantité de sel ne faut-il pas dépasser ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Cinq kilos de sel, c'est vingt fois trop : ce serait dangereux pour les poulets. Le maximum, c'est un quart de kilo.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Si, il y a une limite : trop de sel est dangereux pour les poulets. Jamais plus d'un quart de kilo pour cent kilos.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Dans la formule, la ligne de cinq kilos regroupe le C M V, le sel et les coquillages. Le sel n'en est qu'une toute petite partie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Un quart de kilo, c'est deux cent cinquante grammes. Pèse-le à part, avec soin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "En cas de doute, demande à un technicien d'élevage de vérifier ta formule avant de la donner à tes poulets.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Jusqu'à quel âge donne-t-on l'aliment de démarrage ?",
+     "L'aliment de démarrage se donne jusqu'à quel âge ?"
+    ],
+    "bonne": "Environ 10 jours",
+    "fausses": [
+     "3 jours",
+     "30 jours"
+    ],
+    "refutations": {
+     "3 jours": "q1-n1",
+     "30 jours": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Démarrage : 0 à 10 jours",
+     "Croissance : 10 à 22 jours",
+     "Finition : 22 jours à la vente"
+    ],
+    "pourquoi": "L'aliment de démarrage se donne de zéro à environ dix jours, puis vient l'aliment de croissance.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Démarrage 0-10 j",
+       "Croissance 10-22 j",
+       "Finition"
+      ]
+     },
+     {
+      "type": "intervalle",
+      "min": "8 j",
+      "centre": "10 j",
+      "max": "12 j",
+      "label": "environ 10 jours"
+     },
+     {
+      "type": "symbole",
+      "label": "chaque âge, son aliment"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Comment faut-il changer d'aliment ?",
+     "Pour passer d'un aliment à l'autre, que faut-il faire ?"
+    ],
+    "bonne": "En mélangeant pendant quelques jours",
+    "fausses": [
+     "D'un coup",
+     "En arrêtant de nourrir un jour"
+    ],
+    "refutations": {
+     "D'un coup": "q2-n1",
+     "En arrêtant de nourrir un jour": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Mélanger l'ancien et le nouveau",
+     "Quelques jours de passage",
+     "Jamais d'un coup"
+    ],
+    "pourquoi": "On change d'aliment en mélangeant l'ancien et le nouveau pendant quelques jours.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Ancien",
+       "Moitié-moitié",
+       "Nouveau"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "changement doux",
+        "taille": 1.0
+       },
+       {
+        "label": "d'un coup",
+        "taille": 0.5
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "petit à petit"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Où ranger l'aliment ?",
+     "Comment bien garder tes sacs d'aliment ?"
+    ],
+    "bonne": "Au sec, sur des palettes",
+    "fausses": [
+     "Au soleil",
+     "Par terre dehors"
+    ],
+    "refutations": {
+     "Au soleil": "q3-n1",
+     "Par terre dehors": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Au sec, sur palettes",
+     "À l'abri des rats",
+     "Aliment moisi : jamais"
+    ],
+    "pourquoi": "L'aliment se range au sec, sur des palettes, à l'abri des rats et du soleil.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "sur palette",
+        "taille": 1.0
+       },
+       {
+        "label": "par terre",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "sec = sain"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Sacs",
+       "Palettes",
+       "Loin du sol"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Dans la formule d'aliment, combien de sel au maximum pour cent kilos ?",
+     "Pour cent kilos d'aliment, quelle quantité de sel ne faut-il pas dépasser ?"
+    ],
+    "bonne": "Un quart de kilo (250 g)",
+    "fausses": [
+     "5 kilos",
+     "Pas de limite"
+    ],
+    "refutations": {
+     "5 kilos": "q4-n1",
+     "Pas de limite": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Sel : 250 g maximum pour 100 kg",
+     "Peser le sel à part",
+     "Faire vérifier sa formule"
+    ],
+    "pourquoi": "Pour cent kilos d'aliment, on ne met jamais plus d'un quart de kilo de sel.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "100 kg → 250 g de sel"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "5 kg CMV + sel + coquille",
+        "taille": 1.0
+       },
+       {
+        "label": "dont sel",
+        "taille": 0.1
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Peser",
+       "Mélanger",
+       "Vérifier"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

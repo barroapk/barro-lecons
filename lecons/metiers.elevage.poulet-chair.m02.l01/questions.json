@@ -1,0 +1,208 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-07-questions",
+ "pour_scene": "poulet-chair-scene-07",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Parce que le poulet change vite. Jeune, il construit ses muscles et a besoin de beaucoup de protéines. Plus grand, il a surtout besoin d'énergie pour prendre du poids.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Un aliment adapté à l'âge, c'est un poulet qui grandit mieux, et de l'argent bien dépensé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Le maïs et le son se trouvent au marché. Le tourteau, la farine de poisson et le C M V se trouvent chez les vendeurs d'aliments pour animaux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Compare les prix, et vérifie toujours que rien n'est moisi ni humide avant d'acheter.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Parce qu'un changement brusque dérange le ventre des poulets. On l'ajoute progressivement, sur quelques jours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Choisis aussi une farine de poisson bien sèche, qui ne sent pas le pourri.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r1",
+   "texte": "Souvent, quand on trouve les ingrédients près de chez soi. Mais cela demande du temps, une balance, et beaucoup de soin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r2",
+   "texte": "Fais le calcul avec tes prix locaux. Le module trois t'apprendra à calculer tes coûts.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Pourquoi trois aliments différents ?",
+   "titre": "Trois aliments ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Chaque âge a ses besoins",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Jeune : protéines",
+       "Grand : énergie",
+       "Vente"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Aliment adapté = argent bien dépensé",
+     "figure": {
+      "type": "symbole",
+      "label": "bon aliment, bon âge"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Où trouver ces ingrédients ?",
+   "titre": "Les ingrédients ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Marché et vendeurs d'aliments",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Marché",
+       "Vendeur d'aliments",
+       "Ta ferme"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Rien de moisi ni d'humide",
+     "figure": {
+      "type": "symbole",
+      "label": "vérifier avant d'acheter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Pourquoi la farine de poisson petit à petit ?",
+   "titre": "Petit à petit ?",
+   "a_partir_de": "v13",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Ajouter progressivement",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Un peu",
+       "Un peu plus",
+       "Dose complète"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Farine de poisson sèche et saine",
+     "figure": {
+      "type": "symbole",
+      "label": "sec, sans odeur forte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "texte": "Fabriquer coûte-t-il moins cher ?",
+   "titre": "Moins cher ?",
+   "a_partir_de": "v14",
+   "reponses": [
+    {
+     "id": "qd-r1",
+     "retenir": "Moins cher, mais demande du soin",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "ingrédients proches",
+        "taille": 1.0
+       },
+       {
+        "label": "ingrédients lointains",
+        "taille": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "id": "qd-r2",
+     "retenir": "Calculer avec ses prix",
+     "figure": {
+      "type": "symbole",
+      "label": "bientôt : module 3"
+     }
+    }
+   ]
+  }
+ ]
+}

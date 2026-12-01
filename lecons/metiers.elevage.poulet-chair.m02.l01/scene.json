@@ -1,0 +1,420 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-07",
+ "titre": "Les 3 aliments : démarrage, croissance, finition",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Un poulet ne mange pas la même chose à cinq jours et à trente jours. Aujourd'hui, nous allons découvrir les trois aliments du poulet de chair.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LES 3 ALIMENTS",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le premier, tu le connais déjà : l'aliment de démarrage, de zéro à dix jours.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "a1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "premier"
+     },
+     "texte": "1. DÉMARRAGE : 0 à 10 j",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Le deuxième, c'est l'aliment de croissance, celui qui fait grandir les poulets, de dix à vingt-deux jours.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "a2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "grandir"
+     },
+     "texte": "2. CROISSANCE : 10 à 22 j",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "aliment de croissance"
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Le troisième, c'est l'aliment de finition, le dernier avant la vente, de vingt-deux jours jusqu'à la vente.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "a3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "troisième"
+     },
+     "texte": "3. FINITION : 22 j → vente",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "aliment de finition"
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Chaque aliment est fait pour l'âge du poulet. Jeune, il a besoin de beaucoup de protéines, ce qui fait pousser les muscles. Plus grand, il a surtout besoin d'énergie.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "d-jeune",
+     "zone": "bas",
+     "ancre": {
+      "mot": "muscles"
+     },
+     "texte": "jeune : plus de protéines",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-grand",
+     "zone": "bas",
+     "ancre": {
+      "mot": "grand"
+     },
+     "texte": "plus grand : plus d'énergie",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "proteines"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Pour changer d'aliment, ne change jamais d'un coup. Mélange l'ancien et le nouveau pendant quelques jours.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-changer",
+     "zone": "droite",
+     "ancre": {
+      "mot": "changer"
+     },
+     "texte": "CHANGER D'ALIMENT",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-changer",
+     "zone": "droite",
+     "ancre": {
+      "mot": "jours"
+     },
+     "texte": "ancien + nouveau, quelques jours",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Range ton aliment au sec, sur des palettes, ces plateaux de bois qui le gardent loin du sol, et à l'abri des rats. Un aliment moisi rend les poulets malades.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-range",
+     "zone": "bas",
+     "ancre": {
+      "mot": "rats"
+     },
+     "texte": "au sec, sur palettes, sans rats",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-moisi",
+     "zone": "bas",
+     "ancre": {
+      "mot": "moisi"
+     },
+     "texte": "aliment moisi = danger",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "palette"
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Maintenant, un atelier : fabriquer soi-même son aliment. Voici un exemple de formule pour cent kilos, publiée par le réseau des chambres d'agriculture du Niger.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "atelier-aliment-1",
+     "ancre": {
+      "mot": "atelier"
+     },
+     "media": "img:recit:elevage:atelier-aliment-1",
+     "dessin": "dessin:recit:elevage:atelier-aliment-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Deux mots d'abord. Le tourteau, c'est ce qui reste des graines de soja ou d'arachide après en avoir tiré l'huile. Le son de blé, c'est l'enveloppe des grains de blé.",
+   "commandes": [],
+   "definit": [
+    "tourteau",
+    "son de ble"
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Pèse cinquante kilos de maïs écrasé, vingt-cinq kilos de tourteau, dix kilos de son de blé et huit kilos de farine de poisson.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "atelier-aliment-2",
+     "ancre": {
+      "mot": "pèse"
+     },
+     "media": "img:recit:elevage:atelier-aliment-2",
+     "dessin": "dessin:recit:elevage:atelier-aliment-2"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Ajoute deux kilos d'huile, et cinq kilos de C M V, une poudre de vitamines et de minéraux, avec le sel et les coquillages écrasés. Jamais plus d'un quart de kilo de sel pour cent kilos.",
+   "commandes": [],
+   "definit": [
+    "cmv"
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Mélange tout sur une bâche propre, jusqu'à ce que la couleur soit partout la même. Puis range l'aliment dans des sacs propres, au sec.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "atelier-aliment-3",
+     "ancre": {
+      "mot": "mélange"
+     },
+     "media": "img:recit:elevage:atelier-aliment-3",
+     "dessin": "dessin:recit:elevage:atelier-aliment-3"
+    }
+   ]
+  },
+  {
+   "id": "v13",
+   "texte": "Retiens trois règles de sécurité : des ingrédients jamais moisis, la farine de poisson ajoutée petit à petit, et ta formule vérifiée par un technicien d'élevage.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "s1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "moisis"
+     },
+     "texte": "jamais moisi",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "petit",
+      "n": 2
+     },
+     "texte": "poisson : petit à petit",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "technicien"
+     },
+     "texte": "formule vérifiée par un technicien",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v14",
+   "texte": "Voici la formule au tableau. Pour débuter, le plus prudent est d'acheter l'aliment de démarrage tout prêt, car les poussins sont fragiles, et de fabriquer toi-même la croissance et la finition.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "s1"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "s2"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "s3"
+    },
+    {
+     "type": "board.write",
+     "id": "f1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "formule"
+     },
+     "texte": "50 kg maïs écrasé",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tableau"
+     },
+     "texte": "25 kg tourteau",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "débuter"
+     },
+     "texte": "10 kg son de blé",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "prudent"
+     },
+     "texte": "8 kg farine de poisson",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f5",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tout"
+     },
+     "texte": "2 kg huile",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f6",
+     "zone": "droite",
+     "ancre": {
+      "mot": "fragiles"
+     },
+     "texte": "5 kg CMV + sel + coquille",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f-total",
+     "zone": "bas",
+     "ancre": {
+      "mot": "finition"
+     },
+     "texte": "= 100 kg · sel : 250 g maximum",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v15",
+   "texte": "Avant la prochaine leçon, lis l'étiquette de tes sacs : elle dit si c'est du démarrage, de la croissance ou de la finition. Dans la prochaine leçon, nous verrons l'eau, la base de tout.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : l'eau",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

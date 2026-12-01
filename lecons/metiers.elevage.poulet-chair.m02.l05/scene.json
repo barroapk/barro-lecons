@@ -1,0 +1,257 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-11",
+ "titre": "Tenir son cahier d'élevage",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Un éleveur qui écrit tout sait pourquoi il gagne ou perd de l'argent. Aujourd'hui, le cahier d'élevage : un cahier où l'on note, chaque jour, la vie de sa bande.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LE CAHIER D'ÉLEVAGE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "cahier d'elevage"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Chaque jour, note cinq choses : les morts, l'aliment donné, l'eau bue, la température, et tes remarques.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-jour",
+     "zone": "droite",
+     "ancre": {
+      "mot": "jour"
+     },
+     "texte": "CHAQUE JOUR",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "j1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "donné"
+     },
+     "texte": "morts · aliment · eau",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "j2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "remarques"
+     },
+     "texte": "température · remarques",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Chaque semaine, note le poids moyen de tes dix poulets.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-semaine",
+     "zone": "droite",
+     "ancre": {
+      "mot": "semaine"
+     },
+     "texte": "CHAQUE SEMAINE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "moyen"
+     },
+     "texte": "le poids moyen",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Et chaque dépense, même petite, avec sa date : aliment, vaccins, transport, litière.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-depense",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dépense"
+     },
+     "texte": "CHAQUE DÉPENSE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "date"
+     },
+     "texte": "même petite, avec la date",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Regarde Awa. Chaque soir, elle prend cinq minutes pour remplir son cahier.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-12",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:elevage:awa-12",
+     "dessin": "dessin:recit:elevage:awa-12"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Un jour, elle voit que ses poulets boivent moins. Grâce à son cahier, elle comprend vite : l'eau était trop chaude. Elle déplace alors les abreuvoirs à l'ombre.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-13",
+     "ancre": {
+      "mot": "déplace"
+     },
+     "media": "img:recit:elevage:awa-13",
+     "dessin": "dessin:recit:elevage:awa-13"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Retiens : ce qui n'est pas écrit est vite oublié. Le cahier te montre ce qui marche, et ce qui coûte.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "c-ecrire",
+     "zone": "bas",
+     "ancre": {
+      "mot": "oublié"
+     },
+     "texte": "écrire = comprendre",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Pour commencer, fais un tableau simple : la date, l'âge des poulets, les morts, l'aliment en kilos, l'eau en litres, la température, et une case pour tes remarques.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "t1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "date"
+     },
+     "texte": "Date · Âge · Morts",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "t2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "litres"
+     },
+     "texte": "Aliment (kg) · Eau (L)",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "t3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "remarques"
+     },
+     "texte": "Température · Remarques",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Recopie ce tableau dans un cahier, et remplis ta première ligne dès ce soir. Bravo, le module deux est terminé ! Dans le prochain module, nous verrons la santé, les coûts et la vente.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "recopie"
+     },
+     "cible": "c-ecrire"
+    },
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochain"
+     },
+     "texte": "Suite : module 3",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

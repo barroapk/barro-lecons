@@ -1,0 +1,452 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-08-quiz",
+ "pour_scene": "poulet-chair-scene-08",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Un abreuvoir vide, qu'en penser ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Est-ce grave qu'un abreuvoir soit vide ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Non : les poulets boivent aussi le soir et la nuit. Un abreuvoir ne doit jamais être vide.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Au contraire : un poulet sans eau arrête de manger et souffre, surtout quand il fait chaud.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Pense à toi par une journée chaude sans eau : tu n'as plus envie de manger, tu te sens mal. Le poulet aussi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Vérifie les abreuvoirs plusieurs fois par jour, et remplis-les avant qu'ils soient vides.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "De l'eau propre et à volonté, c'est la première règle de l'éleveur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Quand il fait très chaud, comment boit le poulet ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Par forte chaleur, le poulet boit-il plus ou moins ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "C'est l'inverse : avec la chaleur, le poulet boit beaucoup plus, jusqu'à huit fois ce qu'il mange.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Non, la chaleur change tout : à trente-huit degrés, le poulet peut boire quatre fois plus qu'à vingt et un degrés.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Boire, c'est la façon du poulet de se rafraîchir. Plus il fait chaud, plus il boit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "À vingt et un degrés, deux fois ce qu'il mange ; à trente-huit degrés, jusqu'à huit fois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "En saison chaude, ajoute des abreuvoirs et remplis-les plus souvent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Tous les combien faut-il laver les abreuvoirs ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "À quelle fréquence nettoie-t-on les abreuvoirs ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Un mois, c'est beaucoup trop long : en un jour déjà, l'abreuvoir se salit et les microbes s'y installent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Un abreuvoir jamais lavé devient un nid à microbes. On le lave chaque jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Pense à ton propre verre : tu ne boirais pas dans un verre sale depuis un mois. Le poulet non plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Vide l'abreuvoir, frotte-le, rince-le, puis remplis-le d'eau propre. Cela prend quelques minutes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Un abreuvoir propre, c'est moins de maladies, et des poulets qui boivent avec plaisir.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Un abreuvoir vide, qu'en penser ?",
+     "Est-ce grave qu'un abreuvoir soit vide ?"
+    ],
+    "bonne": "À éviter toujours",
+    "fausses": [
+     "C'est normal le soir",
+     "C'est bon pour leur santé"
+    ],
+    "refutations": {
+     "C'est normal le soir": "q1-n1",
+     "C'est bon pour leur santé": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Abreuvoir jamais vide",
+     "Vérifier plusieurs fois par jour",
+     "Eau propre, à volonté"
+    ],
+    "pourquoi": "Un abreuvoir ne doit jamais être vide : l'eau propre doit être disponible jour et nuit.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "jamais vide"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Matin",
+       "Midi",
+       "Soir"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau à volonté",
+        "taille": 1.0
+       },
+       {
+        "label": "abreuvoir vide",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Quand il fait très chaud, comment boit le poulet ?",
+     "Par forte chaleur, le poulet boit-il plus ou moins ?"
+    ],
+    "bonne": "Beaucoup plus",
+    "fausses": [
+     "Moins",
+     "Pareil"
+    ],
+    "refutations": {
+     "Moins": "q2-n1",
+     "Pareil": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Chaleur = beaucoup plus d'eau",
+     "21 °C : 2 fois ; 38 °C : jusqu'à 8 fois",
+     "Plus d'abreuvoirs en saison chaude"
+    ],
+    "pourquoi": "Par forte chaleur, le poulet boit beaucoup plus, jusqu'à huit fois ce qu'il mange.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "38 °C : jusqu'à 8 fois",
+        "taille": 1.0
+       },
+       {
+        "label": "21 °C : 2 fois",
+        "taille": 0.25
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "chaud = boire plus"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Chaleur",
+       "Soif",
+       "Plus d'eau"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Tous les combien faut-il laver les abreuvoirs ?",
+     "À quelle fréquence nettoie-t-on les abreuvoirs ?"
+    ],
+    "bonne": "Chaque jour",
+    "fausses": [
+     "Chaque mois",
+     "Jamais"
+    ],
+    "refutations": {
+     "Chaque mois": "q3-n1",
+     "Jamais": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Laver chaque jour",
+     "Vider, frotter, rincer, remplir",
+     "Propre = moins de maladies"
+    ],
+    "pourquoi": "Les abreuvoirs se lavent chaque jour, pour éviter les microbes.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Vider",
+       "Frotter",
+       "Remplir"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "chaque jour"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "abreuvoir propre",
+        "taille": 1.0
+       },
+       {
+        "label": "abreuvoir sale",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

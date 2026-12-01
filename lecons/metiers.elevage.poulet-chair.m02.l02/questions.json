@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-08-questions",
+ "pour_scene": "poulet-chair-scene-08",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Mets les abreuvoirs à l'ombre, loin des tôles chaudes, et remplis-les le matin avec de l'eau fraîche. Par forte chaleur, change l'eau plus souvent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Une eau plus fraîche, les poulets la boivent plus volontiers : ils supportent mieux la chaleur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Note combien de litres tu verses le matin et combien il en reste le lendemain. La différence, c'est ce que tes poulets ont bu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Si un jour ils boivent beaucoup moins que d'habitude, regarde-les de près : ils sont peut-être malades.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Donne aux poulets une eau que tu boirais toi-même. Si elle est trouble, laisse-la reposer et prends l'eau claire du dessus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Pour traiter l'eau, demande conseil à ton vétérinaire ou à l'agent d'élevage.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Comment garder l'eau fraîche ?",
+   "titre": "L'eau fraîche ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Ombre et eau changée souvent",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Ombre",
+       "Eau fraîche",
+       "Changer souvent"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Eau fraîche = poulets en forme",
+     "figure": {
+      "type": "symbole",
+      "label": "frais = bu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Comment mesurer l'eau bue ?",
+   "titre": "Mesurer l'eau ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Versé moins restant = bu",
+     "figure": {
+      "type": "symbole",
+      "label": "versé − reste = bu"
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Moins boire peut être un signal",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Ils boivent moins",
+       "Observer",
+       "Agir"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si l'eau du puits est sale ?",
+   "titre": "L'eau du puits ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Une eau qu'on boirait soi-même",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau claire",
+        "taille": 1.0
+       },
+       {
+        "label": "eau trouble",
+        "taille": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Demander conseil pour traiter",
+     "figure": {
+      "type": "symbole",
+      "label": "conseil du vétérinaire"
+     }
+    }
+   ]
+  }
+ ]
+}

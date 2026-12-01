@@ -1,0 +1,173 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-11-questions",
+ "pour_scene": "poulet-chair-scene-11",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Tu peux faire des traits pour compter les morts, et demander à un proche de t'aider pour les chiffres. L'important, c'est de noter chaque jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Tu peux aussi faire une photo de tes sacs et de ton thermomètre : la date de la photo te sert de repère.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Parce que les petites dépenses s'additionnent vite : un peu de transport chaque semaine finit par faire une grosse somme.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Sans elles, tu crois gagner plus que tu ne gagnes vraiment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Les deux marchent. Le cahier ne tombe jamais en panne de batterie ; le téléphone fait les calculs pour toi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Choisis l'outil que tu utiliseras vraiment, chaque soir.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Je ne sais pas bien écrire, comment faire ?",
+   "titre": "Écrire ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Des traits et un peu d'aide",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Traits",
+       "Chiffres",
+       "Chaque jour"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Les photos peuvent aider",
+     "figure": {
+      "type": "symbole",
+      "label": "photo = repère"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Pourquoi noter les petites dépenses ?",
+   "titre": "Petites dépenses ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Les petites dépenses s'additionnent",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "toutes les dépenses",
+        "taille": 1.0
+       },
+       {
+        "label": "grosses seulement",
+        "taille": 0.7
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Tout noter pour un vrai résultat",
+     "figure": {
+      "type": "symbole",
+      "label": "vrai calcul"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Un cahier ou un téléphone ?",
+   "titre": "Cahier ou téléphone ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Cahier ou téléphone, l'important est de noter",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "cahier : toujours là",
+        "taille": 1.0
+       },
+       {
+        "label": "téléphone : calcule",
+        "taille": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "L'outil qu'on utilise vraiment",
+     "figure": {
+      "type": "symbole",
+      "label": "chaque soir"
+     }
+    }
+   ]
+  }
+ ]
+}
