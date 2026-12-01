@@ -51,7 +51,7 @@
   },
   {
    "id": "v2",
-   "texte": "La première semaine, il faut trente-deux à trente-cinq degrés, au bord de la source de chaleur.",
+   "texte": "La première semaine, il faut trente-deux à trente-cinq degrés, au bord de la source de chaleur. La source de chaleur, c'est ce qui chauffe les poussins, par exemple une lampe chauffante.",
    "commandes": [
     {
      "type": "board.write",
@@ -86,6 +86,9 @@
      "style": "explication",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "source de chaleur"
    ]
   },
   {

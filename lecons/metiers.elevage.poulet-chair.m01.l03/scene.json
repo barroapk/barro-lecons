@@ -23,7 +23,7 @@
  "segments": [
   {
    "id": "v1",
-   "texte": "Bonjour ! Aujourd'hui, nous allons aménager le poulailler. Un bon poulailler protège tes poulets du soleil, de la pluie et des prédateurs.",
+   "texte": "Bonjour ! Aujourd'hui, nous allons aménager le poulailler. Un bon poulailler protège tes poulets du soleil, de la pluie et des prédateurs, c'est-à-dire des animaux qui attaquent les poulets pour les manger.",
    "commandes": [
     {
      "type": "board.write",
@@ -58,11 +58,14 @@
      "style": "explication",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "predateur"
    ]
   },
   {
    "id": "v2",
-   "texte": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré.",
+   "texte": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré. Un mètre carré, c'est un carré d'un mètre de côté : à peu près un grand pas sur un grand pas.",
    "commandes": [
     {
      "type": "board.write",
@@ -86,6 +89,9 @@
      "style": "repere",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "metre carre"
    ]
   },
   {

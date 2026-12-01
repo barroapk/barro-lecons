@@ -73,6 +73,9 @@
      "style": "explication",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "souche"
    ]
   },
   {
@@ -265,6 +268,9 @@
      "style": "note",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "bande"
    ]
   }
  ],

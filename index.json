@@ -1,6 +1,6 @@
 {
  "format": 1,
- "maj": "2026-12-01T13:08:32.312189+00:00",
+ "maj": "2026-12-01T13:37:52.621737+00:00",
  "lecons": [
   {
    "id": "metiers.elevage.poulet-chair.m01.l01",
@@ -14,20 +14,6 @@
     "scene": "lecons/metiers.elevage.poulet-chair.m01.l01/scene.json",
     "quiz": "lecons/metiers.elevage.poulet-chair.m01.l01/quiz.json",
     "questions": "lecons/metiers.elevage.poulet-chair.m01.l01/questions.json"
-   }
-  },
-  {
-   "id": "metiers.elevage.poulet-chair.m01.l02",
-   "titre": "Combien de bandes par an ?",
-   "categorie": "metiers",
-   "domaine": "elevage",
-   "parcours": "poulet-chair",
-   "module": 1,
-   "ordre": 2,
-   "fichiers": {
-    "scene": "lecons/metiers.elevage.poulet-chair.m01.l02/scene.json",
-    "quiz": "lecons/metiers.elevage.poulet-chair.m01.l02/quiz.json",
-    "questions": "lecons/metiers.elevage.poulet-chair.m01.l02/questions.json"
    }
   },
   {

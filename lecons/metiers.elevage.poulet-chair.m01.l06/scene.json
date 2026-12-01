@@ -114,7 +114,7 @@
   },
   {
    "id": "v4",
-   "texte": "L'aliment de démarrage se donne en miettes. Les sept à dix premiers jours, pose-en aussi sur du papier au sol, en plus des mangeoires.",
+   "texte": "L'aliment de démarrage, c'est l'aliment spécial des tout premiers jours. Il se donne en miettes. Les sept à dix premiers jours, pose-en aussi un peu sur du papier, au sol.",
    "commandes": [
     {
      "type": "board.erase",
@@ -156,11 +156,14 @@
      "style": "repere",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "aliment de demarrage"
    ]
   },
   {
    "id": "v5",
-   "texte": "Pour cinquante poussins, il faut au moins un abreuvoir rond et une mangeoire. Mets-en deux de chaque : il y aura moins de bousculade.",
+   "texte": "Un abreuvoir, c'est le récipient où les poulets boivent ; une mangeoire, celui où ils mangent. Pour cinquante poussins, il en faut au moins un de chaque. Mets-en deux de chaque : il y aura moins de bousculade.",
    "commandes": [
     {
      "type": "board.write",
@@ -178,12 +181,17 @@
      "id": "r-50",
      "zone": "droite",
      "ancre": {
-      "mot": "chaque"
+      "mot": "chaque",
+      "n": 2
      },
      "texte": "2 abreuvoirs + 2 mangeoires",
      "style": "conclusion",
      "animation": "ecriture_manuscrite"
     }
+   ],
+   "definit": [
+    "abreuvoir",
+    "mangeoire"
    ]
   },
   {
