@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-05-quiz",
+ "pour_scene": "poulet-chair-scene-05",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Quelle température faut-il la première semaine ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "En première semaine, combien de degrés au bord de la source de chaleur ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Vingt à vingt-trois degrés, c'est bien trop froid pour un poussin d'un jour. C'est plutôt la chaleur de la cinquième semaine.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Quarante degrés, c'est beaucoup trop chaud : les poussins s'éloigneraient, le bec ouvert. On vise trente-deux à trente-cinq.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Un poussin d'un jour ne sait pas encore garder sa chaleur. Il lui faut trente-deux à trente-cinq degrés au bord de la source.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Ensuite, on baisse d'environ trois degrés par semaine : vingt-neuf à trente-deux la deuxième, vingt-six à vingt-neuf la troisième.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Mesure au bord de la source de chaleur, à la hauteur des poussins : c'est là qu'ils vivent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Les poussins sont serrés sous la lampe. Qu'est-ce que cela veut dire ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Tes poussins se collent tous sous la lampe. Que ressentent-ils ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Quand ils ont trop chaud, c'est l'inverse : ils s'éloignent de la lampe, le bec ouvert.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "La faim ne les rassemble pas sous la lampe. Serrés sous la chaleur, c'est le signe qu'ils ont froid.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Pense à une famille autour du feu par une nuit froide : tout le monde se rapproche de la chaleur. Les poussins font pareil.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Si tes poussins sont serrés sous la lampe, rapproche la source de chaleur ou augmente-la un peu, puis observe à nouveau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Souviens-toi des trois signes : serrés, froid ; loin, bec ouvert, trop chaud ; répartis, tout va bien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "À quoi sert le cercle de carton ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Pourquoi poser un cercle de carton autour des poussins ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Le cercle ne nourrit pas. Il protège des courants d'air et empêche les poussins de s'entasser dans les coins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Ce n'est pas une décoration : il protège les poussins des courants d'air et de l'entassement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Dans un coin, les poussins s'entassent les uns sur les autres, et certains peuvent s'étouffer. Un cercle n'a pas de coin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Le carton bloque aussi les courants d'air à la hauteur des poussins, là où ils en ont le plus besoin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Le cercle garde aussi les poussins près de la chaleur, de l'eau et de l'aliment pendant les premiers jours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "De combien baisse-t-on la température chaque semaine ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Après la première semaine, comment change la température ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Dix degrés d'un coup, c'est beaucoup trop : les poussins auraient froid. On baisse d'environ trois degrés par semaine.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "En grandissant, les poulets produisent leur propre chaleur. On baisse donc d'environ trois degrés chaque semaine.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Calculons : trente-cinq moins trois font trente-deux ; trente-deux moins trois font vingt-neuf. Semaine deux : vingt-neuf à trente-deux degrés.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "En grandissant, les poussins se couvrent de plumes et gardent mieux leur chaleur. Ils ont donc besoin de moins de chauffage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "En saison chaude, la chaleur du dehors suffit souvent dès la troisième semaine. Regarde toujours tes poussins pour décider.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Quelle température faut-il la première semaine ?",
+     "En première semaine, combien de degrés au bord de la source de chaleur ?"
+    ],
+    "bonne": "32 à 35 °C",
+    "fausses": [
+     "20 à 23 °C",
+     "40 à 45 °C"
+    ],
+    "refutations": {
+     "20 à 23 °C": "q1-n1",
+     "40 à 45 °C": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Semaine 1 : 32 à 35 °C",
+     "Puis − 3 °C par semaine",
+     "Mesurer au bord de la source"
+    ],
+    "pourquoi": "En première semaine, il faut trente-deux à trente-cinq degrés au bord de la source de chaleur.",
+    "figures": [
+     {
+      "type": "intervalle",
+      "min": "32 °C",
+      "centre": "33 °C",
+      "max": "35 °C",
+      "label": "semaine 1"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "S1 : 32-35 °C",
+       "S2 : 29-32 °C",
+       "S3 : 26-29 °C"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "− 3 °C chaque semaine"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Les poussins sont serrés sous la lampe. Qu'est-ce que cela veut dire ?",
+     "Tes poussins se collent tous sous la lampe. Que ressentent-ils ?"
+    ],
+    "bonne": "Ils ont froid",
+    "fausses": [
+     "Ils ont trop chaud",
+     "Ils ont faim"
+    ],
+    "refutations": {
+     "Ils ont trop chaud": "q2-n1",
+     "Ils ont faim": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Serrés sous la lampe = froid",
+     "Loin, bec ouvert = trop chaud",
+     "Répartis = bien"
+    ],
+    "pourquoi": "Des poussins serrés sous la lampe ont froid : il faut leur donner un peu plus de chaleur.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Serrés",
+       "Froid",
+       "Plus de chaleur"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "répartis : bien",
+        "taille": 1.0
+       },
+       {
+        "label": "serrés : froid",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "serrés = froid"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "À quoi sert le cercle de carton ?",
+     "Pourquoi poser un cercle de carton autour des poussins ?"
+    ],
+    "bonne": "Éviter courants d'air et entassement",
+    "fausses": [
+     "Nourrir les poussins",
+     "Décorer le poulailler"
+    ],
+    "refutations": {
+     "Nourrir les poussins": "q3-n1",
+     "Décorer le poulailler": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Pas de coins, pas d'entassement",
+     "Contre les courants d'air",
+     "Les poussins restent près de tout"
+    ],
+    "pourquoi": "Le cercle de carton évite les courants d'air et l'entassement dans les coins.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "cercle : pas de coin",
+        "taille": 1.0
+       },
+       {
+        "label": "coins : entassement",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "rond = sans coin"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Carton",
+       "Pas de vent",
+       "Poussins calmes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "De combien baisse-t-on la température chaque semaine ?",
+     "Après la première semaine, comment change la température ?"
+    ],
+    "bonne": "D'environ 3 °C par semaine",
+    "fausses": [
+     "De 10 °C par semaine",
+     "On ne baisse jamais"
+    ],
+    "refutations": {
+     "De 10 °C par semaine": "q4-n1",
+     "On ne baisse jamais": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "− 3 °C par semaine",
+     "Les plumes gardent la chaleur",
+     "Saison chaude : moins de chauffage"
+    ],
+    "pourquoi": "Après la première semaine, on baisse la température d'environ trois degrés par semaine.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "35 − 3 = 32"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "S1 : 32-35 °C",
+       "S2 : 29-32 °C",
+       "S3 : 26-29 °C"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "semaine 1",
+        "taille": 1.0
+       },
+       {
+        "label": "semaine 3",
+        "taille": 0.8
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

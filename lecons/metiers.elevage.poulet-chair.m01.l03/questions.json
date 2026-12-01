@@ -1,0 +1,225 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-03-questions",
+ "pour_scene": "poulet-chair-scene-03",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Alors tu mets moins de poulets. Multiplie ta surface par dix. Par exemple, avec trois mètres carrés, tu peux accueillir environ trente poulets.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Il vaut mieux une petite bande en bonne santé qu'une grosse bande entassée. Tu pourras agrandir plus tard, avec tes bénéfices.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Les poussins sont fragiles : ils ne savent pas encore bien garder leur chaleur. Un courant d'air direct les refroidit, et ils peuvent tomber malades.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Tu peux protéger le bas des parois, à la hauteur des poussins, avec une bâche ou du carton, tout en laissant l'air passer plus haut.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Choisis un grillage solide, aux mailles fines, et fixe-le bien en bas, pour qu'aucun animal ne passe par-dessous.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Vérifie ton grillage régulièrement. Un seul trou suffit pour qu'un prédateur entre pendant la nuit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r1",
+   "texte": "C'est un repère pour débuter, dans un petit poulailler ouvert. Un technicien d'élevage de ta zone peut te conseiller selon ton bâtiment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r2",
+   "texte": "En saison très chaude, mets plutôt un peu moins de poulets : ils auront moins chaud et grandiront mieux.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si mon espace est plus petit ?",
+   "titre": "Plus petit ?",
+   "a_partir_de": "v3",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Surface × 10 = nombre de poulets",
+     "figure": {
+      "type": "symbole",
+      "label": "3 m² × 10 = 30 poulets"
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Mieux vaut petit et sain",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "30 poulets en forme",
+        "taille": 1.0
+       },
+       {
+        "label": "50 poulets entassés",
+        "taille": 0.5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Pourquoi pas de courant d'air direct ?",
+   "titre": "Le courant d'air ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Poussins fragiles : pas de courant d'air",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Courant d'air",
+       "Poussin refroidi",
+       "Maladie"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Protéger le bas, aérer le haut",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "haut : l'air passe",
+        "taille": 1.0
+       },
+       {
+        "label": "bas : protégé",
+        "taille": 0.6
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Quel grillage choisir ?",
+   "titre": "Le grillage ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Mailles fines, bien fixé en bas",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Mailles fines",
+       "Bien tendu",
+       "Fixé en bas"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Vérifier souvent le grillage",
+     "figure": {
+      "type": "symbole",
+      "label": "un trou = un risque"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "texte": "Dix poulets par mètre carré, c'est obligatoire ?",
+   "titre": "Toujours dix ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qd-r1",
+     "retenir": "10 par m² : un repère",
+     "figure": {
+      "type": "intervalle",
+      "min": "8",
+      "centre": "10",
+      "max": "12",
+      "label": "environ 10 par m²"
+     }
+    },
+    {
+     "id": "qd-r2",
+     "retenir": "Saison chaude : un peu moins",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "saison fraîche",
+        "taille": 1.0
+       },
+       {
+        "label": "saison chaude",
+        "taille": 0.8
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

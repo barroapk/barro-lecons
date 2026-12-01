@@ -1,0 +1,11 @@
+{
+ "format": 1,
+ "id": "metiers.elevage.poulet-chair.m01.l04",
+ "titre": "Nettoyer, désinfecter, préparer la litière",
+ "categorie": "metiers",
+ "domaine": "elevage",
+ "parcours": "poulet-chair",
+ "module": 1,
+ "ordre": 4,
+ "statut": "publiee"
+}

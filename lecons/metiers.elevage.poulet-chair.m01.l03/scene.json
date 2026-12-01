@@ -1,0 +1,325 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-03",
+ "titre": "Aménager son poulailler",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, nous allons aménager le poulailler. Un bon poulailler protège tes poulets du soleil, de la pluie et des prédateurs.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LE POULAILLER",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "n-proteger",
+     "zone": "droite",
+     "ancre": {
+      "mot": "protège"
+     },
+     "texte": "PROTÉGER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-proteger",
+     "zone": "droite",
+     "ancre": {
+      "mot": "prédateurs"
+     },
+     "texte": "soleil · pluie · prédateurs",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-place",
+     "zone": "droite",
+     "ancre": {
+      "mot": "place"
+     },
+     "texte": "LA PLACE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-place",
+     "zone": "droite",
+     "ancre": {
+      "mot": "carré"
+     },
+     "texte": "≈ 10 poulets par m²",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Fais le calcul avec moi. Cinquante poulets divisés par dix, cela fait cinq mètres carrés.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "br-1",
+     "zone": "brouillon",
+     "ancre": {
+      "mot": "cinquante"
+     },
+     "texte": "50 ÷ 10",
+     "style": "brouillon",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "br-2",
+     "zone": "brouillon",
+     "ancre": {
+      "mot": "cinq"
+     },
+     "texte": "= 5 m²",
+     "style": "brouillon",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "carrés"
+     },
+     "cible": "br-2"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Par exemple, un espace de deux mètres sur deux mètres et demi donne exactement cinq mètres carrés.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "br-3",
+     "zone": "brouillon",
+     "ancre": {
+      "mot": "exactement"
+     },
+     "texte": "2 m × 2,5 m = 5 m²",
+     "style": "brouillon",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.circle",
+     "ancre": {
+      "mot": "carrés"
+     },
+     "cible": "br-3"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Si on serre trop les poulets, il fait trop chaud, les maladies passent plus vite, et les poulets grandissent mal.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "serre"
+     },
+     "cible": "brouillon"
+    },
+    {
+     "type": "board.write",
+     "id": "d-serres",
+     "zone": "droite",
+     "ancre": {
+      "mot": "maladies"
+     },
+     "texte": "trop serrés → chaleur, maladies",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "mal"
+     },
+     "cible": "d-serres"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Regarde comment Awa prépare son poulailler. D'abord, elle mesure la longueur et la largeur de son espace.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-7",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:elevage:awa-7",
+     "dessin": "dessin:recit:elevage:awa-7"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Ensuite, elle construit un toit qui déborde bien, pour faire de l'ombre, et elle pose un grillage solide tout autour.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-8",
+     "ancre": {
+      "mot": "construit"
+     },
+     "media": "img:recit:elevage:awa-8",
+     "dessin": "dessin:recit:elevage:awa-8"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Ses poulets ont de la place, de l'air, et ils sont protégés des chats, des serpents et des voleurs.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-9",
+     "ancre": {
+      "mot": "poulets"
+     },
+     "media": "img:recit:elevage:awa-9",
+     "dessin": "dessin:recit:elevage:awa-9"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Retiens bien ces règles. L'air doit circuler, mais sans courant d'air direct sur les poussins.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "n-air",
+     "zone": "droite",
+     "ancre": {
+      "mot": "circuler"
+     },
+     "texte": "AÉRATION",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-air",
+     "zone": "droite",
+     "ancre": {
+      "mot": "direct"
+     },
+     "texte": "sans courant d'air direct",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Le toit déborde pour faire de l'ombre. Et un grillage solide protège tes poulets des prédateurs.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-toit",
+     "zone": "bas",
+     "ancre": {
+      "mot": "déborde"
+     },
+     "texte": "toit qui déborde = ombre",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-grillage",
+     "zone": "bas",
+     "ancre": {
+      "mot": "solide"
+     },
+     "texte": "grillage solide = protection",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Chez toi, mesure ton espace, multiplie la longueur par la largeur, puis multiplie par dix : tu sauras combien de poulets il peut accueillir. Dans la prochaine leçon, nous verrons comment nettoyer et préparer la litière.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "chez"
+     },
+     "cible": "r-toit"
+    },
+    {
+     "type": "board.write",
+     "id": "a-faire",
+     "zone": "bas",
+     "ancre": {
+      "mot": "accueillir"
+     },
+     "texte": "À faire : mesurer, puis × 10",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine"
+     },
+     "texte": "Suite : nettoyer, litière",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

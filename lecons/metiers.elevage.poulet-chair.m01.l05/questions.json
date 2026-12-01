@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-05-questions",
+ "pour_scene": "poulet-chair-scene-05",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Une lampe chauffante ou un radiant est le plus simple. Quelle que soit ta source, garde-la loin de la litière et de tout ce qui peut brûler.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Vérifie toujours la température au bord de la source, à la hauteur des poussins, et regarde comment ils se placent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Pose un thermomètre au bord de la source de chaleur, à la hauteur des poussins, pas en hauteur près du toit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Regarde-le plusieurs fois par jour, surtout tôt le matin et la nuit, quand il fait plus frais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "C'est le signe qu'ils ont trop chaud. Éloigne ou baisse un peu la source de chaleur, et laisse l'air circuler.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Vérifie aussi qu'ils ont toujours de l'eau propre et fraîche : avec la chaleur, ils boivent davantage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r1",
+   "texte": "Souvent oui, la première semaine : les nuits sont plus fraîches que les journées. Regarde tes poussins pendant la nuit pour décider.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r2",
+   "texte": "Les poussins te le disent : serrés sous la lampe, ils ont froid ; bien répartis, tout va bien.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Quelle source de chaleur utiliser ?",
+   "titre": "La source de chaleur ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Loin de tout ce qui brûle",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Source de chaleur",
+       "Bien fixée",
+       "Loin de la litière"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Mesurer et observer",
+     "figure": {
+      "type": "symbole",
+      "label": "mesurer + observer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Comment mesurer la température ?",
+   "titre": "Mesurer ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Thermomètre à la hauteur des poussins",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "hauteur des poussins",
+        "taille": 1.0
+       },
+       {
+        "label": "près du toit",
+        "taille": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Vérifier matin et nuit",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Matin",
+       "Midi",
+       "Nuit"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Bec ouvert, c'est grave ?",
+   "titre": "Bec ouvert ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Bec ouvert = trop chaud",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Bec ouvert",
+       "Baisser la chaleur",
+       "Aérer"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Chaleur = plus d'eau",
+     "figure": {
+      "type": "symbole",
+      "label": "chaud → eau fraîche"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "texte": "Faut-il chauffer la nuit en saison chaude ?",
+   "titre": "Et la nuit ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qd-r1",
+     "retenir": "Nuits plus fraîches : surveiller",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "journée",
+        "taille": 1.0
+       },
+       {
+        "label": "nuit",
+        "taille": 0.7
+       }
+      ]
+     }
+    },
+    {
+     "id": "qd-r2",
+     "retenir": "Les poussins disent la vérité",
+     "figure": {
+      "type": "symbole",
+      "label": "observer = décider"
+     }
+    }
+   ]
+  }
+ ]
+}

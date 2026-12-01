@@ -1,0 +1,342 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-04",
+ "titre": "Nettoyer, désinfecter, préparer la litière",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Avant l'arrivée des poussins, le poulailler doit être propre, sec et chaud. Aujourd'hui, nous allons le préparer, étape par étape.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "PRÉPARER LE POULAILLER",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-objectif",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chaud"
+     },
+     "texte": "propre · sec · chaud",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Beaucoup de poussins meurent dans les premiers jours à cause d'un poulailler sale. La propreté, c'est leur première protection.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-proprete",
+     "zone": "droite",
+     "ancre": {
+      "mot": "propreté"
+     },
+     "texte": "PROPRETÉ",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-proprete",
+     "zone": "droite",
+     "ancre": {
+      "mot": "protection"
+     },
+     "texte": "= première protection",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Voici l'ordre à suivre. Un : on sort tout le matériel. Deux : on balaie.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "sort"
+     },
+     "texte": "1. tout sortir",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "balaie"
+     },
+     "texte": "2. balayer",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Trois : on lave à l'eau savonneuse. Quatre : on désinfecte. Cinq : on laisse bien sécher.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "lave"
+     },
+     "texte": "3. laver à l'eau savonneuse",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "désinfecte"
+     },
+     "texte": "4. désinfecter",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e5",
+     "zone": "droite",
+     "ancre": {
+      "mot": "sécher"
+     },
+     "texte": "5. laisser sécher",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "La dernière étape compte beaucoup : un poulailler humide attire les microbes. On attend qu'il soit bien sec.",
+   "commandes": [
+    {
+     "type": "board.circle",
+     "ancre": {
+      "mot": "dernière"
+     },
+     "cible": "e5"
+    },
+    {
+     "type": "board.write",
+     "id": "d-humide",
+     "zone": "bas",
+     "ancre": {
+      "mot": "microbes"
+     },
+     "texte": "humide = microbes",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Ensuite, la litière. On utilise des copeaux de bois blanc, bien secs, en couche régulière d'environ cinq centimètres.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-litiere",
+     "zone": "droite",
+     "ancre": {
+      "mot": "litière"
+     },
+     "texte": "LITIÈRE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-litiere",
+     "zone": "droite",
+     "ancre": {
+      "mot": "secs"
+     },
+     "texte": "copeaux de bois blanc, secs",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-5cm",
+     "zone": "droite",
+     "ancre": {
+      "mot": "centimètres"
+     },
+     "texte": "≈ 5 cm d'épaisseur",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Évite les copeaux de bois rouge : ils sont nocifs pour les poussins.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "d-rouge",
+     "zone": "bas",
+     "ancre": {
+      "mot": "rouge"
+     },
+     "texte": "copeaux de bois rouge",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.strike",
+     "ancre": {
+      "mot": "nocifs"
+     },
+     "cible": "d-rouge"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Dernier point : on allume le chauffage vingt-quatre heures avant l'arrivée. La litière doit être à vingt-neuf degrés au moins.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-chauffage",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chauffage"
+     },
+     "texte": "CHAUFFAGE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-24h",
+     "zone": "droite",
+     "ancre": {
+      "mot": "heures"
+     },
+     "texte": "24 h avant l'arrivée",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-29",
+     "zone": "droite",
+     "ancre": {
+      "mot": "degrés"
+     },
+     "texte": "litière : 29 °C au moins",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "On l'allume si tôt car un sol froid refroidit les poussins, même sous la lampe. Un sol déjà chaud les accueille bien.",
+   "commandes": [
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "chaud"
+     },
+     "cible": "r-29",
+     "double": true
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Pour vérifier, pose un thermomètre sur la litière, à l'endroit où dormiront les poussins.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "d-thermo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "thermomètre"
+     },
+     "texte": "thermomètre posé sur la litière",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Avant la prochaine leçon, nettoie ton poulailler dans le bon ordre et prépare ta litière. Dans la prochaine leçon, nous verrons comment garder les poussins au chaud.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "avant"
+     },
+     "cible": "d-thermo"
+    },
+    {
+     "type": "board.write",
+     "id": "a-faire",
+     "zone": "bas",
+     "ancre": {
+      "mot": "nettoie"
+     },
+     "texte": "À faire : nettoyer dans l'ordre",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : la chaleur",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

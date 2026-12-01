@@ -1,0 +1,543 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-04-quiz",
+ "pour_scene": "poulet-chair-scene-04",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Quels copeaux faut-il éviter pour la litière ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Pour la litière, quels copeaux ne faut-il pas utiliser ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Au contraire, les copeaux de bois blanc bien secs sont la bonne litière. Ce sont ceux de bois rouge qu'on évite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Des copeaux secs, c'est justement ce qu'on veut. Le seul piège, c'est le bois rouge, nocif pour les poussins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Retiens la règle simple : bois blanc, oui ; bois rouge, non. Le bois rouge peut être nocif pour les poussins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Quand tu achètes tes copeaux, demande d'où ils viennent. Si c'est du bois rouge, ne les utilise pas pour la litière.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Une bonne litière, c'est des copeaux de bois blanc, bien secs, en couche régulière d'environ cinq centimètres.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Quand faut-il allumer le chauffage ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "À quel moment allume-t-on le chauffage pour les poussins ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "C'est trop tard : le sol serait encore froid et refroidirait les poussins. On allume vingt-quatre heures avant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Les poussins ont besoin de chaleur dès le premier jour. Le chauffage s'allume vingt-quatre heures avant leur arrivée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Pense à une marmite : il faut du temps pour qu'elle chauffe. Le sol et la litière aussi ont besoin de temps pour être chauds.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Vingt-quatre heures avant, la litière a le temps de monter à vingt-neuf degrés au moins. Les poussins arrivent sur un sol chaud.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Prends un calendrier : si les poussins arrivent mardi matin, tu allumes le chauffage lundi matin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Quelle est la dernière étape du nettoyage ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Après la désinfection, que reste-t-il à faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Balayer, c'est la deuxième étape, juste après avoir tout sorti. La dernière, c'est laisser sécher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Laver, c'est la troisième étape. Après, on désinfecte, puis on laisse bien sécher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Récitons l'ordre : tout sortir, balayer, laver, désinfecter, laisser sécher. La dernière étape, c'est le séchage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Un poulailler encore humide attire les microbes. C'est pour cela qu'on attend qu'il soit bien sec avant de poser la litière.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Pense au linge : tu ne le ranges pas mouillé, sinon il sent mauvais. Le poulailler, c'est pareil.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quelle épaisseur de litière faut-il ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Ta couche de copeaux doit être épaisse de combien ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Un millimètre, c'est presque rien : la litière n'absorberait pas l'humidité et ne protégerait pas du sol.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Cinquante centimètres, c'est bien trop : les poussins s'y enfonceraient. Environ cinq centimètres suffisent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Cinq centimètres, c'est à peu près la largeur de trois doigts serrés. Mesure avec ta main pour vérifier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "La litière absorbe l'humidité et isole les poussins du sol. Une couche régulière fait le travail partout pareil.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "C'est un repère pour débuter. Un technicien d'élevage de ta zone peut l'ajuster selon ton poulailler.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Quels copeaux faut-il éviter pour la litière ?",
+     "Pour la litière, quels copeaux ne faut-il pas utiliser ?"
+    ],
+    "bonne": "Les copeaux de bois rouge",
+    "fausses": [
+     "Les copeaux de bois blanc",
+     "Des copeaux bien secs"
+    ],
+    "refutations": {
+     "Les copeaux de bois blanc": "q1-n1",
+     "Des copeaux bien secs": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Bois blanc, oui ; bois rouge, non",
+     "Copeaux secs",
+     "Environ 5 cm"
+    ],
+    "pourquoi": "On évite les copeaux de bois rouge, nocifs pour les poussins. On utilise des copeaux de bois blanc, secs.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bois blanc : oui",
+        "taille": 1.0
+       },
+       {
+        "label": "bois rouge : non",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "blanc et sec"
+     },
+     {
+      "type": "intervalle",
+      "min": "4 cm",
+      "centre": "5 cm",
+      "max": "6 cm",
+      "label": "environ 5 cm"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Quand faut-il allumer le chauffage ?",
+     "À quel moment allume-t-on le chauffage pour les poussins ?"
+    ],
+    "bonne": "24 heures avant l'arrivée",
+    "fausses": [
+     "À l'arrivée des poussins",
+     "Une semaine après l'arrivée"
+    ],
+    "refutations": {
+     "À l'arrivée des poussins": "q2-n1",
+     "Une semaine après l'arrivée": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Chauffage allumé 24 h avant",
+     "Litière à 29 °C au moins",
+     "Sol froid = poussins refroidis"
+    ],
+    "pourquoi": "On allume le chauffage vingt-quatre heures avant l'arrivée, pour que la litière soit à vingt-neuf degrés au moins.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Lundi : chauffage",
+       "24 heures",
+       "Mardi : poussins"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "29 °C au moins"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "sol chaud",
+        "taille": 1.0
+       },
+       {
+        "label": "sol froid",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Quelle est la dernière étape du nettoyage ?",
+     "Après la désinfection, que reste-t-il à faire ?"
+    ],
+    "bonne": "Laisser sécher",
+    "fausses": [
+     "Balayer",
+     "Laver"
+    ],
+    "refutations": {
+     "Balayer": "q3-n1",
+     "Laver": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Sortir, balayer, laver, désinfecter, sécher",
+     "Humide = microbes",
+     "Sec avant la litière"
+    ],
+    "pourquoi": "La dernière étape est de laisser bien sécher le poulailler après la désinfection.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Laver",
+       "Désinfecter",
+       "Sécher"
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Sortir",
+       "Balayer",
+       "Laver"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "sec avant la litière"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quelle épaisseur de litière faut-il ?",
+     "Ta couche de copeaux doit être épaisse de combien ?"
+    ],
+    "bonne": "Environ 5 cm",
+    "fausses": [
+     "Environ 1 mm",
+     "Environ 50 cm"
+    ],
+    "refutations": {
+     "Environ 1 mm": "q4-n1",
+     "Environ 50 cm": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Environ 5 cm",
+     "Couche régulière",
+     "Trois doigts serrés"
+    ],
+    "pourquoi": "La litière fait environ cinq centimètres, en couche régulière, pour absorber l'humidité et isoler du sol.",
+    "figures": [
+     {
+      "type": "intervalle",
+      "min": "4 cm",
+      "centre": "5 cm",
+      "max": "6 cm",
+      "label": "environ 5 cm"
+     },
+     {
+      "type": "symbole",
+      "label": "≈ 3 doigts"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "5 cm",
+        "taille": 1.0
+       },
+       {
+        "label": "1 mm",
+        "taille": 0.15
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

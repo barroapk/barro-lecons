@@ -1,0 +1,212 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-04-questions",
+ "pour_scene": "poulet-chair-scene-04",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Utilise un désinfectant pour élevage, acheté chez un vendeur de produits vétérinaires, et suis bien sa notice. Demande conseil à ton vétérinaire ou à l'agent d'élevage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Beaucoup d'éleveurs blanchissent aussi les murs à la chaux. Dans tous les cas, on désinfecte seulement après avoir bien lavé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Les copeaux de bois rouge peuvent être nocifs pour les poussins. Pour ne prendre aucun risque, on choisit des copeaux de bois blanc.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Si tu ne sais pas quel bois c'est, demande au vendeur. Dans le doute, n'utilise pas ces copeaux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Un petit thermomètre coûte peu et il est très utile. En attendant, regarde tes poussins : leur façon de se placer montre s'ils ont froid ou chaud.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Dans la prochaine leçon, tu apprendras à lire ces signes : serrés, éloignés, ou bien répartis.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r1",
+   "texte": "Assez épaisse, la litière absorbe l'humidité des fientes et isole les poussins du sol froid. Trop fine, elle se mouille vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r2",
+   "texte": "Cinq centimètres, c'est un repère pour débuter. Ajoute un peu de copeaux secs là où la litière devient humide.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Avec quoi désinfecter ?",
+   "titre": "Le désinfectant ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Désinfectant pour élevage, selon la notice",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Acheter",
+       "Lire la notice",
+       "Désinfecter"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "On désinfecte après avoir lavé",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Laver",
+       "Désinfecter",
+       "Sécher"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Pourquoi pas le bois rouge ?",
+   "titre": "Le bois rouge ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Bois rouge : risque pour les poussins",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bois blanc",
+        "taille": 1.0
+       },
+       {
+        "label": "bois rouge",
+        "taille": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Dans le doute, on n'utilise pas",
+     "figure": {
+      "type": "symbole",
+      "label": "doute = non"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si je n'ai pas de thermomètre ?",
+   "titre": "Sans thermomètre ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Les poussins montrent s'ils ont froid",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Regarder",
+       "Comprendre",
+       "Corriger"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Bientôt : lire les signes",
+     "figure": {
+      "type": "symbole",
+      "label": "observer = comprendre"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "texte": "Pourquoi cinq centimètres ?",
+   "titre": "Cinq centimètres ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qd-r1",
+     "retenir": "Elle absorbe et elle isole",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Fientes",
+       "Litière absorbe",
+       "Sol sec"
+      ]
+     }
+    },
+    {
+     "id": "qd-r2",
+     "retenir": "Ajouter du sec là où c'est humide",
+     "figure": {
+      "type": "symbole",
+      "label": "humide → copeaux secs"
+     }
+    }
+   ]
+  }
+ ]
+}
