@@ -1,0 +1,212 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-06-questions",
+ "pour_scene": "poulet-chair-scene-06",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "De l'eau propre, celle que tu boirais toi-même, renouvelée chaque jour. Garde les abreuvoirs à l'ombre, pour que l'eau reste fraîche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Lave les abreuvoirs chaque jour : un abreuvoir sale devient vite un nid à microbes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Les premiers jours, les poussins ne connaissent pas encore les mangeoires. Sur le papier, ils voient l'aliment tout de suite et commencent à manger.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Après sept à dix jours, ils ont appris : on retire le papier, les mangeoires suffisent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "C'est que de l'air entre dans le bidon. Serre bien le bouchon, et vérifie qu'il n'y a pas d'autre trou ou de fissure.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Vérifie aussi que le bord de l'assiette est plus haut que le trou. Sinon, l'eau passe par-dessus le bord.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r1",
+   "texte": "L'aliment de démarrage se donne les premiers jours, jusqu'à une dizaine de jours environ. Ensuite vient l'aliment de croissance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r2",
+   "texte": "On change toujours progressivement, sur quelques jours, en mélangeant l'ancien et le nouveau. Nous verrons tout cela dans le module deux.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Quelle eau donner ?",
+   "titre": "Quelle eau ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Eau propre, fraîche, changée chaque jour",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Eau propre",
+       "À l'ombre",
+       "Changée chaque jour"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Abreuvoir lavé chaque jour",
+     "figure": {
+      "type": "symbole",
+      "label": "propre chaque jour"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Pourquoi du papier au sol ?",
+   "titre": "Le papier ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Le papier aide à trouver l'aliment",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Papier au sol",
+       "Ils trouvent",
+       "Ils mangent"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Après 7 à 10 jours, on retire",
+     "figure": {
+      "type": "symbole",
+      "label": "7 à 10 jours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si l'eau ne s'arrête pas ?",
+   "titre": "Ça déborde ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Air qui entre = eau qui déborde",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Bouchon mal fermé",
+       "L'air entre",
+       "L'eau déborde"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Assiette plus haute que le trou",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bord de l'assiette",
+        "taille": 1.0
+       },
+       {
+        "label": "hauteur du trou",
+        "taille": 0.6
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "texte": "Quand changer d'aliment ?",
+   "titre": "Changer d'aliment ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qd-r1",
+     "retenir": "Démarrage, puis croissance",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Démarrage",
+       "Croissance",
+       "Finition"
+      ]
+     }
+    },
+    {
+     "id": "qd-r2",
+     "retenir": "Changer progressivement",
+     "figure": {
+      "type": "symbole",
+      "label": "ancien + nouveau, peu à peu"
+     }
+    }
+   ]
+  }
+ ]
+}

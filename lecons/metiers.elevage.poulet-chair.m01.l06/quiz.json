@@ -1,0 +1,542 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-06-quiz",
+ "pour_scene": "poulet-chair-scene-06",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Combien un poulet boit-il par rapport à ce qu'il mange ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Un poulet boit-il plus ou moins qu'il ne mange ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "C'est l'inverse : un poulet boit davantage qu'il ne mange, entre un virgule six et deux fois plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Le poulet boit toute la journée. Il lui faut de l'eau propre en permanence.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Fais le calcul : pour un kilo d'aliment mangé, tes poulets boivent entre un litre six et deux litres d'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "L'eau, c'est la base : un poulet qui manque d'eau arrête de manger et ne grandit plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Avec la chaleur, ils boivent encore plus. Vérifie tes abreuvoirs plusieurs fois par jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Sous quelle forme donner l'aliment de démarrage ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "L'aliment de démarrage se donne comment ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "De gros grains sont trop gros pour un poussin d'un jour. L'aliment de démarrage se donne en miettes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Une farine mouillée se gâte et colle. L'aliment de démarrage se donne sec, en miettes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Un poussin d'un jour a un tout petit bec. Les miettes sont à sa taille : il les attrape facilement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Les sept à dix premiers jours, pose aussi un peu d'aliment sur du papier au sol : les poussins le trouvent tout de suite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Plus tard, l'aliment changera de forme et de nom. Nous le verrons dans le module deux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Pour cinquante poussins, combien d'abreuvoirs ronds au minimum ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Combien d'abreuvoirs faut-il au moins pour cinquante poussins ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Cinq, ce n'est pas nécessaire pour cinquante poussins. Le minimum, c'est un ; l'idéal, c'est deux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Dix abreuvoirs, ce serait beaucoup trop pour cinquante poussins. Deux suffisent largement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le minimum pour cinquante poussins, c'est un abreuvoir rond et une mangeoire de démarrage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Avec deux de chaque, les poussins se bousculent moins, et les plus faibles arrivent aussi à boire et à manger.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Et tu sais maintenant fabriquer toi-même un abreuvoir avec un bidon et une assiette.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Dans l'abreuvoir bidon, pourquoi l'eau s'arrête-t-elle de couler ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Qu'est-ce qui arrête l'eau dans l'abreuvoir fait avec un bidon ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Non, le bidon est encore plein. L'eau s'arrête parce que l'air ne peut plus entrer par le trou.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "C'est l'inverse : il faut un bouchon bien fermé. S'il est ouvert, l'air entre et l'eau déborde.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Quand l'eau de l'assiette recouvre le trou, l'air ne peut plus entrer dans le bidon. Sans air, l'eau reste dedans.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Quand les poussins boivent, le niveau baisse, le trou se découvre, un peu d'air entre, et l'eau coule à nouveau. C'est automatique.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Deux conditions : un bouchon bien fermé, et une assiette plus haute que le trou.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Combien un poulet boit-il par rapport à ce qu'il mange ?",
+     "Un poulet boit-il plus ou moins qu'il ne mange ?"
+    ],
+    "bonne": "1,6 à 2 fois plus qu'il ne mange",
+    "fausses": [
+     "Moins qu'il ne mange",
+     "Seulement le matin"
+    ],
+    "refutations": {
+     "Moins qu'il ne mange": "q1-n1",
+     "Seulement le matin": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Eau = 1,6 à 2 fois l'aliment",
+     "De l'eau propre en permanence",
+     "Plus de chaleur, plus d'eau"
+    ],
+    "pourquoi": "Un poulet boit un virgule six à deux fois plus qu'il ne mange : l'eau propre ne doit jamais manquer.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "1 kg → 1,6 à 2 L"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau",
+        "taille": 1.0
+       },
+       {
+        "label": "aliment",
+        "taille": 0.55
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Matin",
+       "Midi",
+       "Soir"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Sous quelle forme donner l'aliment de démarrage ?",
+     "L'aliment de démarrage se donne comment ?"
+    ],
+    "bonne": "En miettes",
+    "fausses": [
+     "En gros grains",
+     "En farine mouillée"
+    ],
+    "refutations": {
+     "En gros grains": "q2-n1",
+     "En farine mouillée": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Démarrage = miettes",
+     "Aussi sur papier, 7 à 10 jours",
+     "Aliment sec, jamais mouillé"
+    ],
+    "pourquoi": "L'aliment de démarrage se donne en miettes, et aussi sur du papier au sol les premiers jours.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "miettes : à sa taille",
+        "taille": 1.0
+       },
+       {
+        "label": "gros grains : trop gros",
+        "taille": 0.5
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Jour 1",
+       "Jours 7 à 10",
+       "Mangeoires seules"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "petit bec = miettes"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Pour cinquante poussins, combien d'abreuvoirs ronds au minimum ?",
+     "Combien d'abreuvoirs faut-il au moins pour cinquante poussins ?"
+    ],
+    "bonne": "Au moins 1, mieux 2",
+    "fausses": [
+     "5 au minimum",
+     "10 au minimum"
+    ],
+    "refutations": {
+     "5 au minimum": "q3-n1",
+     "10 au minimum": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Minimum : 1 abreuvoir, 1 mangeoire",
+     "Mieux : 2 de chaque",
+     "Moins de bousculade"
+    ],
+    "pourquoi": "Pour cinquante poussins, il faut au moins un abreuvoir rond ; deux, c'est mieux.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "2 abreuvoirs",
+        "taille": 1.0
+       },
+       {
+        "label": "1 abreuvoir",
+        "taille": 0.6
+       }
+      ]
+     },
+     {
+      "type": "groupe",
+      "n": 2,
+      "label": "2 abreuvoirs + 2 mangeoires"
+     },
+     {
+      "type": "symbole",
+      "label": "moins de bousculade"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Dans l'abreuvoir bidon, pourquoi l'eau s'arrête-t-elle de couler ?",
+     "Qu'est-ce qui arrête l'eau dans l'abreuvoir fait avec un bidon ?"
+    ],
+    "bonne": "L'eau recouvre le trou, l'air ne rentre plus",
+    "fausses": [
+     "Le bidon est vide",
+     "Le bouchon est ouvert"
+    ],
+    "refutations": {
+     "Le bidon est vide": "q4-n1",
+     "Le bouchon est ouvert": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Trou recouvert = l'eau s'arrête",
+     "Bouchon bien fermé",
+     "Assiette plus haute que le trou"
+    ],
+    "pourquoi": "L'eau s'arrête quand elle recouvre le trou : l'air ne peut plus entrer dans le bidon fermé.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "L'eau coule",
+       "Le trou est recouvert",
+       "L'eau s'arrête"
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Les poussins boivent",
+       "Le trou se découvre",
+       "L'eau revient"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "bouchon fermé"
+     }
+    ]
+   }
+  ]
+ }
+}
