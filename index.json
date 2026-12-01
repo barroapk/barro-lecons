@@ -1,6 +1,6 @@
 {
  "format": 1,
- "maj": "2026-12-01T21:49:36.569104+00:00",
+ "maj": "2026-12-01T22:43:56.151518+00:00",
  "lecons": [
   {
    "id": "metiers.elevage.poulet-chair.m01.l01",
@@ -126,6 +126,20 @@
     "scene": "lecons/metiers.elevage.poulet-chair.m02.l03/scene.json",
     "quiz": "lecons/metiers.elevage.poulet-chair.m02.l03/quiz.json",
     "questions": "lecons/metiers.elevage.poulet-chair.m02.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m02.l04",
+   "titre": "Chaleur et aération en saison chaude",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 2,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m02.l04/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m02.l04/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m02.l04/questions.json"
    }
   },
   {

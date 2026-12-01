@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-10-questions",
+ "pour_scene": "poulet-chair-scene-10",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Ouvre les côtés pour laisser passer l'air, et fais de l'ombre sur le toit, par exemple avec des branchages ou des nattes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Ne mets pas plus de poulets que la place prévue : moins serrés, ils ont moins chaud.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "La nuit, l'air est plus frais : c'est le bon moment pour que les poulets mangent et récupèrent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Laisse toujours de l'eau propre la nuit, et un peu de lumière douce s'ils doivent manger.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Mets-le vite à l'ombre, dans un endroit aéré, avec de l'eau fraîche à côté de son bec. Ne le force pas à boire.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Si plusieurs poulets tombent ou meurent, appelle vite le vétérinaire ou l'agent d'élevage.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Comment rafraîchir le poulailler ?",
+   "titre": "Rafraîchir ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Air qui passe et ombre sur le toit",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Ouvrir les côtés",
+       "Ombre sur le toit",
+       "Air frais"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Ne pas trop serrer",
+     "figure": {
+      "type": "symbole",
+      "label": "moins serrés = moins chauds"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et la nuit ?",
+   "titre": "La nuit ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "La nuit, ils récupèrent",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "nuit fraîche",
+        "taille": 1.0
+       },
+       {
+        "label": "journée chaude",
+        "taille": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Eau propre toute la nuit",
+     "figure": {
+      "type": "symbole",
+      "label": "eau jour et nuit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Un poulet est tombé, que faire ?",
+   "titre": "Un poulet tombé ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Ombre, air, eau fraîche",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Ombre",
+       "Air",
+       "Eau à côté"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Plusieurs poulets : le vétérinaire",
+     "figure": {
+      "type": "symbole",
+      "label": "vite, le vétérinaire"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-10-quiz",
+ "pour_scene": "poulet-chair-scene-10",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Un poulet a le bec ouvert et les ailes écartées. Qu'a-t-il ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Bec ouvert, ailes écartées du corps : que ressent ce poulet ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Un poulet qui a froid se serre contre les autres, ailes collées. Bec ouvert et ailes écartées, c'est la chaleur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "La faim ne fait pas ouvrir le bec. Ce sont les signes d'un poulet qui souffre du chaud.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le poulet ne transpire pas comme nous. Pour se rafraîchir, il respire vite, bec ouvert, et écarte ses ailes pour laisser passer l'air.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Pense à un chien qui halète en pleine chaleur : le poulet fait un peu pareil.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Quand tu vois ces signes, agis tout de suite : eau fraîche, air, et calme.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "En saison chaude, quand faut-il donner l'aliment ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Par forte chaleur, à quel moment nourrir les poulets ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Midi, c'est le moment le plus chaud : manger et digérer donne encore plus chaud au poulet.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Pas seulement la nuit : on nourrit tôt le matin et le soir, quand il fait plus frais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Digérer produit de la chaleur dans le corps du poulet. Aux heures chaudes, cela s'ajoute à la chaleur du dehors.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Tôt le matin et le soir, l'air est plus frais : le poulet mange mieux et supporte mieux la journée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Garde toujours l'eau à volonté, même quand il n'y a pas de repas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Tes poulets souffrent du chaud. Que faire en premier ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Premiers gestes face à des poulets qui ont trop chaud ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Fermer bloque l'air : la chaleur monte encore. Il faut au contraire ouvrir pour faire passer l'air.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Plus de poulets, c'est plus de chaleur. On donne de l'eau fraîche et de l'air.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Premier geste : l'eau fraîche, à l'ombre, dans plus d'abreuvoirs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Deuxième geste : ouvrir pour faire passer l'air, sans courant d'air direct sur les plus jeunes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Troisième geste : ne pas déranger les poulets aux heures chaudes. Chaque effort leur donne encore plus chaud.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Un poulet a le bec ouvert et les ailes écartées. Qu'a-t-il ?",
+     "Bec ouvert, ailes écartées du corps : que ressent ce poulet ?"
+    ],
+    "bonne": "Trop chaud",
+    "fausses": [
+     "Froid",
+     "Faim"
+    ],
+    "refutations": {
+     "Froid": "q1-n1",
+     "Faim": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Bec ouvert + ailes écartées = trop chaud",
+     "Le poulet ne transpire pas",
+     "Agir tout de suite"
+    ],
+    "pourquoi": "Bec ouvert et ailes écartées, le poulet souffre de la chaleur.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "ailes écartées : chaud",
+        "taille": 1.0
+       },
+       {
+        "label": "serrés : froid",
+        "taille": 0.5
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "bec ouvert = chaud"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Signes",
+       "Eau et air",
+       "Calme"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "En saison chaude, quand faut-il donner l'aliment ?",
+     "Par forte chaleur, à quel moment nourrir les poulets ?"
+    ],
+    "bonne": "Tôt le matin et le soir",
+    "fausses": [
+     "À midi",
+     "La nuit seulement"
+    ],
+    "refutations": {
+     "À midi": "q2-n1",
+     "La nuit seulement": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Repas : tôt le matin et le soir",
+     "Pas de repas aux heures chaudes",
+     "Eau toujours à volonté"
+    ],
+    "pourquoi": "En saison chaude, on nourrit tôt le matin et le soir, jamais aux heures les plus chaudes.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Matin : repas",
+       "Midi : eau seulement",
+       "Soir : repas"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "manger au frais"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "au frais",
+        "taille": 1.0
+       },
+       {
+        "label": "à midi",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Tes poulets souffrent du chaud. Que faire en premier ?",
+     "Premiers gestes face à des poulets qui ont trop chaud ?"
+    ],
+    "bonne": "Plus d'eau fraîche et d'air",
+    "fausses": [
+     "Fermer le poulailler",
+     "Ajouter des poulets"
+    ],
+    "refutations": {
+     "Fermer le poulailler": "q3-n1",
+     "Ajouter des poulets": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "1. Eau fraîche",
+     "2. Faire passer l'air",
+     "3. Laisser les poulets au calme"
+    ],
+    "pourquoi": "Face à la chaleur : d'abord de l'eau fraîche et de l'air, puis du calme.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Eau fraîche",
+       "Air",
+       "Calme"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "ouvert et aéré",
+        "taille": 1.0
+       },
+       {
+        "label": "fermé",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "eau + air"
+     }
+    ]
+   }
+  ]
+ }
+}

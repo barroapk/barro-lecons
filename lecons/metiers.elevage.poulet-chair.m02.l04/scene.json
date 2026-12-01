@@ -1,0 +1,254 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-10",
+ "titre": "Chaleur et aération en saison chaude",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Au Burkina, la chaleur est un des grands dangers pour le poulet de chair. Aujourd'hui, tu vas apprendre à reconnaître un poulet qui souffre du chaud, et à l'aider.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LA SAISON CHAUDE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Regarde ces poulets : le bec ouvert, ils respirent vite, et tiennent leurs ailes écartées du corps.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "poulets-chaleur",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:elevage:poulets-chaleur",
+     "dessin": "dessin:recit:elevage:poulets-chaleur"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Ils restent couchés et mangent moins. Plus loin, à l'ombre, avec de l'air et de l'eau fraîche, d'autres poulets restent calmes.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "poulets-frais",
+     "ancre": {
+      "mot": "calmes"
+     },
+     "media": "img:recit:elevage:poulets-frais",
+     "dessin": "dessin:recit:elevage:poulets-frais"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Retiens les signes de la chaleur : bec ouvert, respiration rapide, ailes écartées, poulets couchés qui mangent moins.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "n-signes",
+     "zone": "droite",
+     "ancre": {
+      "mot": "signes"
+     },
+     "texte": "SIGNES DE CHALEUR",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ouvert"
+     },
+     "texte": "bec ouvert",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "rapide"
+     },
+     "texte": "respiration rapide",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "écartées"
+     },
+     "texte": "ailes écartées",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "moins"
+     },
+     "texte": "couchés, mangent moins",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Pour les aider, commence par l'eau : plus d'abreuvoirs, et une eau fraîche, à l'ombre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-aider",
+     "zone": "droite",
+     "ancre": {
+      "mot": "aider"
+     },
+     "texte": "QUE FAIRE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "fraîche"
+     },
+     "texte": "1. plus d'eau fraîche",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Ensuite, ouvre le poulailler pour faire passer l'air, et ne dérange pas les poulets aux heures chaudes.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "f2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ouvre"
+     },
+     "texte": "2. faire passer l'air",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dérange"
+     },
+     "texte": "3. ne pas les déranger",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Enfin, pour les repas : pas de repas aux heures les plus chaudes. Nourris tes poulets tôt le matin et le soir.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "f4",
+     "zone": "bas",
+     "ancre": {
+      "mot": "soir"
+     },
+     "texte": "repas : tôt le matin et le soir",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Digérer donne chaud au poulet. En mangeant à la fraîcheur, il supporte mieux le milieu de la journée.",
+   "commandes": [
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "fraîcheur"
+     },
+     "cible": "f4"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Demain, vers quatorze heures, observe tes poulets et note les signes de chaleur que tu vois. Dans la prochaine leçon, nous verrons comment tenir un cahier pour ton élevage.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "a-faire",
+     "zone": "bas",
+     "ancre": {
+      "mot": "observe"
+     },
+     "texte": "À faire : observer vers 14 h",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine"
+     },
+     "texte": "Suite : le cahier",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}
