@@ -1,0 +1,220 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-02-questions",
+ "pour_scene": "poulet-chair-scene-02",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "La litière, c'est la couche posée sur le sol du poulailler, souvent des copeaux de bois blanc. Elle absorbe l'humidité et les fientes. Après une bande, elle est sale : on la sort entièrement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Imagine un tapis dans une maison. Il protège le sol, mais il se salit avec le temps. Entre deux bandes, on ne garde jamais l'ancien tapis : on met une litière neuve.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Parce que les microbes de l'ancienne bande sont encore là, sur le sol, les murs et le matériel. Les poussins sont fragiles. En attendant, on leur donne un poulailler propre pour bien démarrer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Pense à un bébé. Avant de le poser quelque part, on vérifie que l'endroit est propre. Les poussins d'un jour ont besoin du même soin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Compte environ deux semaines, nettoyage compris. C'est un repère. Un technicien d'élevage de ta zone peut te conseiller selon ton poulailler.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Ce qui compte surtout, c'est l'ordre : sortir la litière, nettoyer, désinfecter, puis laisser le poulailler vide et ouvert, bien sec avant les nouveaux poussins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r1",
+   "texte": "Parce que le calcul donne six et demi, mais la vie réelle n'est pas parfaite. Un retard de poussins, une panne, ou la saison chaude peuvent faire perdre une bande. Prévoir cinq, c'est garder une marge.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qd-r2",
+   "texte": "Pense au trajet vers le marché. S'il faut dix minutes, tu pars un peu plus tôt, au cas où. Avec les bandes, c'est pareil : on compte large.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "C'est quoi, la litière ?",
+   "titre": "La litière ?",
+   "a_partir_de": "v3",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Litière = couche sur le sol, qui absorbe",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Litière propre",
+       "Bande",
+       "Litière sale, dehors"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Chaque bande : une litière neuve",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "litière neuve",
+        "taille": 1.0
+       },
+       {
+        "label": "vieille litière",
+        "taille": 0.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Pourquoi ne pas remettre les poussins tout de suite ?",
+   "titre": "Pourquoi attendre ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Poussins fragiles = poulailler propre",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Microbes",
+       "Nettoyage",
+       "Poussins en sécurité"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "On prépare avant d'accueillir",
+     "figure": {
+      "type": "symbole",
+      "label": "propre d'abord"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Le vide sanitaire dure combien de temps ?",
+   "titre": "Combien de temps ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Environ 2 semaines, nettoyage compris",
+     "figure": {
+      "type": "intervalle",
+      "min": "10 j",
+      "centre": "2 sem.",
+      "max": "3 sem.",
+      "label": "environ 2 semaines"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Bien sec avant les poussins",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Nettoyer",
+       "Désinfecter",
+       "Sécher"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "texte": "Pourquoi prévoir cinq bandes, et pas six ?",
+   "titre": "Pourquoi cinq ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qd-r1",
+     "retenir": "Prévoir 5, c'est garder une marge",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "calcul : 6",
+        "taille": 1.0
+       },
+       {
+        "label": "prudent : 5",
+        "taille": 0.83
+       }
+      ]
+     }
+    },
+    {
+     "id": "qd-r2",
+     "retenir": "Compter large pour ne pas être déçu",
+     "figure": {
+      "type": "symbole",
+      "label": "5 ≤ bandes ≤ 6"
+     }
+    }
+   ]
+  }
+ ]
+}
