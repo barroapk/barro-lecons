@@ -1,0 +1,444 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-09-quiz",
+ "pour_scene": "poulet-chair-scene-09",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Combien de poulets faut-il peser chaque semaine ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Pour suivre la croissance, combien de poulets pèse-t-on ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Un seul poulet ne dit rien de toute la bande : il peut être plus gros ou plus petit que les autres.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Peser seulement les plus gros donne un résultat trop beau. On prend dix poulets au hasard.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Pense à goûter une marmite de riz : tu prends un peu à plusieurs endroits, pas seulement sur le dessus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Dix poulets pris au hasard, c'est assez pour connaître toute la bande, sans y passer la journée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Même jour, même heure chaque semaine : comme ça, tes résultats se comparent bien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Dix poulets pèsent huit kilos en tout. Quel est le poids moyen ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Total de huit kilos pour dix poulets : quel poids moyen ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Huit kilos, c'est le poids des dix poulets ensemble. Il faut encore diviser par dix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Quatre-vingts kilos, c'est une multiplication par dix. Pour le poids moyen, on divise par dix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Le poids moyen, c'est le total divisé par le nombre de poulets : huit divisé par dix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Huit divisé par dix, cela donne zéro virgule huit kilo, soit huit cents grammes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Astuce : diviser par dix, c'est déplacer la virgule d'un rang vers la gauche. Huit devient zéro virgule huit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Le poids moyen est trop bas. Que faut-il vérifier ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Tes poulets sont trop légers. Où chercher la cause ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "La couleur des plumes ne dit pas pourquoi ils grandissent mal. Vérifie l'eau, l'aliment, la chaleur et la santé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Attendre fait perdre du temps et de l'argent. On cherche vite la cause : eau, aliment, chaleur, santé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Commence par l'eau : un abreuvoir vide ou sale, et le poulet mange moins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Puis l'aliment, le bon pour son âge, et en quantité suffisante. Puis la chaleur : trop chaud ou trop froid, il grandit mal.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Enfin la santé : un poulet malade ne grandit pas. Si tu as un doute, appelle le vétérinaire.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Combien de poulets faut-il peser chaque semaine ?",
+     "Pour suivre la croissance, combien de poulets pèse-t-on ?"
+    ],
+    "bonne": "10, pris au hasard",
+    "fausses": [
+     "1 seul",
+     "Les plus gros"
+    ],
+    "refutations": {
+     "1 seul": "q1-n1",
+     "Les plus gros": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "10 poulets au hasard",
+     "Même jour, même heure",
+     "Ni seulement les gros, ni seulement les petits"
+    ],
+    "pourquoi": "Chaque semaine, on pèse dix poulets pris au hasard, le même jour et à la même heure.",
+    "figures": [
+     {
+      "type": "groupe",
+      "n": 10,
+      "label": "10 poulets au hasard"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Semaine 1",
+       "Semaine 2",
+       "Semaine 3"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "au hasard"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Dix poulets pèsent huit kilos en tout. Quel est le poids moyen ?",
+     "Total de huit kilos pour dix poulets : quel poids moyen ?"
+    ],
+    "bonne": "0,8 kg",
+    "fausses": [
+     "8 kg",
+     "80 kg"
+    ],
+    "refutations": {
+     "8 kg": "q2-n1",
+     "80 kg": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Poids moyen = total ÷ 10",
+     "8 ÷ 10 = 0,8 kg",
+     "0,8 kg = 800 g"
+    ],
+    "pourquoi": "Le poids moyen est de zéro virgule huit kilo : huit kilos divisés par dix poulets.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "8 kg ÷ 10 = 0,8 kg"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Additionner",
+       "Diviser par 10",
+       "Poids moyen"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "total : 8 kg",
+        "taille": 1.0
+       },
+       {
+        "label": "moyen : 0,8 kg",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Le poids moyen est trop bas. Que faut-il vérifier ?",
+     "Tes poulets sont trop légers. Où chercher la cause ?"
+    ],
+    "bonne": "Eau, aliment, chaleur, santé",
+    "fausses": [
+     "La couleur des plumes",
+     "Rien, ça ira mieux"
+    ],
+    "refutations": {
+     "La couleur des plumes": "q3-n1",
+     "Rien, ça ira mieux": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Vérifier : eau, aliment, chaleur, santé",
+     "Chercher vite la cause",
+     "Un doute : le vétérinaire"
+    ],
+    "pourquoi": "Si le poids est trop bas, on vérifie l'eau, l'aliment, la chaleur et la santé.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Eau",
+       "Aliment",
+       "Chaleur et santé"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "4 vérifications"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "cause trouvée vite",
+        "taille": 1.0
+       },
+       {
+        "label": "attendre",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

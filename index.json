@@ -1,6 +1,6 @@
 {
  "format": 1,
- "maj": "2026-12-01T20:28:11.189669+00:00",
+ "maj": "2026-12-01T21:49:36.569104+00:00",
  "lecons": [
   {
    "id": "metiers.elevage.poulet-chair.m01.l01",
@@ -112,6 +112,20 @@
     "scene": "lecons/metiers.elevage.poulet-chair.m02.l02/scene.json",
     "quiz": "lecons/metiers.elevage.poulet-chair.m02.l02/quiz.json",
     "questions": "lecons/metiers.elevage.poulet-chair.m02.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m02.l03",
+   "titre": "Peser et suivre la croissance",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 2,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m02.l03/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m02.l03/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m02.l03/questions.json"
    }
   },
   {
