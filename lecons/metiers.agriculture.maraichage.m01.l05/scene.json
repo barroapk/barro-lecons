@@ -1,0 +1,237 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0105",
+ "titre": "La pépinière : faire naître ses plants",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! La tomate, le chou et l'oignon ne se sèment pas directement au jardin. Ils naissent d'abord dans la pépinière, un petit coin protégé où l'on soigne les jeunes plants.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LA PÉPINIÈRE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:pepiniere"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Pourquoi une pépinière : les graines sont petites et fragiles. Semées serré au même endroit, elles sont faciles à arroser et à protéger.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-pep",
+     "zone": "droite",
+     "ancre": {
+      "mot": "graines"
+     },
+     "texte": "PÉPINIÈRE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-pep",
+     "zone": "droite",
+     "ancre": {
+      "mot": "serré"
+     },
+     "texte": "semer serré, protéger",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Prépare une petite planche, avec une terre fine et du compost bien mûr. Trace de petits sillons, peu profonds, et sème les graines dedans.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-pepiniere-1",
+     "ancre": {
+      "mot": "prépare"
+     },
+     "media": "img:recit:agriculture:maraichage-pepiniere-1",
+     "dessin": "dessin:recit:agriculture:maraichage-pepiniere-1"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Recouvre-les d'une fine couche de terre, à peine un demi-centimètre. Puis arrose doucement, avec un arrosoir à pomme fine.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-prof",
+     "zone": "droite",
+     "ancre": {
+      "mot": "fine"
+     },
+     "texte": "semis : ~0,5 cm de terre",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Protège la pépinière du soleil trop fort avec une ombrière légère, en paille ou en feuilles de palmier. Les graines lèvent en une semaine environ.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-pepiniere-2",
+     "ancre": {
+      "mot": "protège"
+     },
+     "media": "img:recit:agriculture:maraichage-pepiniere-2",
+     "dessin": "dessin:recit:agriculture:maraichage-pepiniere-2"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Le moment venu, tu vas repiquer : sortir les jeunes plants de la pépinière, pour les planter dans les planches du jardin.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-repiq",
+     "zone": "bas",
+     "ancre": {
+      "mot": "repiquer"
+     },
+     "texte": "REPIQUER = de la pépinière au jardin",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:repiquer"
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Arrose matin et soir, doucement. Une à deux semaines avant de repiquer, enlève l'ombrière petit à petit : les plants s'habituent au plein soleil.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-ombre",
+     "zone": "droite",
+     "ancre": {
+      "mot": "enlève"
+     },
+     "texte": "enlever l'ombrière peu à peu",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Pour la tomate, on repique après quatre à six semaines de pépinière, quand le plant a quelques vraies feuilles et qu'il est solide.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-tomate",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tomate"
+     },
+     "texte": "tomate : 4 à 6 semaines",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Repique le soir, à la fraîche, et arrose tout de suite : le plant souffre beaucoup moins.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-pepiniere-3",
+     "ancre": {
+      "mot": "soir"
+     },
+     "media": "img:recit:agriculture:maraichage-pepiniere-3",
+     "dessin": "dessin:recit:agriculture:maraichage-pepiniere-3"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Retiens : un semis serré à l'ombre légère, un arrosage doux, puis le repiquage le soir, quand le plant est solide.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "c-pep",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "semis serré · ombre légère · repiquer le soir",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Bravo, tu as fini le premier module ! Tu sais choisir ton terrain, faire ton compost, préparer tes planches et ta pépinière. Dans le prochain module, nous cultiverons et soignerons tes légumes.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "bravo"
+     },
+     "texte": "MODULE 1 TERMINÉ !",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "module"
+     },
+     "cible": "bravo"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

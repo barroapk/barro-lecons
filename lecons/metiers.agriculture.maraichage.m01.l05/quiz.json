@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0105-quiz",
+ "pour_scene": "maraichage-scene-0105",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce qu'une pépinière ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "La pépinière, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le marché, c'est pour vendre. La pépinière, c'est là où naissent les jeunes plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Un champ de mil se sème directement. La pépinière est un petit coin protégé pour les plants fragiles.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Les graines de tomate, de chou ou d'oignon sont petites et fragiles.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "En pépinière, elles sont semées serré, faciles à arroser et à protéger.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Quand les plants sont solides, on les installe au jardin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "À quelle profondeur semer en pépinière ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "On recouvre les graines de combien de terre ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "C'est beaucoup trop profond : la petite graine n'arrivera jamais à sortir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Sans terre, la graine sèche au soleil ou part avec l'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Une petite graine a peu de force pour pousser.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Une fine couche de terre la protège, sans l'étouffer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Puis on arrose doucement, avec une pomme fine.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Combien de temps la tomate reste-t-elle en pépinière ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Pour la tomate, quand repiquer ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Deux jours, la graine n'a même pas levé : elle lève en une semaine environ.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Six mois, c'est beaucoup trop : le plant deviendrait trop grand et trop serré.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "La graine lève en une semaine environ.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Le plant grandit ensuite en pépinière, quatre à six semaines.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "On repique quand il a quelques vraies feuilles et qu'il est solide.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quand repiquer dans la journée ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "À quel moment de la journée faut-il repiquer ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "À midi, le soleil brûle le jeune plant, qui n'a pas encore de racines installées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Le moment compte : le soir, le plant a toute la nuit pour se remettre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le jeune plant est fragile juste après le repiquage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Le soir, il a la fraîcheur de la nuit pour s'installer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "On arrose tout de suite après.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'une pépinière ?",
+     "La pépinière, c'est quoi ?"
+    ],
+    "bonne": "Un coin protégé où naissent les jeunes plants",
+    "fausses": [
+     "Un marché aux légumes",
+     "Un grand champ de mil"
+    ],
+    "refutations": {
+     "Un marché aux légumes": "q1-n1",
+     "Un grand champ de mil": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Petit coin protégé",
+     "Semis serré",
+     "Puis repiquer au jardin"
+    ],
+    "pourquoi": "La pépinière est un petit coin protégé où l'on fait naître les jeunes plants.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Semer serré",
+       "Soigner",
+       "Repiquer"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "petit coin protégé"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pertes en pépinière",
+        "taille": 0.3
+       },
+       {
+        "label": "pertes en semis direct",
+        "taille": 1.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "À quelle profondeur semer en pépinière ?",
+     "On recouvre les graines de combien de terre ?"
+    ],
+    "bonne": "À peine un demi-centimètre",
+    "fausses": [
+     "La longueur d'une main",
+     "Sans terre dessus"
+    ],
+    "refutations": {
+     "La longueur d'une main": "q2-n1",
+     "Sans terre dessus": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "~0,5 cm de terre",
+     "Protéger sans étouffer",
+     "Arrosage doux"
+    ],
+    "pourquoi": "On recouvre les graines d'à peine un demi-centimètre de terre fine.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "~0,5 cm"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "fine couche",
+        "taille": 1.0
+       },
+       {
+        "label": "trop profond",
+        "taille": 0.2
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Sillon",
+       "Graine",
+       "Terre fine"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Combien de temps la tomate reste-t-elle en pépinière ?",
+     "Pour la tomate, quand repiquer ?"
+    ],
+    "bonne": "Quatre à six semaines",
+    "fausses": [
+     "Deux jours",
+     "Six mois"
+    ],
+    "refutations": {
+     "Deux jours": "q3-n1",
+     "Six mois": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Levée : ~1 semaine",
+     "Pépinière : 4 à 6 semaines",
+     "Repiquer un plant solide"
+    ],
+    "pourquoi": "La tomate reste quatre à six semaines en pépinière avant d'être repiquée.",
+    "figures": [
+     {
+      "type": "intervalle",
+      "min": "4 sem.",
+      "centre": "5 sem.",
+      "max": "6 sem.",
+      "label": "4 à 6 semaines"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Semis",
+       "Levée",
+       "Repiquage"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "plant solide"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quand repiquer dans la journée ?",
+     "À quel moment de la journée faut-il repiquer ?"
+    ],
+    "bonne": "Le soir, à la fraîche",
+    "fausses": [
+     "À midi, en plein soleil",
+     "N'importe quand"
+    ],
+    "refutations": {
+     "À midi, en plein soleil": "q4-n1",
+     "N'importe quand": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Repiquer le soir",
+     "Arroser tout de suite",
+     "La nuit aide le plant"
+    ],
+    "pourquoi": "On repique le soir, à la fraîche, puis on arrose tout de suite.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Soir",
+       "Repiquer",
+       "Arroser"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "repiqué le soir",
+        "taille": 1.0
+       },
+       {
+        "label": "repiqué à midi",
+        "taille": 0.3
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "la fraîcheur aide"
+     }
+    ]
+   }
+  ]
+ }
+}

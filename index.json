@@ -1,7 +1,77 @@
 {
  "format": 1,
- "maj": "2026-12-02T08:46:30.599597+00:00",
+ "maj": "2026-12-02T16:41:56.836439+00:00",
  "lecons": [
+  {
+   "id": "metiers.agriculture.maraichage.m01.l01",
+   "titre": "Le maraîchage : un métier qui nourrit et rapporte",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 1,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m01.l01/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m01.l01/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m01.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m01.l02",
+   "titre": "Choisir son terrain et son eau",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 1,
+   "ordre": 2,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m01.l02/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m01.l02/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m01.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m01.l03",
+   "titre": "Faire son compost",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 1,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m01.l03/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m01.l03/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m01.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m01.l04",
+   "titre": "Préparer les planches",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 1,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m01.l04/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m01.l04/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m01.l04/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m01.l05",
+   "titre": "La pépinière : faire naître ses plants",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 1,
+   "ordre": 5,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m01.l05/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m01.l05/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m01.l05/questions.json"
+   }
+  },
   {
    "id": "metiers.elevage.poulet-chair.m01.l01",
    "titre": "Qu'est-ce qu'un poulet de chair ?",

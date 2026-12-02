@@ -1,0 +1,251 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0104",
+ "titre": "Préparer les planches",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, nous préparons les planches. Une planche de culture, c'est une bande de terre bien travaillée, entourée d'allées, où l'on sème et où l'on plante.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "PRÉPARER LES PLANCHES",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:planche"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Une planche fait environ un mètre de large. Ainsi, de chaque côté, ta main atteint le milieu, sans marcher dessus.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-planche",
+     "zone": "droite",
+     "ancre": {
+      "mot": "large"
+     },
+     "texte": "PLANCHE ≈ 1 m de large",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Sa longueur dépend de ton terrain, souvent cinq à dix mètres. Entre deux planches, laisse une allée d'environ un demi-mètre pour passer.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-long",
+     "zone": "droite",
+     "ancre": {
+      "mot": "longueur"
+     },
+     "texte": "longueur : 5 à 10 m",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-allee",
+     "zone": "droite",
+     "ancre": {
+      "mot": "allée"
+     },
+     "texte": "allée ≈ 50 cm",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Ne marche jamais sur une planche. Les pieds tassent la terre, et l'eau et les racines ne passent plus.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-pieds",
+     "zone": "bas",
+     "ancre": {
+      "mot": "jamais"
+     },
+     "texte": "ne jamais marcher sur la planche",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "racines"
+     },
+     "cible": "r-pieds"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Ensuite, bêche la planche et casse bien les mottes. C'est ameublir la terre : la rendre légère et aérée, pour que les racines s'y enfoncent.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-ameub",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ameublir"
+     },
+     "texte": "AMEUBLIR = terre légère",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:ameublir"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Regarde Awa préparer sa planche.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-planche-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-planche-1",
+     "dessin": "dessin:recit:agriculture:maraichage-planche-1"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Elle enlève les cailloux et les racines d'herbes. Puis elle étale le compost, environ deux à trois kilos par mètre carré, et le mélange à la terre.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-planche-2",
+     "ancre": {
+      "mot": "étale"
+     },
+     "media": "img:recit:agriculture:maraichage-planche-2",
+     "dessin": "dessin:recit:agriculture:maraichage-planche-2"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Elle termine en nivelant avec le râteau, puis elle arrose. Sa planche est prête, souple comme un coussin.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "elle"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-compost",
+     "zone": "bas",
+     "ancre": {
+      "mot": "râteau"
+     },
+     "texte": "compost : 2 à 3 kg par m²",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Si ton sol est très sableux, fais des planches un peu creusées, pour garder l'eau. S'il est lourd et garde l'eau, fais des planches surélevées.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-sable",
+     "zone": "droite",
+     "ancre": {
+      "mot": "sableux"
+     },
+     "texte": "sol sableux : planche creusée",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-lourd",
+     "zone": "droite",
+     "ancre": {
+      "mot": "surélevées"
+     },
+     "texte": "sol lourd : planche surélevée",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Retiens : un mètre de large, des allées pour marcher, une terre ameublie et nourrie de compost.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-planche",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "1 m · allées · ameublir · compost",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Avant la prochaine leçon, prépare une petite planche pour t'entraîner. Dans la prochaine leçon, nous ferons naître tes jeunes plants.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : la pépinière",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

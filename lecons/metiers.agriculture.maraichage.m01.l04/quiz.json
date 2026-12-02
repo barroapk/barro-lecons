@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0104-quiz",
+ "pour_scene": "maraichage-scene-0104",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Quelle largeur pour une planche ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Une planche de culture fait environ quelle largeur ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Trop large : tu ne peux plus atteindre le milieu sans marcher sur la planche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Trop étroit : tu perds beaucoup de place dans les allées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Avec un mètre, ta main atteint le milieu depuis chaque allée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Tu travailles sans jamais tasser la terre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "La longueur, elle, dépend de ton terrain.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Peut-on marcher sur une planche ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Marcher sur la planche, est-ce un problème ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Les pieds tassent la terre : l'eau entre mal et les racines poussent mal.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Pieds nus ou chaussés, le poids tasse la terre de la même façon.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Une terre tassée devient dure comme une piste.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "L'eau ruisselle au lieu d'entrer, et les racines restent courtes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "C'est pour cela qu'on laisse des allées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que veut dire ameublir la terre ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Ameublir, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "C'est l'inverse : une terre dure empêche les racines de s'enfoncer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Le mot fait penser aux meubles, mais il veut dire rendre la terre légère et aérée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "On bêche, puis on casse les mottes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "L'air et l'eau entrent, et les racines s'enfoncent facilement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Une terre ameublie donne des légumes plus beaux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Combien de compost mettre sur une planche ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Quelle quantité de compost par mètre carré ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Une poignée, c'est bien trop peu : la terre reste pauvre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "C'est trop : on mélange une couche raisonnable à la terre, pas un tas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Pour un mètre carré, deux à trois kilos, soit environ un petit seau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On l'étale, puis on le mélange à la terre ameublie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Chaque nouvelle culture, on en remet un peu.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Quelle largeur pour une planche ?",
+     "Une planche de culture fait environ quelle largeur ?"
+    ],
+    "bonne": "Environ un mètre",
+    "fausses": [
+     "Trois mètres",
+     "Vingt centimètres"
+    ],
+    "refutations": {
+     "Trois mètres": "q1-n1",
+     "Vingt centimètres": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "≈ 1 m de large",
+     "Atteindre le milieu",
+     "Ne pas marcher dessus"
+    ],
+    "pourquoi": "Une planche fait environ un mètre de large, pour atteindre le milieu sans marcher dessus.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "≈ 1 m"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "1 m",
+        "taille": 1.0
+       },
+       {
+        "label": "3 m : trop large",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Allée",
+       "Planche",
+       "Allée"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Peut-on marcher sur une planche ?",
+     "Marcher sur la planche, est-ce un problème ?"
+    ],
+    "bonne": "Jamais : les pieds tassent la terre",
+    "fausses": [
+     "Oui, sans problème",
+     "Seulement pieds nus"
+    ],
+    "refutations": {
+     "Oui, sans problème": "q2-n1",
+     "Seulement pieds nus": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Jamais sur la planche",
+     "Terre tassée = racines courtes",
+     "Marcher dans les allées"
+    ],
+    "pourquoi": "On ne marche jamais sur une planche : les pieds tassent la terre.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "terre souple",
+        "taille": 1.0
+       },
+       {
+        "label": "terre tassée",
+        "taille": 0.3
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "allées pour marcher"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Allée",
+       "Main",
+       "Planche"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que veut dire ameublir la terre ?",
+     "Ameublir, c'est quoi ?"
+    ],
+    "bonne": "La rendre légère et aérée",
+    "fausses": [
+     "La rendre dure et lisse",
+     "Y poser des meubles"
+    ],
+    "refutations": {
+     "La rendre dure et lisse": "q3-n1",
+     "Y poser des meubles": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Bêcher, casser les mottes",
+     "Air et eau entrent",
+     "Racines profondes"
+    ],
+    "pourquoi": "Ameublir la terre, c'est la rendre légère et aérée.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Bêcher",
+       "Casser les mottes",
+       "Terre légère"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "légère = racines profondes"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "terre ameublie",
+        "taille": 1.0
+       },
+       {
+        "label": "terre dure",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Combien de compost mettre sur une planche ?",
+     "Quelle quantité de compost par mètre carré ?"
+    ],
+    "bonne": "Environ deux à trois kilos par mètre carré",
+    "fausses": [
+     "Une seule poignée pour toute la planche",
+     "Une couche épaisse comme le bras"
+    ],
+    "refutations": {
+     "Une seule poignée pour toute la planche": "q4-n1",
+     "Une couche épaisse comme le bras": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "2 à 3 kg par m²",
+     "Étaler puis mélanger",
+     "En remettre à chaque culture"
+    ],
+    "pourquoi": "On met environ deux à trois kilos de compost par mètre carré, mélangés à la terre.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "2 à 3 kg / m²"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Étaler",
+       "Mélanger",
+       "Niveler"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bonne dose",
+        "taille": 1.0
+       },
+       {
+        "label": "une poignée",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

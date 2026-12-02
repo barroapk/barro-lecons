@@ -1,0 +1,284 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0102",
+ "titre": "Choisir son terrain et son eau",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Un bon jardin commence par un bon endroit. Aujourd'hui, tu vas apprendre à choisir ton terrain et ton eau.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "TERRAIN ET EAU",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Première règle : le soleil. Les légumes ont besoin de beaucoup de lumière. Choisis un endroit au soleil la plus grande partie de la journée, loin des grands arbres.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "soleil"
+     },
+     "texte": "1. SOLEIL",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "arbres"
+     },
+     "texte": "loin des grands arbres",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Deuxième règle : l'eau tout près. En saison sèche, tu arroses chaque jour. Si l'eau est loin, tu t'épuises à porter des seaux.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "deuxième"
+     },
+     "texte": "2. EAU PROCHE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chaque"
+     },
+     "texte": "arroser chaque jour",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "L'eau peut venir d'un puits, d'un forage, c'est-à-dire un trou profond creusé par une machine, ou d'une retenue d'eau, comme un barrage.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-eau",
+     "zone": "bas",
+     "ancre": {
+      "mot": "puits"
+     },
+     "texte": "puits · forage · barrage",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:forage"
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Troisième règle : une terre légère. Prends une poignée de terre humide et serre-la. Si elle s'émiette un peu quand tu ouvres la main, c'est bon.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "troisième"
+     },
+     "texte": "3. TERRE LÉGÈRE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ouvres"
+     },
+     "texte": "elle s'émiette = bon",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Si elle colle comme de la pâte, elle est trop lourde : l'eau y reste, et les racines pourrissent. Il faudra l'enrichir, nous verrons comment.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-colle",
+     "zone": "bas",
+     "ancre": {
+      "mot": "colle"
+     },
+     "texte": "colle comme de la pâte = trop lourde",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Évite aussi les creux où l'eau stagne après la pluie, et les terrains au bord d'une route poussiéreuse.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "évite"
+     },
+     "cible": "r-eau"
+    },
+    {
+     "type": "board.write",
+     "id": "r-eviter",
+     "zone": "bas",
+     "ancre": {
+      "mot": "stagne"
+     },
+     "texte": "éviter : eau qui stagne, poussière",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde Awa visiter deux terrains.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-awa-3",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-awa-3",
+     "dessin": "dessin:recit:agriculture:maraichage-awa-3"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Le premier est à l'ombre d'un grand manguier. Le second est au soleil, à quelques pas d'un puits. Elle choisit le second, sans hésiter.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-awa-4",
+     "ancre": {
+      "mot": "choisit"
+     },
+     "media": "img:recit:agriculture:maraichage-awa-4",
+     "dessin": "dessin:recit:agriculture:maraichage-awa-4"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Puis elle pense à la clôture. Une clôture solide, en grillage ou en branches épineuses, garde les chèvres et les poules hors du jardin.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "puis"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-cloture",
+     "zone": "bas",
+     "ancre": {
+      "mot": "clôture",
+      "n": 2
+     },
+     "texte": "clôture : chèvres et poules dehors",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens les trois règles : soleil, eau proche, terre légère. Et pose une bonne clôture avant de semer.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-regles",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "soleil + eau + terre légère + clôture",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "clôture"
+     },
+     "cible": "c-regles"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, fais le test de la poignée de terre sur ton terrain. Dans la prochaine leçon, nous verrons comment nourrir la terre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : faire son compost",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

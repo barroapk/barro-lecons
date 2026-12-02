@@ -1,0 +1,173 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0102-questions",
+ "pour_scene": "maraichage-scene-0102",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Un peu d'ombre le soir peut aider en saison chaude. Mais le matin et le milieu de la journée, les légumes doivent être au soleil.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Place les légumes qui aiment la fraîcheur, comme la laitue, du côté un peu ombragé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Une eau sale peut rendre malades ceux qui mangent les légumes crus, comme la laitue. Préfère l'eau d'un puits ou d'un forage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Si tu n'as pas le choix, demande conseil à l'agent d'agriculture de ta zone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Le chef de quartier, la mairie, ou un groupement de maraîchers connaissent souvent les parcelles libres près de l'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Visite toujours le terrain avant d'accepter, avec les trois règles en tête.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si mon terrain a un peu d'ombre ?",
+   "titre": "Un peu d'ombre ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Soleil le matin et à midi",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "soleil",
+        "taille": 1.0
+       },
+       {
+        "label": "ombre du soir",
+        "taille": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Laitue côté ombre",
+     "figure": {
+      "type": "symbole",
+      "label": "laitue aime la fraîcheur"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Peut-on arroser avec l'eau d'un marigot ?",
+   "titre": "L'eau du marigot ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Eau propre pour les légumes crus",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau de puits",
+        "taille": 1.0
+       },
+       {
+        "label": "eau sale",
+        "taille": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Demander à l'agent d'agriculture",
+     "figure": {
+      "type": "symbole",
+      "label": "conseil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Qui peut m'aider à trouver un terrain ?",
+   "titre": "Trouver un terrain ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Chef de quartier, mairie, groupement",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Demander",
+       "Visiter",
+       "Choisir"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Visiter avec les trois règles",
+     "figure": {
+      "type": "symbole",
+      "label": "soleil, eau, terre"
+     }
+    }
+   ]
+  }
+ ]
+}

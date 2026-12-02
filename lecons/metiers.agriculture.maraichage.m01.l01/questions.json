@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0101-questions",
+ "pour_scene": "maraichage-scene-0101",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Non. Pour un petit jardin, il faut des outils simples, une daba, un arrosoir, un râteau, et des semences. Le compost, tu le fabriques toi-même.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Commence petit, puis agrandis ton jardin avec l'argent de tes premières ventes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Tu peux louer ou emprunter une petite parcelle près d'un point d'eau. Demande au chef de quartier ou au groupement des maraîchers.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Les groupements partagent souvent l'eau et les conseils : c'est une bonne porte d'entrée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Cela dépend du légume. La laitue se récolte vite, en quelques semaines. La tomate demande plusieurs mois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Pour avoir de l'argent régulièrement, mélange un légume rapide et un légume plus long.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Faut-il beaucoup d'argent pour commencer ?",
+   "titre": "Beaucoup d'argent ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Des outils simples suffisent",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Daba",
+       "Arrosoir",
+       "Semences"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Grandir avec ses ventes",
+     "figure": {
+      "type": "symbole",
+      "label": "petit d'abord"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si je n'ai pas de terrain ?",
+   "titre": "Pas de terrain ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Louer ou emprunter une parcelle",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Demander",
+       "Louer",
+       "Cultiver"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Rejoindre un groupement",
+     "figure": {
+      "type": "symbole",
+      "label": "ensemble, c'est plus facile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Combien de temps avant de gagner de l'argent ?",
+   "titre": "Combien de temps ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Laitue rapide, tomate plus longue",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "tomate",
+        "taille": 1.0
+       },
+       {
+        "label": "laitue",
+        "taille": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Mélanger rapide et long",
+     "figure": {
+      "type": "symbole",
+      "label": "rapide + long"
+     }
+    }
+   ]
+  }
+ ]
+}

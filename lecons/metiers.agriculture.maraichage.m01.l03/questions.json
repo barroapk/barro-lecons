@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0103-questions",
+ "pour_scene": "maraichage-scene-0103",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Chez les éleveurs voisins : ils nettoient souvent leurs enclos et donnent ou vendent le fumier pour peu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Tu peux aussi l'échanger contre quelques légumes : tout le monde y gagne.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Couvre ton tas avec de la paille, des feuilles de palmier ou des branches. Il gardera son humidité.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Arrose-le un peu plus souvent pendant les grosses chaleurs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Mieux vaut attendre. Un compost pas encore mûr peut gêner les jeunes plantes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Pour ne jamais en manquer, commence un nouveau tas chaque mois.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Où trouver du fumier ?",
+   "titre": "Le fumier ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Chez les éleveurs voisins",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Enclos",
+       "Fumier",
+       "Compost"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Échanger contre des légumes",
+     "figure": {
+      "type": "symbole",
+      "label": "échange"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si je n'ai pas de coin à l'ombre ?",
+   "titre": "Pas d'ombre ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Couvrir le tas",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Paille",
+       "Feuilles",
+       "Branches"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Arroser plus souvent",
+     "figure": {
+      "type": "symbole",
+      "label": "plus d'eau quand il fait chaud"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Peut-on utiliser le compost avant qu'il soit prêt ?",
+   "titre": "Avant qu'il soit prêt ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Attendre qu'il soit prêt",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "compost mûr",
+        "taille": 1.0
+       },
+       {
+        "label": "compost pas mûr",
+        "taille": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Un nouveau tas chaque mois",
+     "figure": {
+      "type": "symbole",
+      "label": "un tas par mois"
+     }
+    }
+   ]
+  }
+ ]
+}

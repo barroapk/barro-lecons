@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.agriculture.maraichage.m01.l01",
+ "titre": "Le maraîchage : un métier qui nourrit et rapporte",
+ "categorie": "metiers",
+ "domaine": "agriculture",
+ "parcours": "maraichage",
+ "module": 1,
+ "ordre": 1,
+ "statut": "publiee",
+ "auteur": "claude"
+}

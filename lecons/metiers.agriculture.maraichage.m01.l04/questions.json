@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0104-questions",
+ "pour_scene": "maraichage-scene-0104",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Une daba ou une bêche pour retourner la terre, un râteau pour niveler, et un arrosoir. Une brouette aide pour le compost.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Range tes outils à l'abri et nettoie-les : ils dureront des années.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Arrose-la bien la veille : le lendemain, elle sera plus facile à bêcher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Chaque saison, le compost la rendra plus souple.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Commence avec quelques planches, par exemple quatre à six, selon ton eau et ton temps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Mieux vaut peu de planches bien soignées que beaucoup de planches négligées.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Quels outils faut-il ?",
+   "titre": "Les outils ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Daba, râteau, arrosoir",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Daba",
+       "Râteau",
+       "Arrosoir"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Ranger et nettoyer",
+     "figure": {
+      "type": "symbole",
+      "label": "outils propres"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si la terre est très dure ?",
+   "titre": "Terre dure ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Arroser la veille",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Arroser le soir",
+       "Attendre",
+       "Bêcher le matin"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Le compost assouplit la terre",
+     "figure": {
+      "type": "symbole",
+      "label": "compost = terre souple"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Combien de planches pour débuter ?",
+   "titre": "Combien de planches ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Quatre à six pour commencer",
+     "figure": {
+      "type": "symbole",
+      "label": "4 à 6 planches"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Peu mais bien soignées",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "peu et bien soignées",
+        "taille": 1.0
+       },
+       {
+        "label": "beaucoup et négligées",
+        "taille": 0.4
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

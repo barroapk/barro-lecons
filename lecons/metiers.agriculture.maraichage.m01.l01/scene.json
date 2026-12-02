@@ -1,0 +1,281 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0101",
+ "titre": "Le maraîchage : un métier qui nourrit et rapporte",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, tu commences un nouveau métier : le maraîchage. Le maraîchage, c'est cultiver des légumes pour les manger, et surtout pour les vendre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LE MARAÎCHAGE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:maraichage"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le maraîcher, c'est la personne qui fait ce métier. Avec un petit jardin bien tenu, il nourrit sa famille et gagne de l'argent chaque semaine au marché.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-marai",
+     "zone": "droite",
+     "ancre": {
+      "mot": "maraîcher"
+     },
+     "texte": "LE MARAÎCHER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-marai",
+     "zone": "droite",
+     "ancre": {
+      "mot": "semaine"
+     },
+     "texte": "nourrit la famille + vend",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Au Burkina, la saison sèche est le grand moment du maraîchage. Il y a peu de légumes, alors les prix montent pour ceux qui ont de l'eau.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-saison",
+     "zone": "droite",
+     "ancre": {
+      "mot": "sèche"
+     },
+     "texte": "saison sèche = bons prix",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Choisis les légumes que les gens achètent tous les jours : la tomate, l'oignon, le chou, la laitue et le gombo.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "l1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tomate"
+     },
+     "texte": "tomate · oignon · chou",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "l2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "laitue"
+     },
+     "texte": "laitue · gombo",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Pour débuter, ne plante pas tout. Commence par deux ou trois légumes que tu connais bien, et que ton marché demande.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-debut",
+     "zone": "bas",
+     "ancre": {
+      "mot": "débuter"
+     },
+     "texte": "débuter : 2 ou 3 légumes",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Le travail suit toujours le même cycle, comme une roue qui tourne. D'abord, on prépare la terre. Ensuite, on sème et on fait pousser les jeunes plants.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "travail"
+     },
+     "cible": "r-debut"
+    },
+    {
+     "type": "board.write",
+     "id": "c1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prépare"
+     },
+     "texte": "1. préparer la terre",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "c2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sème"
+     },
+     "texte": "2. semer, faire pousser",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Puis on arrose et on soigne chaque jour. Enfin, on récolte les légumes mûrs, et on les vend frais, avant qu'ils s'abîment.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "arrose"
+     },
+     "texte": "3. arroser, soigner",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "c4",
+     "zone": "bas",
+     "ancre": {
+      "mot": "récolte"
+     },
+     "texte": "4. récolter",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "c5",
+     "zone": "bas",
+     "ancre": {
+      "mot": "vend"
+     },
+     "texte": "5. vendre frais",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde Awa. L'an passé, elle a commencé avec un petit jardin derrière sa maison.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-awa-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-awa-1",
+     "dessin": "dessin:recit:agriculture:maraichage-awa-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle a choisi la tomate et l'oignon, ce que son marché achète le plus. Chaque samedi, elle vend ses légumes frais, et elle met une partie de l'argent de côté.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-awa-2",
+     "ancre": {
+      "mot": "choisi"
+     },
+     "media": "img:recit:agriculture:maraichage-awa-2",
+     "dessin": "dessin:recit:agriculture:maraichage-awa-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Retiens : un petit jardin bien tenu rapporte plus qu'un grand jardin mal soigné.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "c-petit",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "petit et bien tenu > grand et mal soigné",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Avant la prochaine leçon, va au marché et note les trois légumes que les gens achètent le plus. Dans la prochaine leçon, nous choisirons ton terrain et ton eau.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : terrain et eau",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

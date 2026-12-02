@@ -1,0 +1,177 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0105-questions",
+ "pour_scene": "maraichage-scene-0105",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Dans une boutique d'intrants agricoles sérieuse. Vérifie que le sachet est bien fermé, et regarde la date.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Une bonne semence coûte un peu plus cher, mais elle lève mieux : tu gagnes au final.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "La laitue passe souvent aussi par la pépinière. Le gombo et le haricot, eux, se sèment directement dans la planche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Nous verrons le semis direct dans le prochain module.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Souvent, ils sont trop serrés, ou ils manquent de lumière. Éclaircis un peu, et allège l'ombrière.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Vérifie aussi que la terre n'est ni trop sèche, ni trempée.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Où acheter de bonnes semences ?",
+   "titre": "Les semences ?",
+   "a_partir_de": "v3",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Boutique sérieuse, sachet fermé",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Boutique",
+       "Sachet fermé",
+       "Date vérifiée"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Une bonne semence rapporte",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bonne semence",
+        "taille": 1.0
+       },
+       {
+        "label": "semence douteuse",
+        "taille": 0.5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et la laitue, le gombo ?",
+   "titre": "Laitue, gombo ?",
+   "a_partir_de": "v1",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Gombo et haricot : semis direct",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pépinière : tomate, chou, oignon",
+        "taille": 1.0
+       },
+       {
+        "label": "direct : gombo, haricot",
+        "taille": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Semis direct au module 2",
+     "figure": {
+      "type": "symbole",
+      "label": "bientôt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Mes plants sont jaunes et maigres, pourquoi ?",
+   "titre": "Plants jaunes ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Trop serrés ou trop d'ombre",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Éclaircir",
+       "Plus de lumière",
+       "Plants verts"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Ni trop sec ni trempé",
+     "figure": {
+      "type": "symbole",
+      "label": "arrosage juste"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0103",
+ "titre": "Faire son compost",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, un atelier : fabriquer ton compost. Le compost, c'est la nourriture naturelle de la terre : des restes de plantes et du fumier, les crottes des animaux, qui pourrissent lentement.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "FAIRE SON COMPOST",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:compost",
+    "maraichage:fumier"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Avec du compost, la terre garde mieux l'eau, et tes légumes poussent plus forts. Et il ne coûte presque rien.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-compost",
+     "zone": "droite",
+     "ancre": {
+      "mot": "compost"
+     },
+     "texte": "COMPOST",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-compost",
+     "zone": "droite",
+     "ancre": {
+      "mot": "garde"
+     },
+     "texte": "garde l'eau, nourrit les plantes",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Rassemble deux sortes de matières. Les matières vertes : herbes fraîches, épluchures, feuilles. Et les matières sèches : paille, tiges de mil, feuilles mortes.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-compost-1",
+     "ancre": {
+      "mot": "rassemble"
+     },
+     "media": "img:recit:agriculture:maraichage-compost-1",
+     "dessin": "dessin:recit:agriculture:maraichage-compost-1"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Ajoute du fumier de chèvre, de mouton ou de poule, et un peu de vieille terre.",
+   "commandes": []
+  },
+  {
+   "id": "v5",
+   "texte": "Choisis un coin à l'ombre, près de l'eau. Monte le tas en couches : une couche sèche, une couche verte, un peu de fumier, puis recommence.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-compost-2",
+     "ancre": {
+      "mot": "couches"
+     },
+     "media": "img:recit:agriculture:maraichage-compost-2",
+     "dessin": "dessin:recit:agriculture:maraichage-compost-2"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Arrose chaque couche. Le tas doit être humide comme une éponge essorée, jamais trempé.",
+   "commandes": []
+  },
+  {
+   "id": "v7",
+   "texte": "Toutes les deux à trois semaines, retourne le tas avec la pelle : l'air entre, et le compost se fait plus vite.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-compost-3",
+     "ancre": {
+      "mot": "retourne"
+     },
+     "media": "img:recit:agriculture:maraichage-compost-3",
+     "dessin": "dessin:recit:agriculture:maraichage-compost-3"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Après environ deux mois et demi, le compost est prêt : il est noir, il s'émiette, et il sent la feuille morte.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "après"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-pret",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prêt"
+     },
+     "texte": "prêt : noir, s'émiette, odeur de feuille morte",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Voici la recette au tableau. Retiens bien les trois gestes : des couches, de l'eau, et de l'air.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "r-pret"
+    },
+    {
+     "type": "board.write",
+     "id": "f1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "recette"
+     },
+     "texte": "couches : sec + vert + fumier",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "humide comme une éponge",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "couches"
+     },
+     "texte": "retourner toutes les 2-3 semaines",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "gestes"
+     },
+     "texte": "prêt en ~2 mois ½",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Attention : ne mets ni plastique, ni verre, ni restes de viande. Ils ne pourrissent pas bien, et ils attirent les chiens.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-non",
+     "zone": "bas",
+     "ancre": {
+      "mot": "attention"
+     },
+     "texte": "jamais : plastique, verre, viande",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "attention"
+     },
+     "cible": "r-non"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Avant la prochaine leçon, commence ton tas de compost. Dans la prochaine leçon, nous préparerons la terre où vivront tes légumes.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : préparer les planches",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

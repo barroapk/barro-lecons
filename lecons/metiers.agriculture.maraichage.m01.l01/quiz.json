@@ -1,0 +1,551 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0101-quiz",
+ "pour_scene": "maraichage-scene-0101",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce que le maraîchage ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Le maraîchage, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Élever des poulets, c'est l'élevage. Le maraîchage, c'est la culture des légumes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Non, le maraîcher vend ce qu'il cultive : des légumes frais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le maraîcher cultive des légumes : tomate, oignon, chou, laitue, gombo.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Une partie nourrit sa famille, le reste se vend au marché.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "C'est un métier qu'on peut commencer petit, derrière sa maison.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Quelle saison est le grand moment du maraîchage ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "À quelle saison les légumes se vendent-ils le mieux ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "En saison des pluies, beaucoup de gens cultivent : il y a plein de légumes, et les prix baissent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Non : en saison sèche, il y a peu de légumes, donc ceux qui ont de l'eau vendent mieux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "En saison sèche, peu de gens peuvent arroser : les légumes deviennent rares.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Ce qui est rare se vend plus cher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "C'est pour cela que l'eau est la clé du maraîchage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Pour débuter, combien de légumes cultiver ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Quand on commence, combien de légumes faut-il choisir ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Trop de légumes d'un coup, c'est trop de travail et d'erreurs. On commence par deux ou trois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Un légume que personne n'achète ne rapporte rien. Choisis ce que ton marché demande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Avec peu de légumes, tu apprends bien chacun d'eux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Choisis ceux que les gens achètent tous les jours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Quand tu maîtrises, tu ajoutes d'autres légumes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quel est le bon ordre du travail ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Dans quel ordre se fait le travail au jardin ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "On ne peut pas vendre ce qui n'a pas encore poussé. On commence toujours par préparer la terre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "La récolte vient à la fin. D'abord la terre, puis les semis, puis les soins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le cycle tourne comme une roue : chaque étape prépare la suivante.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Une terre mal préparée donne de petits légumes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Et des légumes non vendus à temps s'abîment.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que le maraîchage ?",
+     "Le maraîchage, c'est quoi ?"
+    ],
+    "bonne": "Cultiver des légumes pour manger et vendre",
+    "fausses": [
+     "Élever des poulets",
+     "Vendre des habits"
+    ],
+    "refutations": {
+     "Élever des poulets": "q1-n1",
+     "Vendre des habits": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Cultiver des légumes",
+     "Manger et vendre",
+     "Commencer petit"
+    ],
+    "pourquoi": "Le maraîchage, c'est cultiver des légumes pour les manger et les vendre.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Cultiver",
+       "Récolter",
+       "Vendre"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "légumes = repas + argent"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "légumes vendus",
+        "taille": 1.0
+       },
+       {
+        "label": "légumes mangés",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Quelle saison est le grand moment du maraîchage ?",
+     "À quelle saison les légumes se vendent-ils le mieux ?"
+    ],
+    "bonne": "La saison sèche",
+    "fausses": [
+     "La saison des pluies",
+     "Toutes les saisons, pareil"
+    ],
+    "refutations": {
+     "La saison des pluies": "q2-n1",
+     "Toutes les saisons, pareil": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Saison sèche = légumes rares",
+     "Rare = plus cher",
+     "L'eau est la clé"
+    ],
+    "pourquoi": "La saison sèche est le grand moment du maraîchage : les légumes y sont rares et se vendent mieux.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix en saison sèche",
+        "taille": 1.0
+       },
+       {
+        "label": "prix en saison des pluies",
+        "taille": 0.5
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "eau = clé"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Peu de légumes",
+       "Prix hauts",
+       "Bon gain"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Pour débuter, combien de légumes cultiver ?",
+     "Quand on commence, combien de légumes faut-il choisir ?"
+    ],
+    "bonne": "Deux ou trois que tu connais",
+    "fausses": [
+     "Tous les légumes possibles",
+     "Un légume que personne n'achète"
+    ],
+    "refutations": {
+     "Tous les légumes possibles": "q3-n1",
+     "Un légume que personne n'achète": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "2 ou 3 légumes",
+     "Ceux que le marché demande",
+     "Ajouter plus tard"
+    ],
+    "pourquoi": "Pour débuter, on choisit deux ou trois légumes qu'on connaît et que le marché demande.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "2 ou 3 légumes"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Apprendre",
+       "Maîtriser",
+       "Ajouter"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "peu et bien",
+        "taille": 1.0
+       },
+       {
+        "label": "tout à la fois",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quel est le bon ordre du travail ?",
+     "Dans quel ordre se fait le travail au jardin ?"
+    ],
+    "bonne": "Préparer, semer, soigner, récolter, vendre",
+    "fausses": [
+     "Vendre, puis semer",
+     "Récolter, puis préparer"
+    ],
+    "refutations": {
+     "Vendre, puis semer": "q4-n1",
+     "Récolter, puis préparer": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Préparer → semer → soigner",
+     "→ récolter → vendre",
+     "Chaque étape compte"
+    ],
+    "pourquoi": "Le travail suit le cycle : préparer, semer, soigner, récolter, puis vendre.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Préparer",
+       "Semer, soigner",
+       "Récolter",
+       "Vendre"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "une roue qui tourne"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "terre bien préparée",
+        "taille": 1.0
+       },
+       {
+        "label": "terre négligée",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

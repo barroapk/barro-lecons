@@ -1,0 +1,548 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0103-quiz",
+ "pour_scene": "maraichage-scene-0103",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce que le compost ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Le compost, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le compost ne s'achète pas : tu le fabriques toi-même, avec des restes de plantes et du fumier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "La terre de route est pauvre et poussiéreuse. Le compost, ce sont des restes qui pourrissent et nourrissent la terre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le compost vient de restes de plantes et de fumier qui pourrissent lentement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Il nourrit la terre, et l'aide à garder l'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Il coûte presque rien : juste ton travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Comment doit être l'humidité du tas ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Le tas de compost doit être humide comment ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Un tas trempé manque d'air : il pourrit mal et sent mauvais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Un tas sec ne se décompose pas : rien ne se passe pendant des mois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Les petites bêtes qui font le compost ont besoin d'eau et d'air.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Trop d'eau chasse l'air, pas assez d'eau les arrête.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Le bon repère : une éponge qu'on vient d'essorer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Pourquoi retourner le tas ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "À quoi sert de retourner le compost ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "On ne cache rien : retourner fait entrer l'air, et le compost se fait plus vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Si : sans air, le compost est lent et sent mauvais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "En retournant, on mélange, et l'air entre au cœur du tas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Le compost mûrit alors plus vite et sans mauvaise odeur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Toutes les deux à trois semaines, un coup de pelle suffit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Comment reconnaître un compost prêt ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Quand le compost est-il prêt ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Vert et frais, ce sont encore des herbes : le compost n'a pas commencé à mûrir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Une mauvaise odeur montre un tas trop mouillé ou sans air. Un compost prêt sent la feuille morte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Il faut environ deux mois et demi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On ne reconnaît plus les herbes et les feuilles du départ.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Il est noir, il s'émiette, et il sent bon la feuille morte.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que le compost ?",
+     "Le compost, c'est quoi ?"
+    ],
+    "bonne": "La nourriture naturelle de la terre",
+    "fausses": [
+     "Un engrais acheté en boutique",
+     "De la terre de route"
+    ],
+    "refutations": {
+     "Un engrais acheté en boutique": "q1-n1",
+     "De la terre de route": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Restes de plantes + fumier",
+     "Nourrit la terre",
+     "Presque gratuit"
+    ],
+    "pourquoi": "Le compost est la nourriture naturelle de la terre, fabriquée avec des restes de plantes et du fumier.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Restes",
+       "Tas",
+       "Compost"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "gratuit et naturel"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "terre avec compost",
+        "taille": 1.0
+       },
+       {
+        "label": "terre sans compost",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Comment doit être l'humidité du tas ?",
+     "Le tas de compost doit être humide comment ?"
+    ],
+    "bonne": "Comme une éponge essorée",
+    "fausses": [
+     "Trempé dans l'eau",
+     "Tout sec"
+    ],
+    "refutations": {
+     "Trempé dans l'eau": "q2-n1",
+     "Tout sec": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Humide, pas trempé",
+     "Eau + air",
+     "Repère : éponge essorée"
+    ],
+    "pourquoi": "Le tas doit rester humide comme une éponge essorée, jamais trempé ni sec.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "éponge essorée",
+        "taille": 1.0
+       },
+       {
+        "label": "trempé",
+        "taille": 0.4
+       },
+       {
+        "label": "sec",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "humide, pas trempé"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Arroser",
+       "Toucher",
+       "Ajuster"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi retourner le tas ?",
+     "À quoi sert de retourner le compost ?"
+    ],
+    "bonne": "Pour faire entrer l'air",
+    "fausses": [
+     "Pour le cacher",
+     "Ça ne sert à rien"
+    ],
+    "refutations": {
+     "Pour le cacher": "q3-n1",
+     "Ça ne sert à rien": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Retourner = de l'air",
+     "Plus rapide, sans odeur",
+     "Toutes les 2-3 semaines"
+    ],
+    "pourquoi": "On retourne le tas pour y faire entrer l'air, et le compost se fait plus vite.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Retourner",
+       "Air",
+       "Compost rapide"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "air = vitesse"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "tas retourné",
+        "taille": 1.0
+       },
+       {
+        "label": "tas oublié",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Comment reconnaître un compost prêt ?",
+     "Quand le compost est-il prêt ?"
+    ],
+    "bonne": "Noir, il s'émiette, odeur de feuille morte",
+    "fausses": [
+     "Vert et frais",
+     "Il sent très mauvais"
+    ],
+    "refutations": {
+     "Vert et frais": "q4-n1",
+     "Il sent très mauvais": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "~2 mois ½",
+     "Noir et friable",
+     "Odeur de feuille morte"
+    ],
+    "pourquoi": "Un compost prêt est noir, s'émiette, et sent la feuille morte, après environ deux mois et demi.",
+    "figures": [
+     {
+      "type": "intervalle",
+      "min": "2 mois",
+      "centre": "2 mois ½",
+      "max": "3 mois",
+      "label": "environ 2 mois ½"
+     },
+     {
+      "type": "symbole",
+      "label": "noir, friable, bonne odeur"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Tas",
+       "Retourner",
+       "Prêt"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
