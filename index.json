@@ -1,6 +1,6 @@
 {
  "format": 1,
- "maj": "2026-12-02T18:10:12.078940+00:00",
+ "maj": "2026-12-02T22:42:37.487429+00:00",
  "lecons": [
   {
    "id": "metiers.agriculture.maraichage.m01.l01",
@@ -448,6 +448,20 @@
     "scene": "lecons/metiers.reparation.telephone.m01.l03/scene.json",
     "quiz": "lecons/metiers.reparation.telephone.m01.l03/quiz.json",
     "questions": "lecons/metiers.reparation.telephone.m01.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m01.l04",
+   "titre": "Faire un diagnostic",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 1,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m01.l04/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m01.l04/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m01.l04/questions.json"
    }
   },
   {

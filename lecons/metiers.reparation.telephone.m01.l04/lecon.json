@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m01.l04",
+ "titre": "Faire un diagnostic",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 1,
+ "ordre": 4,
+ "statut": "publiee",
+ "auteur": "claude"
+}

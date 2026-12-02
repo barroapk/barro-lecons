@@ -1,0 +1,303 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0104",
+ "titre": "Faire un diagnostic",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, tu apprends à faire un diagnostic : chercher et trouver la panne, avant de réparer quoi que ce soit.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LE DIAGNOSTIC",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:diagnostic"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Première étape : écouter le client. Fais-le raconter ce qui s'est passé : une chute, de l'eau, un mauvais chargeur, ou une panne venue toute seule.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "écouter"
+     },
+     "texte": "1. ÉCOUTER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chute"
+     },
+     "texte": "chute · eau · chargeur",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Note aussi depuis quand la panne existe, et si quelqu'un a déjà ouvert le téléphone. Un téléphone déjà ouvert cache parfois des vis manquantes ou une pièce de copie.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-ouvert",
+     "zone": "bas",
+     "ancre": {
+      "mot": "ouvert"
+     },
+     "texte": "déjà ouvert ? à noter",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Deuxième étape : tester avant d'ouvrir. Allume le téléphone, touche l'écran partout, appelle, écoute le son, branche le chargeur, et prends une photo.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tester"
+     },
+     "texte": "2. TESTER AVANT D'OUVRIR",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "photo"
+     },
+     "texte": "écran · appel · son · charge · photo",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Ce test montre aussi ce qui marchait déjà mal. Si la caméra était déjà en panne, tu le notes devant le client : personne ne pourra dire après que c'est ta faute.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "test"
+     },
+     "cible": "r-ouvert"
+    },
+    {
+     "type": "board.write",
+     "id": "r-avant",
+     "zone": "bas",
+     "ancre": {
+      "mot": "notes"
+     },
+     "texte": "noter ce qui marchait mal avant",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Regarde Issa. Une cliente arrive : son téléphone ne charge plus.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-diag-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m1-diag-1",
+     "dessin": "dessin:recit:reparation:telephone-m1-diag-1"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Issa l'écoute, puis il essaie son propre câble. Avec sa lampe, il regarde dans le connecteur : il est plein de poussière.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-diag-2",
+     "ancre": {
+      "mot": "lampe"
+     },
+     "media": "img:recit:reparation:telephone-m1-diag-2",
+     "dessin": "dessin:recit:reparation:telephone-m1-diag-2"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Troisième étape : noter la panne. Sur une fiche, Issa écrit le nom et le numéro de la cliente, la marque et le modèle, la panne, et l'état du téléphone, avec ses rayures.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "troisième"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "fiche"
+     },
+     "texte": "3. NOTER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "marque"
+     },
+     "texte": "client · modèle · panne · état",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Quatrième étape : le devis. Un devis, c'est le prix annoncé avant le travail, avec la pièce et la main-d'œuvre. Le client dit oui ou non, et tu ne répares rien sans son accord.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "quatrième"
+     },
+     "texte": "4. DEVIS",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "accord"
+     },
+     "cible": "n4"
+    }
+   ],
+   "definit": [
+    "telephone:devis"
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Par exemple : une pièce à trois mille francs, plus deux mille de main-d'œuvre, le devis fait cinq mille francs CFA. Ces prix sont des exemples : refais-les avec les prix de ton marché.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "cible": "r-avant"
+    },
+    {
+     "type": "board.write",
+     "id": "r-ex",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "texte": "pièce 3 000 + travail 2 000 = 5 000 FCFA (exemple)",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens les quatre étapes : écouter, tester avant d'ouvrir, noter, puis donner le devis. Pas de devis accepté, pas de réparation.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-diag",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "écouter → tester → noter → devis",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Bravo, tu as fini le premier module ! Avant le prochain module, entraîne-toi à remplir une fiche avec le téléphone d'un proche. Dans le prochain module, nous verrons les pannes courantes, et comment les réparer.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "bravo"
+     },
+     "texte": "MODULE 1 TERMINÉ !",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "pannes"
+     },
+     "texte": "Suite : les pannes courantes",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

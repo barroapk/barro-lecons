@@ -1,0 +1,553 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0104-quiz",
+ "pour_scene": "telephone-scene-0104",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce qu'un diagnostic ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Faire un diagnostic, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Changer des pièces au hasard coûte cher. Le diagnostic, c'est trouver la vraie panne d'abord.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "L'argent vient après. Le diagnostic, c'est chercher la panne.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "On écoute, on teste, on cherche la pièce en cause.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "On ne répare qu'une fois la panne trouvée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Ainsi, on ne change pas une pièce pour rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pourquoi tester avant d'ouvrir ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Avant d'ouvrir le téléphone, pourquoi le tester ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Sauter le test, c'est risquer de chercher au mauvais endroit, ou d'être accusé d'une panne d'avant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "On teste la caméra en prenant une photo, jamais en regardant les photos du client.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Le test montre où chercher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Il montre aussi ce qui était déjà en panne.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Tu le notes devant le client : pas de dispute après.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Qu'est-ce qu'un devis ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Le devis, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Après, c'est trop tard : le client doit connaître le prix avant, pour dire oui ou non.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Le reçu prouve qu'on a payé. Le devis annonce le prix avant le travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le devis compte la pièce et la main-d'œuvre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "On le donne avant de commencer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Le client accepte, ou il refuse.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quand commences-tu la réparation ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "À quel moment peux-tu réparer ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Sans accord, le client peut refuser de payer. On attend son oui sur le devis.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Le client doit savoir ce que tu fais et combien il paiera. D'abord son accord.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Tu écoutes, tu testes, tu notes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Tu donnes le devis.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Et seulement après son oui, tu répares.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'un diagnostic ?",
+     "Faire un diagnostic, c'est quoi ?"
+    ],
+    "bonne": "Chercher et trouver la panne avant de réparer",
+    "fausses": [
+     "Changer toutes les pièces",
+     "Encaisser l'argent du client"
+    ],
+    "refutations": {
+     "Changer toutes les pièces": "q1-n1",
+     "Encaisser l'argent du client": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Chercher",
+     "Trouver",
+     "Puis réparer"
+    ],
+    "pourquoi": "Le diagnostic, c'est chercher et trouver la panne avant de réparer.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Écouter",
+       "Tester",
+       "Trouver la panne"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "trouver avant de réparer"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "diagnostic d'abord",
+        "taille": 1.0
+       },
+       {
+        "label": "pièces au hasard",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi tester avant d'ouvrir ?",
+     "Avant d'ouvrir le téléphone, pourquoi le tester ?"
+    ],
+    "bonne": "Pour voir la panne et ce qui marchait déjà mal",
+    "fausses": [
+     "Pour gagner du temps, on peut sauter le test",
+     "Pour regarder les photos du client"
+    ],
+    "refutations": {
+     "Pour gagner du temps, on peut sauter le test": "q2-n1",
+     "Pour regarder les photos du client": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Savoir où chercher",
+     "Voir les pannes d'avant",
+     "Noter devant le client"
+    ],
+    "pourquoi": "On teste avant d'ouvrir pour voir la panne, et ce qui marchait déjà mal.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Allumer",
+       "Tester",
+       "Noter"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "tester = se protéger"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "test avant",
+        "taille": 1.0
+       },
+       {
+        "label": "pas de test",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'un devis ?",
+     "Le devis, c'est quoi ?"
+    ],
+    "bonne": "Le prix annoncé avant le travail",
+    "fausses": [
+     "Le prix décidé après la réparation",
+     "Un reçu de paiement"
+    ],
+    "refutations": {
+     "Le prix décidé après la réparation": "q3-n1",
+     "Un reçu de paiement": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Pièce + main-d'œuvre",
+     "Avant le travail",
+     "Le client décide"
+    ],
+    "pourquoi": "Le devis est le prix annoncé au client avant le travail.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "pièce + main-d'œuvre = devis"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Diagnostic",
+       "Devis",
+       "Accord",
+       "Réparation"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix annoncé",
+        "taille": 1.0
+       },
+       {
+        "label": "prix surprise",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quand commences-tu la réparation ?",
+     "À quel moment peux-tu réparer ?"
+    ],
+    "bonne": "Après l'accord du client sur le devis",
+    "fausses": [
+     "Dès que le client pose le téléphone",
+     "Quand j'ai le temps, sans le prévenir"
+    ],
+    "refutations": {
+     "Dès que le client pose le téléphone": "q4-n1",
+     "Quand j'ai le temps, sans le prévenir": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Écouter, tester, noter",
+     "Devis",
+     "Oui du client → réparer"
+    ],
+    "pourquoi": "On ne répare qu'après l'accord du client sur le devis.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Écouter",
+       "Tester",
+       "Noter",
+       "Devis",
+       "Réparer"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pas d'accord, pas de réparation"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "avec accord",
+        "taille": 1.0
+       },
+       {
+        "label": "sans accord",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

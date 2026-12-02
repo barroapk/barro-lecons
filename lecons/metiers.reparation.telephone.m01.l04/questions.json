@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0104-questions",
+ "pour_scene": "telephone-scene-0104",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Il reprend son téléphone, dans l'état où il l'a apporté. Si tu fais payer le diagnostic, dis-le avant de commencer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Remonte bien tout ce que tu as ouvert, avec toutes les vis : le client repart sans mauvaise surprise.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Arrête-toi et appelle le client. Explique la nouvelle panne, donne un nouveau devis, et attends son accord.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Ne change jamais le prix sans prévenir : c'est ainsi qu'on perd la confiance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Branche-le sur un chargeur qui marche, et attends quelques minutes : une batterie très vide met parfois du temps à réagir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "S'il ne réagit toujours pas, note-le sur la fiche devant le client. Nous verrons cette panne dans le prochain module.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si le client refuse le devis ?",
+   "titre": "Devis refusé ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Rendre le téléphone tel quel",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Devis refusé",
+       "Remonter",
+       "Rendre"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Tout remonter",
+     "figure": {
+      "type": "symbole",
+      "label": "même état qu'à l'arrivée"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si je trouve une autre panne en réparant ?",
+   "titre": "Autre panne ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Appeler, nouveau devis",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Arrêter",
+       "Appeler",
+       "Nouveau devis"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Jamais de prix surprise",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "client prévenu",
+        "taille": 1.0
+       },
+       {
+        "label": "prix surprise",
+        "taille": 0.2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Le téléphone ne s'allume pas du tout. Comment le tester ?",
+   "titre": "Il ne s'allume pas ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Charger et attendre",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Brancher",
+       "Attendre",
+       "Réessayer"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Noter devant le client",
+     "figure": {
+      "type": "symbole",
+      "label": "ne s'allume pas = à noter"
+     }
+    }
+   ]
+  }
+ ]
+}
