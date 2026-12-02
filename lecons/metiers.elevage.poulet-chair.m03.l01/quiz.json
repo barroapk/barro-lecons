@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-12-quiz",
+ "pour_scene": "poulet-chair-scene-12",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Lequel de ces signes montre un poulet malade ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Comment reconnaître un poulet malade ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Un poulet qui court et picore est en bonne santé : c'est exactement ce qu'on veut voir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Boire beaucoup par forte chaleur, c'est normal : le poulet se rafraîchit en buvant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le poulet malade se cache : il reste seul, ne bouge presque plus, et ses plumes sont gonflées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Pense à toi quand tu as de la fièvre : tu restes couché, tu n'as plus faim. Le poulet aussi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Regarde tes poulets chaque matin : un malade repéré tôt, c'est une bande sauvée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Tu vois un poulet malade. Quel est le premier geste ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Que faire d'abord avec un poulet malade ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Si tu le laisses avec les autres, la maladie peut passer à toute la bande. On l'isole tout de suite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Un médicament au hasard peut ne servir à rien, et coûter cher. C'est le vétérinaire qui dit quoi donner.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Isoler, c'est mettre le malade à part, loin des autres, pour protéger la bande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Ensuite, appelle le vétérinaire et note ce que tu as vu dans ton cahier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Lave-toi les mains après avoir touché un poulet malade.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Plusieurs poulets meurent le même jour. Qu'en penser ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Que veut dire plusieurs morts en un seul jour ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Non : un mort de temps en temps peut arriver, mais plusieurs le même jour, c'est le signe d'une maladie grave.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Attendre, c'est laisser la maladie gagner toute la bande. Il faut appeler le vétérinaire tout de suite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Certaines maladies tuent beaucoup de poulets en quelques jours. Chaque heure compte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Appelle le vétérinaire tout de suite, et dis-lui combien de poulets sont morts et ce que tu as vu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "C'est pour cela qu'on compte les morts chaque jour dans le cahier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que faire des poulets morts ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Un poulet est mort. Que fais-tu ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Un poulet mort laissé sur place répand les microbes chez les autres. On l'enlève tout de suite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Jamais : un poulet mort de maladie ne se vend pas et ne se mange pas. On le brûle ou on l'enterre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "On enlève les morts dès qu'on les voit, avec des gants ou un sac.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On les brûle ou on les enterre profond, loin du poulailler et des puits.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Jamais de poulet malade ou mort dans l'assiette d'un client.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Lequel de ces signes montre un poulet malade ?",
+     "Comment reconnaître un poulet malade ?"
+    ],
+    "bonne": "Seul dans un coin, plumes ébouriffées",
+    "fausses": [
+     "Il court et picore",
+     "Il boit beaucoup quand il fait chaud"
+    ],
+    "refutations": {
+     "Il court et picore": "q1-n1",
+     "Il boit beaucoup quand il fait chaud": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Seul, plumes ébouriffées",
+     "Ne mange plus, boit peu",
+     "Regarder chaque matin"
+    ],
+    "pourquoi": "Un poulet malade reste seul dans un coin, les plumes ébouriffées, et ne mange plus.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vif",
+        "taille": 1.0
+       },
+       {
+        "label": "malade",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "seul + plumes gonflées"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Observer",
+       "Repérer",
+       "Agir"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Tu vois un poulet malade. Quel est le premier geste ?",
+     "Que faire d'abord avec un poulet malade ?"
+    ],
+    "bonne": "L'isoler des autres",
+    "fausses": [
+     "Le laisser avec les autres",
+     "Lui donner un médicament au hasard"
+    ],
+    "refutations": {
+     "Le laisser avec les autres": "q2-n1",
+     "Lui donner un médicament au hasard": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Isoler le malade",
+     "Appeler le vétérinaire",
+     "Se laver les mains"
+    ],
+    "pourquoi": "Le premier geste est d'isoler le poulet malade, puis d'appeler le vétérinaire.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Isoler",
+       "Appeler",
+       "Noter"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "à part = bande protégée"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "isolé",
+        "taille": 1.0
+       },
+       {
+        "label": "au milieu des autres",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Plusieurs poulets meurent le même jour. Qu'en penser ?",
+     "Que veut dire plusieurs morts en un seul jour ?"
+    ],
+    "bonne": "C'est une urgence",
+    "fausses": [
+     "C'est normal",
+     "On attend une semaine"
+    ],
+    "refutations": {
+     "C'est normal": "q3-n1",
+     "On attend une semaine": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Plusieurs morts = urgence",
+     "Appeler le vétérinaire tout de suite",
+     "Compter les morts chaque jour"
+    ],
+    "pourquoi": "Plusieurs morts le même jour, c'est une urgence : on appelle le vétérinaire tout de suite.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "plusieurs morts = urgence"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Compter",
+       "Alerter",
+       "Agir vite"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "agir le jour même",
+        "taille": 1.0
+       },
+       {
+        "label": "attendre",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que faire des poulets morts ?",
+     "Un poulet est mort. Que fais-tu ?"
+    ],
+    "bonne": "Les enlever, puis les brûler ou les enterrer",
+    "fausses": [
+     "Les laisser dans le poulailler",
+     "Les vendre au marché"
+    ],
+    "refutations": {
+     "Les laisser dans le poulailler": "q4-n1",
+     "Les vendre au marché": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Enlever tout de suite",
+     "Brûler ou enterrer loin",
+     "Jamais vendre un mort"
+    ],
+    "pourquoi": "Les poulets morts s'enlèvent tout de suite, puis on les brûle ou on les enterre loin du poulailler.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Enlever",
+       "Éloigner",
+       "Brûler ou enterrer"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "jamais vendu"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "enlevé",
+        "taille": 1.0
+       },
+       {
+        "label": "laissé sur place",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

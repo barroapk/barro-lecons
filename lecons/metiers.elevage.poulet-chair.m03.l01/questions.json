@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-12-questions",
+ "pour_scene": "poulet-chair-scene-12",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Appelle-le quand même au téléphone : décris ce que tu vois, combien sont malades, et combien sont morts. Tu peux aussi envoyer une photo.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Garde son numéro, et celui de l'agent d'élevage le plus proche, avant même l'arrivée des poussins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Non. Un poulet malade ou mort de maladie ne se mange pas et ne se vend pas : il peut rendre les gens malades.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Et après un médicament, il faut attendre le nombre de jours donné par le vétérinaire avant de vendre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Un simple carton percé, ou une petite cage de grillage, avec un peu de litière, de l'eau et de l'aliment, suffit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Place-la loin des autres poulets, à l'ombre, et lave-toi les mains après chaque visite.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si le vétérinaire est loin ?",
+   "titre": "Vétérinaire loin ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Appeler et envoyer une photo",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Décrire",
+       "Photo",
+       "Conseil"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Garder les numéros à l'avance",
+     "figure": {
+      "type": "symbole",
+      "label": "numéro prêt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Peut-on manger un poulet malade ?",
+   "titre": "Manger un malade ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Jamais dans l'assiette",
+     "figure": {
+      "type": "symbole",
+      "label": "malade = ni vendu ni mangé"
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Attendre après un médicament",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Médicament",
+       "Attendre",
+       "Vendre"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Comment fabriquer une cage pour isoler ?",
+   "titre": "Une cage ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Carton percé ou petite cage",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "carton percé",
+        "taille": 1.0
+       },
+       {
+        "label": "petite cage",
+        "taille": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Loin, à l'ombre, mains lavées",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Loin",
+       "Ombre",
+       "Mains lavées"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

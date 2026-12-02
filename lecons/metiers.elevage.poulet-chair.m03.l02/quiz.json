@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-13-quiz",
+ "pour_scene": "poulet-chair-scene-13",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "À quoi sert un vaccin ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Pourquoi vacciner ses poulets ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le vaccin ne guérit pas : il prépare le corps avant la maladie. Il se donne aux poulets en bonne santé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Le vaccin ne fait pas grossir : il protège contre une maladie précise.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le vaccin apprend au corps du poulet à reconnaître la maladie, pour se défendre quand elle arrive.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Pense aux vaccins des enfants au centre de santé : on les fait avant la maladie, pas après.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Contre Newcastle et Gumboro, aucun médicament ne guérit : seul le vaccin protège.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Comment garder un vaccin jusqu'au poulailler ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Où mettre le vaccin après l'achat ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Le soleil chauffe le vaccin, et un vaccin chauffé ne protège plus. On le garde au froid.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Dans la poche, le vaccin se réchauffe vite. On le transporte dans une glacière.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "C'est la chaîne du froid : le vaccin reste au froid du vendeur jusqu'au poulailler.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Achète-le juste avant de vacciner, et transporte-le dans une glacière avec de la glace.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Un vaccin qui a chauffé a l'air normal, mais il ne sert plus à rien : c'est de l'argent perdu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Pourquoi laver les abreuvoirs sans savon avant de vacciner ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Avant le vaccin, pourquoi pas de savon dans les abreuvoirs ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "C'est l'inverse : le savon, le désinfectant et le chlore tuent le vaccin dans l'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Si, ça change tout : un reste de savon peut rendre le vaccin inutile.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "La veille, on lave les abreuvoirs à l'eau claire seulement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "L'eau du vaccin doit être propre, fraîche, et sans chlore.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Comme ça, chaque goutte de vaccin reste efficace.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Qui fixe le programme de vaccination ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Qui décide des dates des vaccins ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Le vendeur de maïs connaît le maïs, pas les maladies des poulets. Le programme, c'est le vétérinaire.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Vacciner au hasard, c'est risquer de perdre ta bande. Le vétérinaire fixe les dates.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le vétérinaire connaît les maladies de ta région et tes poussins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Demande-lui son programme dès l'achat des poussins, et écris les dates dans ton cahier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "L'exemple du cours, sept, quatorze et vingt et un jours, est un repère, pas une règle.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "À quoi sert un vaccin ?",
+     "Pourquoi vacciner ses poulets ?"
+    ],
+    "bonne": "À empêcher une maladie d'arriver",
+    "fausses": [
+     "À guérir un poulet déjà malade",
+     "À faire grossir les poulets"
+    ],
+    "refutations": {
+     "À guérir un poulet déjà malade": "q1-n1",
+     "À faire grossir les poulets": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Le vaccin prévient, il ne guérit pas",
+     "Se donne aux poulets en bonne santé",
+     "Newcastle, Gumboro : seul le vaccin"
+    ],
+    "pourquoi": "Le vaccin sert à empêcher une maladie d'arriver : il se donne avant, pas après.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Vaccin",
+       "Le corps apprend",
+       "Protégé"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "prévenir, pas guérir"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bande vaccinée",
+        "taille": 1.0
+       },
+       {
+        "label": "bande non vaccinée",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Comment garder un vaccin jusqu'au poulailler ?",
+     "Où mettre le vaccin après l'achat ?"
+    ],
+    "bonne": "Au froid, dans une glacière",
+    "fausses": [
+     "Au soleil",
+     "Dans la poche"
+    ],
+    "refutations": {
+     "Au soleil": "q2-n1",
+     "Dans la poche": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Chaîne du froid",
+     "Glacière avec glace",
+     "Vaccin chauffé = inutile"
+    ],
+    "pourquoi": "Le vaccin se garde au froid, dans une glacière, du vendeur jusqu'au poulailler.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Vendeur",
+       "Glacière",
+       "Poulailler"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "froid = efficace"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "au froid",
+        "taille": 1.0
+       },
+       {
+        "label": "chauffé",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi laver les abreuvoirs sans savon avant de vacciner ?",
+     "Avant le vaccin, pourquoi pas de savon dans les abreuvoirs ?"
+    ],
+    "bonne": "Le savon tue le vaccin",
+    "fausses": [
+     "Le savon aide le vaccin",
+     "Ça ne change rien"
+    ],
+    "refutations": {
+     "Le savon aide le vaccin": "q3-n1",
+     "Ça ne change rien": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Eau claire, sans savon",
+     "Eau sans chlore",
+     "Vaccin efficace"
+    ],
+    "pourquoi": "Le savon, le désinfectant et le chlore tuent le vaccin : on lave les abreuvoirs à l'eau claire.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "pas de savon"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Laver à l'eau claire",
+       "Eau sans chlore",
+       "Vaccin"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau claire",
+        "taille": 1.0
+       },
+       {
+        "label": "eau savonneuse",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Qui fixe le programme de vaccination ?",
+     "Qui décide des dates des vaccins ?"
+    ],
+    "bonne": "Le vétérinaire",
+    "fausses": [
+     "Le vendeur de maïs",
+     "Personne, au hasard"
+    ],
+    "refutations": {
+     "Le vendeur de maïs": "q4-n1",
+     "Personne, au hasard": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Le vétérinaire fixe le programme",
+     "Le demander dès l'achat",
+     "Écrire les dates"
+    ],
+    "pourquoi": "C'est le vétérinaire qui fixe le programme de vaccination, selon ta région et tes poussins.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "programme = vétérinaire"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Achat",
+       "Programme",
+       "Dates au cahier"
+      ]
+     },
+     {
+      "type": "intervalle",
+      "min": "J7",
+      "centre": "J14",
+      "max": "J21",
+      "label": "exemple de dates"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-13-questions",
+ "pour_scene": "poulet-chair-scene-13",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Un flacon de vaccin sert souvent pour beaucoup de poulets. Pour une petite bande, partage un flacon avec d'autres éleveurs le même jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Demande le prix exact à ton vétérinaire, et note-le dans ton cahier : c'est une dépense de la bande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "C'est pour cela qu'on retire l'eau avant : les poulets ont soif et boivent tous vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Mets assez d'abreuvoirs pour que tous puissent boire en même temps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Le chlore, qu'on met dans l'eau du robinet, tue le vaccin. Prends l'eau d'un puits propre, ou laisse l'eau du robinet reposer une nuit à l'air.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Ton vétérinaire peut aussi te donner une poudre qui protège le vaccin dans l'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Combien coûte un vaccin ?",
+   "titre": "Le prix ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Partager un flacon entre éleveurs",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Un flacon",
+       "Plusieurs éleveurs",
+       "Même jour"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Noter le prix au cahier",
+     "figure": {
+      "type": "symbole",
+      "label": "dépense notée"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si un poulet ne boit pas l'eau du vaccin ?",
+   "titre": "Il ne boit pas ?",
+   "a_partir_de": "v12",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Retirer l'eau avant",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Retirer l'eau",
+       "Soif",
+       "Tous boivent"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Assez d'abreuvoirs",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "assez d'abreuvoirs",
+        "taille": 1.0
+       },
+       {
+        "label": "trop peu",
+        "taille": 0.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Pourquoi sans chlore ?",
+   "titre": "Sans chlore ?",
+   "a_partir_de": "v12",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Eau de puits propre ou eau reposée",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Robinet",
+       "Repos une nuit",
+       "Vaccin"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Demander conseil au vétérinaire",
+     "figure": {
+      "type": "symbole",
+      "label": "conseil du vétérinaire"
+     }
+    }
+   ]
+  }
+ ]
+}

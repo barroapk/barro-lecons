@@ -1,0 +1,322 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-12",
+ "titre": "Reconnaître un poulet malade",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Un bon éleveur regarde ses poulets chaque matin. Aujourd'hui, tu vas apprendre à reconnaître un poulet malade, avant que toute la bande soit touchée.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "POULET MALADE ?",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Un poulet en bonne santé est vif : il court, il picore, il boit, et ses plumes sont lisses et propres.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-sain",
+     "zone": "droite",
+     "ancre": {
+      "mot": "santé"
+     },
+     "texte": "EN BONNE SANTÉ",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-sain",
+     "zone": "droite",
+     "ancre": {
+      "mot": "lisses"
+     },
+     "texte": "vif, picore, plumes lisses",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Un poulet malade reste seul dans un coin, les plumes ébouriffées et les yeux à moitié fermés. Il ne mange plus, et il boit peu.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-malade",
+     "zone": "droite",
+     "ancre": {
+      "mot": "malade"
+     },
+     "texte": "MALADE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-coin",
+     "zone": "droite",
+     "ancre": {
+      "mot": "coin"
+     },
+     "texte": "seul dans un coin",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-plumes",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ébouriffées"
+     },
+     "texte": "plumes ébouriffées",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-mange",
+     "zone": "droite",
+     "ancre": {
+      "mot": "mange"
+     },
+     "texte": "ne mange plus",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Regarde aussi les fientes. Des fientes avec du sang, toutes blanches ou très vertes et liquides, c'est un signal d'alarme.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-fientes",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sang"
+     },
+     "texte": "fientes : sang, blanc, vert liquide = alarme",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Écoute aussi leur respiration. Un poulet qui tousse, qui éternue, ou qui respire avec un bruit, est peut-être malade des poumons.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-resp",
+     "zone": "bas",
+     "ancre": {
+      "mot": "tousse"
+     },
+     "texte": "tousse, éternue, respire avec bruit",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Enfin, compte les morts chaque jour. Un mort de temps en temps, cela peut arriver. Mais plusieurs morts le même jour, c'est une urgence.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-urgence",
+     "zone": "bas",
+     "ancre": {
+      "mot": "urgence"
+     },
+     "texte": "plusieurs morts en un jour = URGENCE",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "urgence"
+     },
+     "cible": "c-urgence"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde ce que fait Awa ce matin, en entrant dans son poulailler.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-14",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:elevage:awa-14",
+     "dessin": "dessin:recit:elevage:awa-14"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Elle voit un poulet triste, seul dans un coin. Tout de suite, elle va l'isoler, c'est-à-dire le mettre à part, loin des autres, dans une petite cage.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-15",
+     "ancre": {
+      "mot": "triste"
+     },
+     "media": "img:recit:elevage:awa-15",
+     "dessin": "dessin:recit:elevage:awa-15"
+    }
+   ],
+   "definit": [
+    "isoler"
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Puis elle appelle le vétérinaire, et elle note dans son cahier d'élevage ce qu'elle a vu.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "puis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Retiens les trois gestes : isoler le malade, appeler le vétérinaire, et enlever les morts tout de suite, pour les brûler ou les enterrer loin du poulailler.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "cible": "r-fientes"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "cible": "r-resp"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "cible": "c-urgence"
+    },
+    {
+     "type": "board.write",
+     "id": "g1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "isoler"
+     },
+     "texte": "1. isoler le malade",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "g2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "appeler"
+     },
+     "texte": "2. appeler le vétérinaire",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "g3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "enlever"
+     },
+     "texte": "3. enlever les morts : brûler ou enterrer",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Attention : ne donne jamais un médicament au hasard. Les antibiotiques, des médicaments contre les microbes, se donnent seulement sur conseil du vétérinaire.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-hasard",
+     "zone": "droite",
+     "ancre": {
+      "mot": "hasard"
+     },
+     "texte": "jamais de médicament au hasard",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "antibiotique"
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, observe tes poulets chaque matin pendant cinq minutes. Dans la prochaine leçon, nous verrons comment protéger ta bande avec le vétérinaire.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : les vaccins",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

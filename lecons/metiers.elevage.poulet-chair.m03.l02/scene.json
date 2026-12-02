@@ -1,0 +1,338 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-13",
+ "titre": "Vaccins : travailler avec le vétérinaire",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Certaines maladies peuvent tuer une bande entière en quelques jours. Contre elles, il faut agir avant qu'elles arrivent.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LES VACCINS",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Pour cela, on utilise le vaccin : un produit qui apprend au corps du poulet à se défendre contre une maladie, avant qu'elle n'arrive.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-vaccin",
+     "zone": "droite",
+     "ancre": {
+      "mot": "vaccin"
+     },
+     "texte": "VACCIN",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-vaccin",
+     "zone": "droite",
+     "ancre": {
+      "mot": "défendre"
+     },
+     "texte": "apprend au corps à se défendre",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Chez nous, deux maladies sont très dangereuses. La maladie de Newcastle : les poulets respirent mal, tremblent, et beaucoup meurent très vite.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "m1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "newcastle"
+     },
+     "texte": "NEWCASTLE : respiration, tremblements",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "newcastle"
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "La maladie de Gumboro touche les jeunes poulets : ils deviennent tristes, avec une diarrhée blanche.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "m2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "gumboro"
+     },
+     "texte": "GUMBORO : jeunes, diarrhée blanche",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "gumboro"
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Aucun médicament ne guérit ces deux maladies. Seul le vaccin, donné à temps, protège ta bande.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-vaccin",
+     "zone": "bas",
+     "ancre": {
+      "mot": "protège"
+     },
+     "texte": "pas de remède : seul le vaccin protège",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Voici un exemple de programme, publié dans une étude sur le poulet de chair. Vers sept jours, un vaccin contre les deux maladies en même temps.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "m1"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "m2"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "c-vaccin"
+    },
+    {
+     "type": "board.write",
+     "id": "p1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "sept"
+     },
+     "texte": "vers J7 : Newcastle + Gumboro",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Vers quatorze jours, un rappel contre Gumboro : c'est une deuxième dose du même vaccin. Et vers vingt et un jours, un rappel contre Newcastle.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "p2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "quatorze"
+     },
+     "texte": "vers J14 : rappel Gumboro",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "p3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "vingt"
+     },
+     "texte": "vers J21 : rappel Newcastle",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "rappel"
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Mais attention : c'est ton vétérinaire qui fixe le programme exact, selon ta région et tes poussins. Demande-lui son programme dès l'achat des poussins.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-veto",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exact"
+     },
+     "texte": "programme exact : ton vétérinaire",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "programme",
+      "n": 2
+     },
+     "cible": "r-veto"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Maintenant, un atelier : vacciner dans l'eau de boisson, la méthode la plus simple pour une petite bande.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "atelier-vaccin-1",
+     "ancre": {
+      "mot": "atelier"
+     },
+     "media": "img:recit:elevage:atelier-vaccin-1",
+     "dessin": "dessin:recit:elevage:atelier-vaccin-1"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "D'abord, garde le vaccin au froid, du vendeur jusqu'au poulailler, dans une glacière : c'est la chaîne du froid. Un vaccin qui a chauffé ne protège plus.",
+   "commandes": [],
+   "definit": [
+    "chaine du froid"
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "La veille, lave les abreuvoirs à l'eau claire, sans savon ni désinfectant, car ils tuent le vaccin. Le matin, retire l'eau pendant environ une heure, pour que les poulets aient soif.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "atelier-vaccin-2",
+     "ancre": {
+      "mot": "matin"
+     },
+     "media": "img:recit:elevage:atelier-vaccin-2",
+     "dessin": "dessin:recit:elevage:atelier-vaccin-2"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Mélange le vaccin dans une eau propre et fraîche, sans chlore, en suivant la notice du flacon. Puis remplis les abreuvoirs. Les poulets doivent tout boire en moins de deux heures.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "atelier-vaccin-3",
+     "ancre": {
+      "mot": "mélange"
+     },
+     "media": "img:recit:elevage:atelier-vaccin-3",
+     "dessin": "dessin:recit:elevage:atelier-vaccin-3"
+    }
+   ]
+  },
+  {
+   "id": "v13",
+   "texte": "Retiens trois règles : un vaccin gardé au froid, une eau sans chlore ni savon, et tout bu en moins de deux heures. Note chaque vaccin dans ton cahier.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "s1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "froid"
+     },
+     "texte": "vaccin au froid",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "chlore"
+     },
+     "texte": "eau sans chlore ni savon",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "heures"
+     },
+     "texte": "tout bu en moins de 2 h",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v14",
+   "texte": "Avant la prochaine leçon, trouve le vétérinaire ou l'agent d'élevage le plus proche, et garde son numéro. Dans la prochaine leçon, nous calculerons ce que coûtent tes cinquante poulets.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : calculer ses coûts",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

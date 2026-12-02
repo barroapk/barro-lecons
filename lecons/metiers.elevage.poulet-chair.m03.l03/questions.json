@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-14-questions",
+ "pour_scene": "poulet-chair-scene-14",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Remplace simplement dix-huit mille par ton prix. Le calcul reste le même : quatre sacs fois le prix d'un sac.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Achète plusieurs sacs à la fois, ou avec d'autres éleveurs : le prix est souvent plus bas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Le calcul du cours ne compte que l'argent dépensé. Ce qui reste à la fin, c'est le paiement de ton travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Si tu paies quelqu'un pour t'aider, ajoute son salaire aux dépenses.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Le matériel sert à plusieurs bandes. Partage son prix : par exemple, un abreuvoir qui dure cinq bandes compte pour un cinquième à chaque bande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "L'électricité et l'eau payées pour la bande vont dans le reste des dépenses.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si un sac coûte plus cher chez moi ?",
+   "titre": "Sac plus cher ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Mettre son propre prix",
+     "figure": {
+      "type": "symbole",
+      "label": "4 × ton prix"
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Acheter à plusieurs",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "achat groupé",
+        "taille": 0.85
+       },
+       {
+        "label": "achat seul",
+        "taille": 1.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Faut-il compter mon travail ?",
+   "titre": "Mon travail ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Le bénéfice paie ton travail",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Dépenses",
+       "Vente",
+       "Reste = ton travail"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Un aide payé = une dépense",
+     "figure": {
+      "type": "symbole",
+      "label": "aide payé → dépenses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et l'électricité, le grillage, les abreuvoirs ?",
+   "titre": "Le matériel ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Partager le prix du matériel",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Matériel",
+       "÷ nombre de bandes",
+       "Par bande"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Électricité et eau : dans le reste",
+     "figure": {
+      "type": "symbole",
+      "label": "4e dépense"
+     }
+    }
+   ]
+  }
+ ]
+}

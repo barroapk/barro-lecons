@@ -1,0 +1,452 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-15-quiz",
+ "pour_scene": "poulet-chair-scene-15",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce que la marge ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Comment calcule-t-on la marge sur un poulet ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le prix du poussin n'est qu'une partie des dépenses. La marge, c'est le prix de vente moins le coût de revient.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Le total des dépenses sert à trouver le coût de revient. La marge, c'est ce qui reste après la vente d'un poulet.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "La marge, c'est ce que tu gagnes sur un seul poulet.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Exemple : trois mille deux cents moins deux mille six cents, cela fait six cents francs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Multiplie la marge par les poulets vendus, et tu trouves ton bénéfice.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Quand chercher ses clients ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "À quel moment faut-il trouver des clients ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Le jour de la vente, c'est trop tard : tes poulets attendent, et mangent encore. Cherche tes clients avant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Après la vente, il n'y a plus rien à vendre. Les clients se cherchent pendant la bande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Dès la troisième semaine, tu sais déjà combien de poulets tu auras.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Prends les commandes à l'avance, comme Awa, avec des photos sur ton téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Le jour de la vente, chaque poulet part tout de suite, sans frais en plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que se passe-t-il si tu gardes tes poulets trop longtemps ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Garder ses poulets après six semaines, est-ce une bonne idée ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Non : le poulet mange encore beaucoup, mais grossit moins vite. Chaque jour en plus coûte de l'aliment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Si : chaque jour, le poulet mange de l'aliment, et l'aliment est ta plus grosse dépense.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Après six semaines environ, le poulet grossit moins vite, mais il mange toujours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Chaque jour en plus, c'est de l'aliment payé pour peu de poids gagné.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Vendre au bon moment, c'est garder ta marge.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que la marge ?",
+     "Comment calcule-t-on la marge sur un poulet ?"
+    ],
+    "bonne": "Prix de vente moins coût de revient",
+    "fausses": [
+     "Le prix du poussin",
+     "Le total des dépenses"
+    ],
+    "refutations": {
+     "Le prix du poussin": "q1-n1",
+     "Le total des dépenses": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Marge = prix − coût de revient",
+     "Exemple : 600 F",
+     "Marge × vendus = bénéfice"
+    ],
+    "pourquoi": "La marge, c'est le prix de vente moins le coût de revient d'un poulet.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix de vente",
+        "taille": 1.0
+       },
+       {
+        "label": "coût de revient",
+        "taille": 0.81
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "prix − coût = marge"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Coût",
+       "Prix",
+       "Marge"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Quand chercher ses clients ?",
+     "À quel moment faut-il trouver des clients ?"
+    ],
+    "bonne": "Dès la troisième semaine",
+    "fausses": [
+     "Le jour de la vente",
+     "Après la vente"
+    ],
+    "refutations": {
+     "Le jour de la vente": "q2-n1",
+     "Après la vente": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Clients dès la 3e semaine",
+     "Commandes à l'avance",
+     "Vente rapide"
+    ],
+    "pourquoi": "On cherche ses clients dès la troisième semaine, pour vendre vite le jour venu.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Semaine 3 : clients",
+       "Commandes",
+       "Semaine 6 : vente"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "commandes à l'avance"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "clients trouvés avant",
+        "taille": 1.0
+       },
+       {
+        "label": "le jour même",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que se passe-t-il si tu gardes tes poulets trop longtemps ?",
+     "Garder ses poulets après six semaines, est-ce une bonne idée ?"
+    ],
+    "bonne": "La marge diminue",
+    "fausses": [
+     "Ça rapporte toujours plus",
+     "Ça ne coûte rien"
+    ],
+    "refutations": {
+     "Ça rapporte toujours plus": "q3-n1",
+     "Ça ne coûte rien": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Vendre vers 6 semaines",
+     "Chaque jour en plus coûte",
+     "Bon moment = bonne marge"
+    ],
+    "pourquoi": "Garder ses poulets trop longtemps fait baisser la marge, car ils mangent sans grossir assez.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vendus à 6 semaines",
+        "taille": 1.0
+       },
+       {
+        "label": "gardés trop longtemps",
+        "taille": 0.6
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "le temps coûte"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Semaine 5",
+       "Semaine 6 : vendre",
+       "Après : perte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

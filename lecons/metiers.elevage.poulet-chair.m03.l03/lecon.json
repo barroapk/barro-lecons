@@ -1,0 +1,11 @@
+{
+ "format": 1,
+ "id": "metiers.elevage.poulet-chair.m03.l03",
+ "titre": "Calculer ses coûts pour 50 poulets",
+ "categorie": "metiers",
+ "domaine": "elevage",
+ "parcours": "poulet-chair",
+ "module": 3,
+ "ordre": 3,
+ "statut": "publiee"
+}

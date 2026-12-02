@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-16-questions",
+ "pour_scene": "poulet-chair-scene-16",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Les maraîchers et les cultivateurs l'achètent souvent : c'est un petit revenu en plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Stocke-le en tas couvert, loin du poulailler, en attendant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Choisis une seule chose à améliorer : moins de morts, moins d'aliment gaspillé, ou un meilleur prix de vente.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Note ton objectif en première page de ton nouveau cahier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Tu peux faire une bande plus grande, quand tes bilans sont bons deux ou trois fois de suite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Reviens revoir n'importe quelle leçon : elles restent dans ton téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Où mettre le fumier si je n'ai pas de champ ?",
+   "titre": "Pas de champ ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Vendre le fumier",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Fumier",
+       "Maraîchers",
+       "Petit revenu"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "En tas couvert, loin du poulailler",
+     "figure": {
+      "type": "symbole",
+      "label": "loin et couvert"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Comment améliorer la bande suivante ?",
+   "titre": "Faire mieux ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Une seule amélioration à la fois",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Bilan",
+       "Un point à améliorer",
+       "Bande suivante"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Objectif écrit",
+     "figure": {
+      "type": "symbole",
+      "label": "objectif en page un"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et après ce parcours ?",
+   "titre": "Et après ?",
+   "a_partir_de": "v11",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Grandir pas à pas",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "50 poulets",
+        "taille": 0.5
+       },
+       {
+        "label": "bande plus grande",
+        "taille": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Revoir les leçons",
+     "figure": {
+      "type": "symbole",
+      "label": "toujours disponibles"
+     }
+    }
+   ]
+  }
+ ]
+}

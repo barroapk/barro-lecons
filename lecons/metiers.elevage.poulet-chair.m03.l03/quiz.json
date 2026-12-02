@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-14-quiz",
+ "pour_scene": "poulet-chair-scene-14",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Quelle est la plus grosse dépense d'une bande ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Dans une bande, qu'est-ce qui coûte le plus cher ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Les vaccins coûtent peu à côté de l'aliment. Dans notre exemple, l'aliment coûte bien plus que la moitié du total.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Le transport compte, mais c'est une petite dépense. La plus grosse, c'est l'aliment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Dans l'exemple, l'aliment fait soixante-douze mille francs sur cent vingt-cinq mille cinq cents.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "C'est pour cela qu'il faut le ranger au sec et ne pas le gaspiller.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Comparer les prix des sacs chez plusieurs vendeurs peut beaucoup changer ton bénéfice.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pour le coût de revient, on divise le total par quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Le coût de revient, c'est le total divisé par quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Les poussins morts ne se vendent pas. Pour un vrai calcul, on divise par les poulets vendus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Les sacs ne se vendent pas au client. On divise par les poulets vendus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Le coût de revient, c'est ce que te coûte un poulet, tout compris.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Les poulets morts ont coûté de l'argent, mais ne rapportent rien : ce coût se répartit sur les vivants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Exemple : cent vingt-cinq mille cinq cents divisé par quarante-huit, environ deux mille six cents francs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Combien d'aliment mange un poulet jusqu'à la vente ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Jusqu'à la vente, un poulet mange environ combien d'aliment ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Un demi-kilo, c'est ce qu'il mange en quelques jours seulement. Jusqu'à la vente, c'est environ quatre kilos.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Vingt kilos, c'est beaucoup trop : un poulet de chair mange environ quatre kilos jusqu'à la vente.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Pour cinquante poulets, cela fait environ deux cents kilos, soit quatre sacs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Ce chiffre est un repère : regarde ton cahier pour connaître ce que mangent vraiment tes poulets.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Si tu gardes tes poulets plus longtemps, ils mangent encore plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que se passe-t-il si tu vends sous ton coût de revient ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Vendre moins cher que son coût de revient, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Non : si tu vends moins cher que ce que le poulet t'a coûté, chaque vente te fait perdre de l'argent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Si : sous le coût de revient, plus tu vends, plus tu perds.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le coût de revient est ton plancher : ne descends jamais en dessous.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Si le marché paie moins, cherche à baisser tes dépenses, par exemple l'aliment gaspillé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Ton cahier te montre où va l'argent, pour faire mieux à la bande suivante.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Quelle est la plus grosse dépense d'une bande ?",
+     "Dans une bande, qu'est-ce qui coûte le plus cher ?"
+    ],
+    "bonne": "L'aliment",
+    "fausses": [
+     "Les vaccins",
+     "Le transport"
+    ],
+    "refutations": {
+     "Les vaccins": "q1-n1",
+     "Le transport": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Aliment = plus grosse dépense",
+     "Ne pas gaspiller",
+     "Comparer les prix des sacs"
+    ],
+    "pourquoi": "La plus grosse dépense d'une bande, c'est l'aliment.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "aliment",
+        "taille": 1.0
+       },
+       {
+        "label": "poussins",
+        "taille": 0.52
+       },
+       {
+        "label": "vaccins, soins",
+        "taille": 0.11
+       },
+       {
+        "label": "reste",
+        "taille": 0.11
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "aliment = 1re dépense"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Acheter",
+       "Ranger au sec",
+       "Ne pas gaspiller"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pour le coût de revient, on divise le total par quoi ?",
+     "Le coût de revient, c'est le total divisé par quoi ?"
+    ],
+    "bonne": "Par les poulets vendus",
+    "fausses": [
+     "Par les poussins achetés",
+     "Par le nombre de sacs"
+    ],
+    "refutations": {
+     "Par les poussins achetés": "q2-n1",
+     "Par le nombre de sacs": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Diviser par les poulets vendus",
+     "Les morts coûtent aussi",
+     "Exemple : ≈ 2 600 F"
+    ],
+    "pourquoi": "Le coût de revient, c'est le total des dépenses divisé par le nombre de poulets vendus.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "total ÷ vendus"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Dépenses",
+       "Total",
+       "÷ vendus"
+      ]
+     },
+     {
+      "type": "groupe",
+      "n": 48,
+      "label": "poulets vendus"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Combien d'aliment mange un poulet jusqu'à la vente ?",
+     "Jusqu'à la vente, un poulet mange environ combien d'aliment ?"
+    ],
+    "bonne": "Environ quatre kilos",
+    "fausses": [
+     "Un demi-kilo",
+     "Vingt kilos"
+    ],
+    "refutations": {
+     "Un demi-kilo": "q3-n1",
+     "Vingt kilos": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "≈ 4 kg par poulet",
+     "50 poulets ≈ 4 sacs",
+     "Vérifier avec son cahier"
+    ],
+    "pourquoi": "Un poulet de chair mange environ quatre kilos d'aliment jusqu'à la vente.",
+    "figures": [
+     {
+      "type": "intervalle",
+      "min": "3,5 kg",
+      "centre": "4 kg",
+      "max": "4,5 kg",
+      "label": "environ 4 kg"
+     },
+     {
+      "type": "symbole",
+      "label": "50 poulets ≈ 4 sacs"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Démarrage",
+       "Croissance",
+       "Finition"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que se passe-t-il si tu vends sous ton coût de revient ?",
+     "Vendre moins cher que son coût de revient, c'est quoi ?"
+    ],
+    "bonne": "On perd de l'argent",
+    "fausses": [
+     "On gagne quand même",
+     "Ça ne change rien"
+    ],
+    "refutations": {
+     "On gagne quand même": "q4-n1",
+     "Ça ne change rien": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Coût de revient = prix plancher",
+     "Baisser ses dépenses",
+     "Le cahier montre où va l'argent"
+    ],
+    "pourquoi": "Vendre sous son coût de revient, c'est perdre de l'argent à chaque poulet vendu.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix de vente",
+        "taille": 1.0
+       },
+       {
+        "label": "coût de revient",
+        "taille": 0.8
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "jamais sous le coût"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Dépenses",
+       "Coût",
+       "Prix"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

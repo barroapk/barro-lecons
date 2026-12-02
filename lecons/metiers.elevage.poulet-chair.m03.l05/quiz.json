@@ -1,0 +1,444 @@
+{
+ "format": 2,
+ "scene": "poulet-chair-scene-16-quiz",
+ "pour_scene": "poulet-chair-scene-16",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Que note-t-on dans le bilan ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Le bilan d'une bande contient quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "L'argent gagné ne suffit pas : sans les morts et les dépenses, tu ne sais pas pourquoi tu as gagné ou perdu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Sans bilan, tu refais les mêmes erreurs à la bande suivante. On écrit tout.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Les quatre nombres du bilan : poulets vendus, morts, total des dépenses, argent gagné.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Avec eux, tu vois tout de suite si la bande a bien marché.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "En comparant avec la bande d'avant, tu trouves ce qu'il faut améliorer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Que faire de la vieille litière ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Après la bande, la litière sale, on en fait quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "La vieille litière garde les microbes : la laisser, c'est rendre malade la bande suivante.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Jamais : chaque bande commence avec une litière neuve et propre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "On sort toute la litière avec les fientes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Mélangée aux fientes, elle devient un fumier qui nourrit la terre des champs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Un déchet devient un engrais : c'est une richesse de plus pour l'éleveur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Combien de temps dure le vide sanitaire ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Le poulailler doit rester vide combien de temps ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Un jour, c'est trop court : les microbes n'ont pas le temps de mourir. Il faut au moins deux semaines.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Sans vide sanitaire, les microbes de l'ancienne bande attaquent les nouveaux poussins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Après le lavage et la désinfection, le poulailler reste vide et fermé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Pendant au moins deux semaines, les microbes qui restent meurent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Les nouveaux poussins arrivent alors dans un poulailler sain.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Que note-t-on dans le bilan ?",
+     "Le bilan d'une bande contient quoi ?"
+    ],
+    "bonne": "Vendus, morts, dépenses, argent gagné",
+    "fausses": [
+     "Seulement l'argent gagné",
+     "Rien, on passe à la suite"
+    ],
+    "refutations": {
+     "Seulement l'argent gagné": "q1-n1",
+     "Rien, on passe à la suite": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "4 nombres : vendus, morts, dépenses, gagné",
+     "Comparer avec la bande d'avant",
+     "Améliorer à chaque bande"
+    ],
+    "pourquoi": "Le bilan contient les poulets vendus, les morts, le total des dépenses et l'argent gagné.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Vendus",
+       "Morts",
+       "Dépenses",
+       "Gagné"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "écrire pour progresser"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "avec bilan",
+        "taille": 1.0
+       },
+       {
+        "label": "sans bilan",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Que faire de la vieille litière ?",
+     "Après la bande, la litière sale, on en fait quoi ?"
+    ],
+    "bonne": "Du fumier pour les champs",
+    "fausses": [
+     "La laisser dans le poulailler",
+     "La garder pour la bande suivante"
+    ],
+    "refutations": {
+     "La laisser dans le poulailler": "q2-n1",
+     "La garder pour la bande suivante": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Sortir toute la litière",
+     "Fumier = engrais",
+     "Litière neuve à chaque bande"
+    ],
+    "pourquoi": "La vieille litière se sort du poulailler et devient du fumier pour les champs.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Sortir",
+       "Fumier",
+       "Champs"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "déchet → engrais"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "litière neuve",
+        "taille": 1.0
+       },
+       {
+        "label": "vieille litière",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Combien de temps dure le vide sanitaire ?",
+     "Le poulailler doit rester vide combien de temps ?"
+    ],
+    "bonne": "Au moins deux semaines",
+    "fausses": [
+     "Un jour",
+     "Pas besoin"
+    ],
+    "refutations": {
+     "Un jour": "q3-n1",
+     "Pas besoin": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Au moins 2 semaines",
+     "Vide et fermé",
+     "Poussins dans un lieu sain"
+    ],
+    "pourquoi": "Le vide sanitaire dure au moins deux semaines, pour que les microbes meurent.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "au moins 2 semaines"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Laver",
+       "Désinfecter",
+       "Vide sanitaire"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "vide = sain"
+     }
+    ]
+   }
+  ]
+ }
+}

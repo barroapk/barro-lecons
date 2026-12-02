@@ -1,0 +1,329 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-16",
+ "titre": "Fin de bande : bilan et nettoyage",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "poulet-chair:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Tes poulets sont vendus, bravo ! Mais le travail n'est pas fini : il reste à faire les comptes, et à nettoyer.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "FIN DE BANDE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le bilan, c'est le résumé de ta bande : ce qui a marché, ce qui a coûté, et ce que tu as gagné.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-bilan",
+     "zone": "droite",
+     "ancre": {
+      "mot": "résumé"
+     },
+     "texte": "LE BILAN",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "bilan"
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Ouvre ton cahier et écris quatre nombres : les poulets vendus, les morts, le total des dépenses, et l'argent gagné.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "b1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "vendus"
+     },
+     "texte": "poulets vendus",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "b2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "morts"
+     },
+     "texte": "morts",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "b3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dépenses"
+     },
+     "texte": "total des dépenses",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "b4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "gagné"
+     },
+     "texte": "argent gagné",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Compare avec ta bande d'avant. Plus de morts, c'est peut-être un problème de chaleur ou d'eau. Moins d'argent gagné, regarde d'abord le prix de l'aliment.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-compare",
+     "zone": "bas",
+     "ancre": {
+      "mot": "compare"
+     },
+     "texte": "comparer avec la bande d'avant",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Ensuite, le nettoyage. Sors toute la litière avec les fientes : c'est du fumier, un très bon engrais pour tes champs.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "cible": "b1"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "cible": "b2"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "cible": "b3"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "cible": "b4"
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "cible": "r-compare"
+    },
+    {
+     "type": "board.write",
+     "id": "n-net",
+     "zone": "droite",
+     "ancre": {
+      "mot": "nettoyage"
+     },
+     "texte": "LE NETTOYAGE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-fumier",
+     "zone": "droite",
+     "ancre": {
+      "mot": "fumier"
+     },
+     "texte": "litière + fientes = fumier pour les champs",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "fumier"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Lave le sol, les murs, les mangeoires et les abreuvoirs, puis désinfecte tout, comme tu l'as appris dans le premier module.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-laver",
+     "zone": "droite",
+     "ancre": {
+      "mot": "lave"
+     },
+     "texte": "laver puis désinfecter",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Enfin, le vide sanitaire : le poulailler reste vide et fermé au moins deux semaines, pour que les microbes meurent.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-vide",
+     "zone": "droite",
+     "ancre": {
+      "mot": "semaines"
+     },
+     "texte": "vide sanitaire : au moins 2 semaines",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde Awa à la fin de sa bande.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-20",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:elevage:awa-20",
+     "dessin": "dessin:recit:elevage:awa-20"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle porte le fumier dans son champ, puis elle lave et désinfecte son poulailler. Dans deux semaines, de nouveaux poussins arriveront.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "awa-21",
+     "ancre": {
+      "mot": "lave"
+     },
+     "media": "img:recit:elevage:awa-21",
+     "dessin": "dessin:recit:elevage:awa-21"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Retiens : un bilan écrit, un poulailler propre, et un vide sanitaire, avant chaque nouvelle bande.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "s1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "écrit"
+     },
+     "texte": "bilan écrit",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "propre"
+     },
+     "texte": "poulailler propre",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "s3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "nouvelle"
+     },
+     "texte": "vide sanitaire avant la bande suivante",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Tu as terminé le parcours d'élevage de poulets de chair. Tu sais préparer, nourrir, soigner, compter et vendre. Félicitations ! Ta prochaine bande sera encore meilleure.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "félicitations"
+     },
+     "texte": "PARCOURS TERMINÉ ! BRAVO !",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "meilleure"
+     },
+     "cible": "bravo"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "format": 1,
+ "scene": "poulet-chair-scene-15-questions",
+ "pour_scene": "poulet-chair-scene-15",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Alors il faut baisser tes dépenses : comparer les prix de l'aliment, éviter le gaspillage, et perdre moins de poulets.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Tu peux aussi vendre directement aux clients, sans intermédiaire : tu gardes toute la marge.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Un poulet préparé, propre et emballé, se vend plus cher, mais demande du travail, de l'eau propre, et du froid.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Pour débuter, vendre vivant est plus simple. Ajoute la préparation quand tu auras des clients fidèles.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "C'est risqué : si le client ne paie pas, ta marge disparaît. Demande au moins une avance au moment de la commande.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Note dans ton cahier chaque client qui te doit de l'argent, avec la date.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si le marché paie moins que mon coût ?",
+   "titre": "Marché trop bas ?",
+   "a_partir_de": "v3",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Baisser ses dépenses",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Aliment moins cher",
+       "Pas de gaspillage",
+       "Moins de morts"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Vendre en direct",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vente directe",
+        "taille": 1.0
+       },
+       {
+        "label": "par un intermédiaire",
+        "taille": 0.8
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Vendre vivant ou déjà préparé ?",
+   "titre": "Vivant ou préparé ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Préparé : plus cher, plus de travail",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "préparé",
+        "taille": 1.0
+       },
+       {
+        "label": "vivant",
+        "taille": 0.85
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Débuter en vendant vivant",
+     "figure": {
+      "type": "symbole",
+      "label": "d'abord vivant"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Puis-je vendre à crédit ?",
+   "titre": "À crédit ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Demander une avance",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Commande",
+       "Avance",
+       "Livraison"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Noter les dettes au cahier",
+     "figure": {
+      "type": "symbole",
+      "label": "tout noter"
+     }
+    }
+   ]
+  }
+ ]
+}

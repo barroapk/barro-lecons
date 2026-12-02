@@ -1,6 +1,6 @@
 {
  "format": 1,
- "maj": "2026-12-01T22:43:56.151518+00:00",
+ "maj": "2026-12-02T08:46:30.599597+00:00",
  "lecons": [
   {
    "id": "metiers.elevage.poulet-chair.m01.l01",
@@ -154,6 +154,76 @@
     "scene": "lecons/metiers.elevage.poulet-chair.m02.l05/scene.json",
     "quiz": "lecons/metiers.elevage.poulet-chair.m02.l05/quiz.json",
     "questions": "lecons/metiers.elevage.poulet-chair.m02.l05/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m03.l01",
+   "titre": "Reconnaître un poulet malade",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 3,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m03.l01/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m03.l01/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m03.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m03.l02",
+   "titre": "Vaccins : travailler avec le vétérinaire",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 3,
+   "ordre": 2,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m03.l02/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m03.l02/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m03.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m03.l03",
+   "titre": "Calculer ses coûts pour 50 poulets",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 3,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m03.l03/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m03.l03/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m03.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m03.l04",
+   "titre": "Fixer son prix et trouver des clients",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 3,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m03.l04/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m03.l04/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m03.l04/questions.json"
+   }
+  },
+  {
+   "id": "metiers.elevage.poulet-chair.m03.l05",
+   "titre": "Fin de bande : bilan et nettoyage",
+   "categorie": "metiers",
+   "domaine": "elevage",
+   "parcours": "poulet-chair",
+   "module": 3,
+   "ordre": 5,
+   "fichiers": {
+    "scene": "lecons/metiers.elevage.poulet-chair.m03.l05/scene.json",
+    "quiz": "lecons/metiers.elevage.poulet-chair.m03.l05/quiz.json",
+    "questions": "lecons/metiers.elevage.poulet-chair.m03.l05/questions.json"
    }
   }
  ]
