@@ -1,0 +1,330 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0303",
+ "titre": "Calculer ses coûts et fixer son prix",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Vendre beaucoup ne suffit pas : il faut vendre plus cher que ce que tu as dépensé. Aujourd'hui, tu apprends à calculer tes coûts et à fixer ton prix.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "COÛTS ET PRIX",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "D'abord, note toutes tes dépenses dans un cahier : les semences, le fumier ou le compost acheté, l'eau ou le carburant de la pompe, le transport, et les petits outils.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-dep",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dépenses"
+     },
+     "texte": "DÉPENSES",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-dep",
+     "zone": "droite",
+     "ancre": {
+      "mot": "cahier"
+     },
+     "texte": "semences · compost · eau · transport · outils",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "N'oublie pas les petites dépenses : un sachet ici, un taxi-moto là. Une fois additionnées, elles font beaucoup.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-petites",
+     "zone": "bas",
+     "ancre": {
+      "mot": "additionnées"
+     },
+     "texte": "tout noter, même les petites",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Voici un exemple pour une planche de tomates. Ces prix sont des exemples : refais toujours le calcul avec tes propres prix.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "voici"
+     },
+     "cible": "r-petites"
+    },
+    {
+     "type": "board.write",
+     "id": "ex",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "texte": "EXEMPLE (à refaire avec tes prix)",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Semences : deux mille francs. Fumier : mille cinq cents. Eau et carburant : deux mille cinq cents. Transport : mille cinq cents. Petits outils : cinq cents. Total : huit mille francs CFA.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e1",
+     "zone": "gauche",
+     "ancre": {
+      "mot": "semences"
+     },
+     "texte": "semences 2 000 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e2",
+     "zone": "gauche",
+     "ancre": {
+      "mot": "fumier"
+     },
+     "texte": "fumier 1 500 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e3",
+     "zone": "gauche",
+     "ancre": {
+      "mot": "carburant"
+     },
+     "texte": "eau, carburant 2 500 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e4",
+     "zone": "gauche",
+     "ancre": {
+      "mot": "transport"
+     },
+     "texte": "transport 1 500 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e5",
+     "zone": "gauche",
+     "ancre": {
+      "mot": "outils"
+     },
+     "texte": "petits outils 500 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e6",
+     "zone": "gauche",
+     "ancre": {
+      "mot": "total"
+     },
+     "texte": "TOTAL 8 000 F",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Ta planche donne, par exemple, quarante kilos de tomates. Huit mille francs divisés par quarante, cela fait deux cents francs le kilo. C'est ton coût de revient : ce que te coûte vraiment un kilo.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-cr",
+     "zone": "droite",
+     "ancre": {
+      "mot": "revient"
+     },
+     "texte": "COÛT DE REVIENT",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-cr",
+     "zone": "droite",
+     "ancre": {
+      "mot": "divisés"
+     },
+     "texte": "8 000 F ÷ 40 kg = 200 F/kg",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:cout_revient"
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Si tu vends en tas, fais le même calcul. Si un kilo fait quatre tas, chaque tas te coûte cinquante francs.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-tas",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tas"
+     },
+     "texte": "1 kg = 4 tas → 50 F le tas",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde Awa au marché, avant de fixer son prix.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-prix-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-prix-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-prix-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle fait le tour des étals, et note le prix des autres vendeuses. Ce jour-là, le tas de tomates se vend cent francs.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-prix-2",
+     "ancre": {
+      "mot": "tour"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-prix-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-prix-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Son tas lui coûte cinquante francs. Elle le vend cent francs, comme les autres. Il lui reste cinquante francs : c'est sa marge, ce qu'elle garde sur chaque tas.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "son"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "n-marge",
+     "zone": "droite",
+     "ancre": {
+      "mot": "marge"
+     },
+     "texte": "MARGE = prix − coût = 100 − 50 = 50 F",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:marge"
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "La règle : ton prix doit être au-dessus de ton coût de revient, et proche du prix du marché. Trop cher, personne n'achète. Trop bas, tu travailles pour rien.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-prix",
+     "zone": "bas",
+     "ancre": {
+      "mot": "règle"
+     },
+     "texte": "prix > coût de revient, proche du marché",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "marché"
+     },
+     "cible": "c-prix"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, commence ton cahier de dépenses, et calcule ce que te coûte un kilo de ton légume. Dans la prochaine leçon, nous trouverons tes clients.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : trouver des clients",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

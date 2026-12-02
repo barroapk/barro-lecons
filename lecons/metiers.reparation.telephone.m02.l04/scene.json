@@ -1,0 +1,258 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0204",
+ "titre": "Les pannes de logiciel",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, des pannes sans tournevis : les pannes de logiciel. Le logiciel, ce sont les programmes qui font marcher le téléphone : le système et les applications.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LES PANNES DE LOGICIEL",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le téléphone est lent, il se bloque, une application se ferme toute seule, ou il redémarre sans arrêt. Souvent, aucune pièce n'est cassée.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-log",
+     "zone": "droite",
+     "ancre": {
+      "mot": "lent"
+     },
+     "texte": "LENT · BLOQUÉ · REDÉMARRE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-log",
+     "zone": "droite",
+     "ancre": {
+      "mot": "pièce"
+     },
+     "texte": "souvent aucune pièce cassée",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Règle d'or : avant de toucher à quoi que ce soit, sauvegarde. Photos, contacts, discussions : copie-les sur le compte Google du client, sur une carte mémoire ou sur un ordinateur.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-or",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sauvegarde"
+     },
+     "texte": "RÈGLE D'OR : sauvegarder avant tout",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "sauvegarde"
+     },
+     "cible": "r-or"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Premier geste : redémarre le téléphone. S'il est bloqué, fais un redémarrage forcé, souvent par un appui long sur le bouton marche-arrêt, parfois avec un bouton du volume. Cela dépend du modèle.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "g1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "premier"
+     },
+     "texte": "1. redémarrer",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Deuxième geste : regarde la mémoire. Un téléphone plein est lent. Avec le client, supprime les vidéos en double et les applications qu'il n'utilise jamais.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "g2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "mémoire"
+     },
+     "texte": "2. libérer la mémoire",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Troisième geste : les mises à jour du système et des applications. Elles corrigent des erreurs et des failles. Fais-les avec une bonne connexion et une batterie bien chargée.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "g3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "troisième"
+     },
+     "texte": "3. mises à jour",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Désinstalle aussi les applications inconnues, surtout celles installées hors du magasin officiel : elles ralentissent le téléphone et peuvent voler des données.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "g4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "inconnues"
+     },
+     "texte": "4. enlever les applis inconnues",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde ce réparateur. Un client arrive avec un téléphone très lent, plein de vidéos reçues dans les groupes de discussion.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-logiciel-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m2-logiciel-1",
+     "dessin": "dessin:recit:reparation:telephone-m2-logiciel-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Il sauvegarde d'abord les photos du client. Puis il libère la mémoire et fait les mises à jour. Le téléphone redevient rapide.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-logiciel-2",
+     "ancre": {
+      "mot": "sauvegarde"
+     },
+     "media": "img:recit:reparation:telephone-m2-logiciel-2",
+     "dessin": "dessin:recit:reparation:telephone-m2-logiciel-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Si rien ne marche, il reste la réinitialisation : remettre le téléphone comme à sa sortie d'usine. Elle efface tout ce qu'il contient. Alors, le réparateur demande l'accord écrit du client, signé sur un papier.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-logiciel-3",
+     "ancre": {
+      "mot": "signé"
+     },
+     "media": "img:recit:reparation:telephone-m2-logiciel-3",
+     "dessin": "dessin:recit:reparation:telephone-m2-logiciel-3"
+    }
+   ],
+   "definit": [
+    "telephone:reinitialisation"
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Avant de réinitialiser, le client doit connaître le mot de passe de son compte Google : sans lui, le téléphone peut rester bloqué après. Charge aussi la batterie à au moins soixante-dix pour cent.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "avant"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "c-reinit",
+     "zone": "bas",
+     "ancre": {
+      "mot": "google"
+     },
+     "texte": "réinitialiser : accord écrit + mot de passe Google",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Bravo, tu as fini le deuxième module ! Tu sais régler la charge, la batterie, l'écran et le logiciel. Avant le prochain module, entraîne-toi à sauvegarder un téléphone. Dans le module trois, tu apprendras à ouvrir ton atelier.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "bravo"
+     },
+     "texte": "MODULE 2 TERMINÉ ! Suite : ouvrir son atelier",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "module"
+     },
+     "cible": "bravo"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

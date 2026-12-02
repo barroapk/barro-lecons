@@ -1,0 +1,245 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0301",
+ "titre": "Récolter au bon moment",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Voici le dernier module : récolter et vendre. Aujourd'hui, tu apprends à récolter tes légumes au bon moment.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "RÉCOLTER AU BON MOMENT",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Un légume récolté trop tôt est petit et sans goût. Récolté trop tard, il devient dur, il éclate ou il pourrit. Le bon moment, c'est ton argent.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-moment",
+     "zone": "droite",
+     "ancre": {
+      "mot": "moment"
+     },
+     "texte": "LE BON MOMENT",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-moment",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tard"
+     },
+     "texte": "ni trop tôt, ni trop tard",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "La tomate : si ton marché est loin, cueille-la quand elle commence à rougir. Elle finira de mûrir en chemin. Si tu vends tout près, laisse-la rougir sur le plant.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-tomate",
+     "zone": "droite",
+     "ancre": {
+      "mot": "tomate"
+     },
+     "texte": "tomate : commence à rougir",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Le chou : touche la pomme, la boule de feuilles serrées. Quand elle est ferme et dure sous ta main, il est prêt. Si tu attends trop, elle peut éclater.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-chou",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chou"
+     },
+     "texte": "chou : pomme ferme et dure",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "La laitue : récolte-la verte et tendre, avant la montaison. La montaison, c'est quand la laitue fait monter une tige au milieu pour faire ses graines : elle devient amère, et plus personne ne l'achète.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-laitue",
+     "zone": "droite",
+     "ancre": {
+      "mot": "laitue"
+     },
+     "texte": "laitue : avant la montaison",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:montaison"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Le gombo : cueille les fruits jeunes, tendres et bien verts, souvent trois à sept jours après la fleur. Passe souvent : un gombo oublié devient dur et plein de fils.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-gombo",
+     "zone": "droite",
+     "ancre": {
+      "mot": "gombo"
+     },
+     "texte": "gombo : jeune, 3 à 7 j après la fleur",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "L'oignon : il est prêt quand environ la moitié des feuilles jaunissent et se couchent. Arrête d'arroser quelques jours avant, souvent trois à quatre jours.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-oignon",
+     "zone": "droite",
+     "ancre": {
+      "mot": "moitié"
+     },
+     "texte": "oignon : feuilles couchées · stop eau 3-4 j",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde Awa, un matin de récolte.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-recolte-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-recolte-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-recolte-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle arrive au jardin tôt, à la fraîche. Le matin, les légumes sont gonflés d'eau et bien frais : ils tiennent plus longtemps.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-recolte-2",
+     "ancre": {
+      "mot": "fraîche"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-recolte-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-recolte-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Elle coupe le chou au couteau, détache les tomates d'un petit geste, et pose chaque légume doucement dans le panier, sans le jeter. Un légume cogné s'abîme quelques jours plus tard, chez le client.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-recolte-3",
+     "ancre": {
+      "mot": "coupe"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-recolte-3",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-recolte-3"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : récolter au bon moment, le matin à la fraîche, et poser les légumes comme des œufs.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retiens"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "c-recolte",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "bon moment · matin frais · comme des œufs",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, observe tes légumes chaque jour, et note ceux qui sont prêts. Dans la prochaine leçon, nous verrons comment garder tes légumes frais et beaux.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : conserver et présenter",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

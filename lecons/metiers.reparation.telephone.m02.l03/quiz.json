@@ -1,0 +1,551 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0203-quiz",
+ "pour_scene": "telephone-scene-0203",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "De quoi est fait un écran de téléphone ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Un écran, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le verre n'est que la vitre. Dessous, l'afficheur fait l'image.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "La coque protège le dos du téléphone. L'écran, c'est la vitre et l'afficheur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "La vitre est la couche que le doigt touche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "L'afficheur, dessous, fait l'image.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Sur beaucoup de téléphones, les deux sont collés et se changent en un bloc.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Qu'est-ce qu'un devis ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Le devis, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "La facture vient après. Le devis est annoncé avant, pour que le client dise oui.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Le devis compte la pièce et aussi ton travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Le devis se donne avant de commander la pièce.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Il compte le prix de la pièce et celui de ton travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Le client accepte, puis tu commandes : pas de surprise.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Quel écran commander ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Quelle pièce faut-il commander ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Même à la même taille, un autre modèle n'entre pas, ou sa nappe ne se branche pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Le prix ne suffit pas : la pièce doit être du modèle exact du téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Chaque modèle a son propre écran.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "On lit le modèle exact dans les paramètres, à la rubrique « À propos du téléphone ».",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "On le donne au vendeur de pièces avant d'acheter.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quand tester le nouvel écran ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "À quel moment teste-t-on le nouvel écran ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Si l'écran a un défaut, il faudra tout décoller, et il peut casser. On teste avant de refermer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Une pièce neuve peut avoir un défaut. On teste toujours avant de coller.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "On branche le nouvel écran, sans le coller.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On teste l'image, la lumière et le tactile partout.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Si tout marche, on colle et on referme.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "De quoi est fait un écran de téléphone ?",
+     "Un écran, c'est quoi ?"
+    ],
+    "bonne": "Une vitre collée sur un afficheur",
+    "fausses": [
+     "Une seule plaque de verre",
+     "Une coque en plastique"
+    ],
+    "refutations": {
+     "Une seule plaque de verre": "q1-n1",
+     "Une coque en plastique": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Vitre dessus",
+     "Afficheur dessous",
+     "Souvent un seul bloc"
+    ],
+    "pourquoi": "Un écran est une vitre collée sur un afficheur, souvent changés ensemble.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Vitre",
+       "Afficheur",
+       "Bloc écran"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "deux couches collées"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vitre",
+        "taille": 0.3
+       },
+       {
+        "label": "afficheur",
+        "taille": 1.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'un devis ?",
+     "Le devis, c'est quoi ?"
+    ],
+    "bonne": "Le prix annoncé avant la réparation",
+    "fausses": [
+     "La facture après la réparation",
+     "Le prix de la pièce seule"
+    ],
+    "refutations": {
+     "La facture après la réparation": "q2-n1",
+     "Le prix de la pièce seule": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Avant de commencer",
+     "Pièce + travail",
+     "Le client accepte"
+    ],
+    "pourquoi": "Le devis est le prix annoncé au client avant la réparation : la pièce plus le travail.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Devis",
+       "Accord",
+       "Commande"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pièce + travail"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pièce",
+        "taille": 0.75
+       },
+       {
+        "label": "travail",
+        "taille": 0.25
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Quel écran commander ?",
+     "Quelle pièce faut-il commander ?"
+    ],
+    "bonne": "Celui du modèle exact",
+    "fausses": [
+     "Un écran de la même taille",
+     "Le moins cher du marché"
+    ],
+    "refutations": {
+     "Un écran de la même taille": "q3-n1",
+     "Le moins cher du marché": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Modèle exact",
+     "Lu dans les paramètres",
+     "Vérifier avant d'acheter"
+    ],
+    "pourquoi": "On commande toujours l'écran du modèle exact du téléphone.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Paramètres",
+       "Modèle exact",
+       "Commande"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "modèle exact"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bon modèle",
+        "taille": 1.0
+       },
+       {
+        "label": "modèle voisin",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quand tester le nouvel écran ?",
+     "À quel moment teste-t-on le nouvel écran ?"
+    ],
+    "bonne": "Avant de le coller et de refermer",
+    "fausses": [
+     "Une semaine après",
+     "Jamais, il est neuf"
+    ],
+    "refutations": {
+     "Une semaine après": "q4-n1",
+     "Jamais, il est neuf": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Brancher sans coller",
+     "Tester partout",
+     "Puis refermer"
+    ],
+    "pourquoi": "On teste le nouvel écran avant de le coller et de refermer le téléphone.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Brancher",
+       "Tester",
+       "Coller",
+       "Refermer"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "tester d'abord"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "testé avant",
+        "taille": 1.0
+       },
+       {
+        "label": "collé sans test",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

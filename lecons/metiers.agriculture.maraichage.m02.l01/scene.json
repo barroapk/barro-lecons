@@ -1,0 +1,293 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0201",
+ "titre": "Repiquer et semer en place",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Tes jeunes plants sont prêts dans la pépinière. Aujourd'hui, tu vas les repiquer au jardin, et semer d'autres légumes directement dans la planche.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "REPIQUER ET SEMER",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Repique le soir, à la fraîche. Sors chaque plant avec sa motte de terre, en le tenant par les feuilles, jamais par la tige, qui est fragile.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "soir"
+     },
+     "texte": "REPIQUER LE SOIR",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "motte"
+     },
+     "texte": "avec la motte · tenir par les feuilles",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Respecte l'écartement, c'est-à-dire la distance à laisser entre deux plants. Trop serrés, ils se volent l'eau, la lumière et la nourriture.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-ecart",
+     "zone": "droite",
+     "ancre": {
+      "mot": "distance"
+     },
+     "texte": "ÉCARTEMENT = distance entre 2 plants",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:ecartement"
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Voici des repères prudents. Tomate : environ cinquante centimètres entre deux pieds. Chou : environ quarante à cinquante centimètres. Oignon : environ dix centimètres sur la ligne, et vingt entre les lignes.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "tomate"
+     },
+     "texte": "tomate ≈ 50 cm",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "chou"
+     },
+     "texte": "chou ≈ 40 à 50 cm",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "e3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "lignes"
+     },
+     "texte": "oignon ≈ 10 cm × 20 cm",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Ces repères changent un peu selon la variété. Lis le sachet de semences, ou demande au technicien agricole de ta zone.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-sachet",
+     "zone": "droite",
+     "ancre": {
+      "mot": "sachet"
+     },
+     "texte": "vérifier sur le sachet",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Regarde Awa repiquer ses tomates, un soir.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-repiquage-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-repiquage-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-repiquage-1"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Elle creuse un petit trou, pose le plant avec sa motte, puis tasse doucement la terre autour avec les doigts. Elle arrose aussitôt, au pied.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-repiquage-2",
+     "ancre": {
+      "mot": "creuse"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-repiquage-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-repiquage-2"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Le gombo et le haricot, eux, ne passent pas par la pépinière. On fait un semis direct : on sème les graines directement à leur place, dans la planche.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "gombo"
+     }
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "haricot"
+     },
+     "cible": "r-sachet"
+    },
+    {
+     "type": "board.write",
+     "id": "n-direct",
+     "zone": "droite",
+     "ancre": {
+      "mot": "direct"
+     },
+     "texte": "SEMIS DIRECT = semer en place",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:semis_direct"
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Pour le gombo, fais un poquet, c'est-à-dire un petit trou où l'on met quelques graines. Mets environ deux graines, à deux centimètres de profondeur.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "g1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "gombo"
+     },
+     "texte": "gombo : 2 graines par poquet, ≈ 2 cm",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:poquet"
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Laisse environ trente centimètres entre deux poquets. Pour le haricot, une graine par poquet suffit, à un ou deux centimètres de profondeur.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "g2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "trente"
+     },
+     "texte": "≈ 30 cm entre poquets",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "h1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "haricot"
+     },
+     "texte": "haricot : 1 graine, 1 à 2 cm",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : repiquer le soir avec la motte, respecter l'écartement, et semer en place le gombo et le haricot.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-repiq",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "soir + motte · écartement · gombo et haricot en place",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, repique quelques plants le soir, et note la date. Dans la prochaine leçon, nous apprendrons à arroser sans gaspiller.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : bien arroser",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0201",
+ "titre": "Le téléphone ne charge plus",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Bienvenue dans le deuxième module : les pannes courantes. Aujourd'hui, la panne la plus fréquente au comptoir : le téléphone qui ne charge plus.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LE TÉLÉPHONE NE CHARGE PLUS",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Avant de réparer, on fait toujours le diagnostic : chercher la vraie cause de la panne, pas à pas, en commençant par le plus simple.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-diag",
+     "zone": "droite",
+     "ancre": {
+      "mot": "diagnostic"
+     },
+     "texte": "DIAGNOSTIC",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-diag",
+     "zone": "droite",
+     "ancre": {
+      "mot": "simple"
+     },
+     "texte": "trouver la vraie cause, du plus simple au plus dur",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:diagnostic"
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Première étape : le câble et le chargeur. Très souvent, ce sont eux qui sont fatigués, et le téléphone n'a rien. Essaie avec un câble et un chargeur que tu sais bons.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "première"
+     },
+     "texte": "1. tester avec un bon câble + bon chargeur",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Regarde aussi le câble de près : un fil dénudé, une fiche tordue ou noircie, et on le jette. Change aussi de prise de courant, puis laisse charger environ une demi-heure avant de conclure.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-cable",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dénudé"
+     },
+     "texte": "câble abîmé = à jeter",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-temps",
+     "zone": "droite",
+     "ancre": {
+      "mot": "conclure"
+     },
+     "texte": "charger ~30 min avant de conclure",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Deuxième étape : le connecteur de charge. Le connecteur, c'est la petite prise du téléphone où l'on branche le câble. Avec le temps, la poussière de la poche s'y tasse au fond.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "deuxième"
+     },
+     "texte": "2. nettoyer le connecteur",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "n-conn",
+     "zone": "droite",
+     "ancre": {
+      "mot": "connecteur"
+     },
+     "texte": "CONNECTEUR = la prise du téléphone",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:connecteur"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Alors la fiche du câble n'entre plus jusqu'au bout, et le courant passe mal. Le téléphone charge par moments, ou plus du tout.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-fiche",
+     "zone": "droite",
+     "ancre": {
+      "mot": "bout"
+     },
+     "texte": "fiche pas au bout = charge mal",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Pour nettoyer, éteins d'abord le téléphone. Prends un outil qui n'est pas en métal, comme un cure-dent en bois ou une petite brosse douce et sèche, et une bonne lampe.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "nettoyer"
+     },
+     "cible": "r-cable"
+    },
+    {
+     "type": "board.write",
+     "id": "r-outil",
+     "zone": "droite",
+     "ancre": {
+      "mot": "bois"
+     },
+     "texte": "téléphone éteint · cure-dent en bois · brosse douce",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Gratte doucement le fond, sans forcer sur les petits contacts, et fais tomber la saleté. Jamais d'aiguille ni de trombone : le métal raye les contacts et peut faire un court-circuit. Et jamais d'eau.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-jamais",
+     "zone": "bas",
+     "ancre": {
+      "mot": "jamais"
+     },
+     "texte": "jamais : aiguille, trombone, eau",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "métal"
+     },
+     "cible": "r-jamais"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Regarde ce jeune réparateur. Une cliente arrive au comptoir : son téléphone ne charge plus depuis deux jours.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-charge-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m2-charge-1",
+     "dessin": "dessin:recit:reparation:telephone-m2-charge-1"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Il essaie d'abord un bon câble : rien. Puis il éteint le téléphone, gratte le connecteur avec un cure-dent, et sort une petite boule de peluches grises.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-charge-2",
+     "ancre": {
+      "mot": "essaie"
+     },
+     "media": "img:recit:reparation:telephone-m2-charge-2",
+     "dessin": "dessin:recit:reparation:telephone-m2-charge-2"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Il rallume et branche : le téléphone charge. Mais si, après un bon câble et un bon nettoyage, rien ne charge, ou seulement avec le câble penché, le connecteur est abîmé : il faut le changer.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "rallume"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "e3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "changer"
+     },
+     "texte": "3. rien ou câble penché = changer le connecteur",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, éteins ton propre téléphone et nettoie son connecteur avec un cure-dent. Dans la prochaine leçon, nous changerons une batterie.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : changer une batterie",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

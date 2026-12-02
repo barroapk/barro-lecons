@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0201-quiz",
+ "pour_scene": "telephone-scene-0201",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Un téléphone ne charge plus. Que tester en premier ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Quelle est la première étape quand un téléphone ne charge plus ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Ouvrir d'abord, c'est perdre du temps et prendre des risques. Très souvent, c'est le câble ou le chargeur qui est fatigué.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Changer une pièce sans chercher la cause, c'est dépenser l'argent du client pour rien. On teste d'abord le câble et le chargeur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "On commence toujours par le plus simple.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Un câble ou un chargeur fatigué donne la même panne qu'un téléphone abîmé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Essaie un câble et un chargeur que tu sais bons, sur une autre prise.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Avec quoi nettoyer le connecteur ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Quel outil utiliser pour nettoyer la prise de charge ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Le métal raye les petits contacts et peut faire un court-circuit. On prend un outil en bois ou en plastique.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "L'eau entre dans le téléphone et abîme les contacts. On nettoie à sec.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "On éteint toujours le téléphone avant de nettoyer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Un cure-dent en bois ou une brosse douce ne fait pas de court-circuit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "On gratte doucement le fond, sans forcer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Qu'est-ce que le diagnostic ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Faire le diagnostic, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Changer les pièces au hasard coûte cher et ne règle pas toujours la panne. Le diagnostic cherche la vraie cause.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Le prix vient après. D'abord, on cherche la vraie cause de la panne.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le diagnostic, c'est chercher la cause, pas à pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "On commence par le plus simple, puis on avance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Ainsi, tu ne changes que la pièce vraiment abîmée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quand faut-il changer le connecteur ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Dans quel cas le connecteur est-il abîmé ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Une charge lente vient souvent du câble, du chargeur ou de la saleté. On teste et on nettoie d'abord.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Il s'use, à force de brancher et de débrancher. S'il ne charge qu'avec le câble penché, il est abîmé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "On change le connecteur en dernier, après les tests simples.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Signe clair : le téléphone ne charge qu'avec le câble penché.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Si un bon câble et un bon nettoyage ne changent rien, le connecteur est usé.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Un téléphone ne charge plus. Que tester en premier ?",
+     "Quelle est la première étape quand un téléphone ne charge plus ?"
+    ],
+    "bonne": "Un bon câble et un bon chargeur",
+    "fausses": [
+     "Ouvrir tout de suite le téléphone",
+     "Changer la batterie"
+    ],
+    "refutations": {
+     "Ouvrir tout de suite le téléphone": "q1-n1",
+     "Changer la batterie": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Le plus simple d'abord",
+     "Bon câble + bon chargeur",
+     "Autre prise de courant"
+    ],
+    "pourquoi": "Quand un téléphone ne charge plus, on teste d'abord avec un câble et un chargeur que l'on sait bons.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Câble",
+       "Chargeur",
+       "Prise"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "le plus simple d'abord"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pannes de câble",
+        "taille": 1.0
+       },
+       {
+        "label": "pannes du téléphone",
+        "taille": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Avec quoi nettoyer le connecteur ?",
+     "Quel outil utiliser pour nettoyer la prise de charge ?"
+    ],
+    "bonne": "Un cure-dent en bois, téléphone éteint",
+    "fausses": [
+     "Une aiguille",
+     "De l'eau et du savon"
+    ],
+    "refutations": {
+     "Une aiguille": "q2-n1",
+     "De l'eau et du savon": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Téléphone éteint",
+     "Bois ou brosse douce",
+     "Doucement, à sec"
+    ],
+    "pourquoi": "On nettoie le connecteur téléphone éteint, à sec, avec un outil qui n'est pas en métal.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Éteindre",
+       "Gratter doucement",
+       "Faire tomber"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pas de métal, pas d'eau"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "cure-dent en bois",
+        "taille": 1.0
+       },
+       {
+        "label": "aiguille",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que le diagnostic ?",
+     "Faire le diagnostic, c'est quoi ?"
+    ],
+    "bonne": "Chercher la vraie cause de la panne",
+    "fausses": [
+     "Changer toutes les pièces",
+     "Annoncer le prix au client"
+    ],
+    "refutations": {
+     "Changer toutes les pièces": "q3-n1",
+     "Annoncer le prix au client": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Chercher la cause",
+     "Pas à pas",
+     "Changer la bonne pièce"
+    ],
+    "pourquoi": "Le diagnostic, c'est chercher la vraie cause de la panne avant de réparer.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Observer",
+       "Tester",
+       "Trouver la cause"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "cause avant réparation"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "réparation avec diagnostic",
+        "taille": 1.0
+       },
+       {
+        "label": "réparation au hasard",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quand faut-il changer le connecteur ?",
+     "Dans quel cas le connecteur est-il abîmé ?"
+    ],
+    "bonne": "Rien après un bon câble et un nettoyage",
+    "fausses": [
+     "Dès que le téléphone charge lentement",
+     "Jamais, il ne s'abîme pas"
+    ],
+    "refutations": {
+     "Dès que le téléphone charge lentement": "q4-n1",
+     "Jamais, il ne s'abîme pas": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "En dernier",
+     "Câble penché = abîmé",
+     "Après test et nettoyage"
+    ],
+    "pourquoi": "On change le connecteur seulement si un bon câble et un bon nettoyage n'ont rien réglé.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Câble",
+       "Nettoyage",
+       "Changer le connecteur"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "en dernier"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pannes réglées par le nettoyage",
+        "taille": 1.0
+       },
+       {
+        "label": "connecteurs à changer",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

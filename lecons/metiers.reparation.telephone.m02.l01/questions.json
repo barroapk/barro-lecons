@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0201-questions",
+ "pour_scene": "telephone-scene-0201",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Évite de souffler avec la bouche : ton souffle est humide, et l'humidité abîme les contacts.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Après avoir gratté, tapote doucement le téléphone, prise vers le bas, ou passe une brosse douce et sèche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Sur certains téléphones, il est sur une petite carte séparée, qu'on change entière avec quelques vis.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Sur d'autres, il est soudé : il faut un fer à souder et de l'expérience. Au début, garde ces cas pour plus tard.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "C'est un travail rapide : un petit prix, par exemple cinq cents à mille francs CFA. Ce n'est qu'un exemple : regarde les prix de ton quartier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Un client bien servi pour un petit prix revient, et il envoie ses amis.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Peut-on souffler dans le connecteur ?",
+   "titre": "Souffler dedans ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Pas de souffle humide",
+     "figure": {
+      "type": "symbole",
+      "label": "sec, toujours"
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Tapoter, prise vers le bas",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Gratter",
+       "Tapoter",
+       "Brosser"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Comment change-t-on un connecteur ?",
+   "titre": "Changer le connecteur ?",
+   "a_partir_de": "v11",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Parfois une petite carte à visser",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Ouvrir",
+       "Dévisser",
+       "Remplacer"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Soudé : réparation avancée",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "carte à visser",
+        "taille": 1.0
+       },
+       {
+        "label": "connecteur soudé",
+        "taille": 0.4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Combien faire payer un nettoyage ?",
+   "titre": "Le prix ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Petit travail, petit prix",
+     "figure": {
+      "type": "symbole",
+      "label": "ex. 500 à 1 000 FCFA"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Un client content revient",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Petit prix",
+       "Client content",
+       "Nouveaux clients"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

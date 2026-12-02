@@ -1,0 +1,554 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0205-quiz",
+ "pour_scene": "maraichage-scene-0205",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce que le cahier de jardin ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "À quoi sert le cahier de jardin ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Ce n'est pas un livre de cuisine : on y note les travaux, les dépenses, les récoltes et les ventes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "C'est ton cahier de travail à toi, pour suivre ton jardin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "On y note les travaux et les problèmes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "On y note les dépenses, les récoltes et les ventes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Ainsi, on sait si le jardin rapporte vraiment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Que noter dans la partie des travaux ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Dans les travaux, qu'est-ce qu'on écrit ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Les ventes ont leur propre partie. Les travaux, ce sont les dates et les légumes de chaque planche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "La mémoire oublie vite. Avec les dates écrites, tu prévois tes récoltes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Note la date de chaque semis et de chaque repiquage.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Note le légume de chaque planche, pour ta rotation.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Note aussi les ravageurs et les traitements.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Awa dépense quinze mille francs et vend pour quarante mille francs. Quel est son gain ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Dépenses : quinze mille. Ventes : quarante mille. Combien gagne Awa ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Il ne faut pas additionner : on enlève les dépenses des ventes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Quarante mille, ce sont les ventes. Il faut encore enlever les dépenses.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le gain, c'est ce que tu vends, moins ce que tu as dépensé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Quarante mille moins quinze mille font vingt-cinq mille.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Ce sont des exemples : refais le calcul avec tes propres prix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quand faut-il écrire dans son cahier ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "À quel moment noter ce qu'on a fait ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "À la fin de la saison, tu auras oublié beaucoup de dépenses et de ventes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Si tu attends d'avoir le temps, tu n'écris jamais. Quelques minutes le soir suffisent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le soir même, tu te souviens de tout.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Quelques minutes suffisent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Un cahier tenu chaque jour dit la vérité sur ton jardin.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que le cahier de jardin ?",
+     "À quoi sert le cahier de jardin ?"
+    ],
+    "bonne": "Un cahier où l'on note tout le jardin",
+    "fausses": [
+     "Un livre de recettes de cuisine",
+     "Un cahier pour l'école des enfants"
+    ],
+    "refutations": {
+     "Un livre de recettes de cuisine": "q1-n1",
+     "Un cahier pour l'école des enfants": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Tout noter",
+     "Travaux et argent",
+     "Savoir si on gagne"
+    ],
+    "pourquoi": "Le cahier de jardin est un cahier où l'on note les travaux, les dépenses, les récoltes et les ventes.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Travaux",
+       "Dépenses",
+       "Récoltes et ventes"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "un cahier, tout le jardin"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "avec cahier",
+        "taille": 1.0
+       },
+       {
+        "label": "de mémoire",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Que noter dans la partie des travaux ?",
+     "Dans les travaux, qu'est-ce qu'on écrit ?"
+    ],
+    "bonne": "Les dates de semis et de repiquage",
+    "fausses": [
+     "Seulement les ventes",
+     "Rien, la mémoire suffit"
+    ],
+    "refutations": {
+     "Seulement les ventes": "q2-n1",
+     "Rien, la mémoire suffit": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Dates de semis",
+     "Légume par planche",
+     "Problèmes et traitements"
+    ],
+    "pourquoi": "Dans les travaux, on note les dates de semis et de repiquage, et le légume de chaque planche.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Semis",
+       "Repiquage",
+       "Traitement"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "une date pour chaque travail"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "écrit",
+        "taille": 1.0
+       },
+       {
+        "label": "de mémoire",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Awa dépense quinze mille francs et vend pour quarante mille francs. Quel est son gain ?",
+     "Dépenses : quinze mille. Ventes : quarante mille. Combien gagne Awa ?"
+    ],
+    "bonne": "25 000 FCFA",
+    "fausses": [
+     "55 000 FCFA",
+     "40 000 FCFA"
+    ],
+    "refutations": {
+     "55 000 FCFA": "q3-n1",
+     "40 000 FCFA": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Gain = ventes − dépenses",
+     "40 000 − 15 000 = 25 000",
+     "Refaire avec tes prix"
+    ],
+    "pourquoi": "Le gain, ce sont les ventes moins les dépenses.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "ventes − dépenses"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "ventes",
+        "taille": 1.0
+       },
+       {
+        "label": "dépenses",
+        "taille": 0.4
+       },
+       {
+        "label": "gain",
+        "taille": 0.6
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Ventes",
+       "Moins dépenses",
+       "Gain"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quand faut-il écrire dans son cahier ?",
+     "À quel moment noter ce qu'on a fait ?"
+    ],
+    "bonne": "Le jour même",
+    "fausses": [
+     "À la fin de la saison",
+     "Seulement quand on a le temps"
+    ],
+    "refutations": {
+     "À la fin de la saison": "q4-n1",
+     "Seulement quand on a le temps": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Le jour même",
+     "Quelques minutes",
+     "Un cahier juste"
+    ],
+    "pourquoi": "On écrit dans son cahier le jour même, pour ne rien oublier.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Travailler",
+       "Rentrer",
+       "Noter"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "le soir même"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "noté le jour même",
+        "taille": 1.0
+       },
+       {
+        "label": "noté en fin de saison",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

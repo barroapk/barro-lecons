@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0301-quiz",
+ "pour_scene": "maraichage-scene-0301",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Ton marché est loin. Quand cueillir la tomate ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Pour un marché lointain, à quel moment récolter la tomate ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Trop tôt : une tomate petite et verte n'a pas fini de grandir, elle reste sans goût.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Trop tard pour un long trajet : elle s'écrase en chemin et pourrit vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Une tomate qui commence à rougir finit de mûrir en chemin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Elle arrive au marché rouge et encore ferme.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Si le marché est tout près, tu peux la laisser rougir sur le plant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Qu'est-ce que la montaison de la laitue ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "La montaison, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "C'est l'inverse : en montaison, la laitue devient amère et dure.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Repiquer, c'est sortir le plant de la pépinière. La montaison arrive bien plus tard, à la fin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "La laitue fait monter une tige au milieu pour faire ses graines.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Elle devient amère, et plus personne ne l'achète.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Il faut donc la récolter avant, verte et tendre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "À quel moment de la journée récolter ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Quel est le meilleur moment pour récolter ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "À midi, les légumes ont chaud et perdent leur eau : ils fanent vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "L'heure compte : le matin, les légumes sont frais et gonflés d'eau.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le matin, les légumes sont pleins d'eau et bien frais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Ils tiennent plus longtemps jusqu'à la vente.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Ensuite, on les met vite à l'ombre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quand l'oignon est-il prêt ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Comment savoir que l'oignon est mûr ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Des feuilles vertes et droites montrent que l'oignon grossit encore.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Voir le bulbe ne suffit pas : on attend que les feuilles jaunissent et se couchent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Quand l'oignon est mûr, ses feuilles jaunissent et se couchent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On récolte quand environ la moitié des feuilles sont couchées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "On arrête d'arroser quelques jours avant, souvent trois à quatre jours.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Ton marché est loin. Quand cueillir la tomate ?",
+     "Pour un marché lointain, à quel moment récolter la tomate ?"
+    ],
+    "bonne": "Quand elle commence à rougir",
+    "fausses": [
+     "Encore toute verte et petite",
+     "Très rouge et molle"
+    ],
+    "refutations": {
+     "Encore toute verte et petite": "q1-n1",
+     "Très rouge et molle": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Commence à rougir",
+     "Mûrit en chemin",
+     "Marché proche : rouge sur le plant"
+    ],
+    "pourquoi": "Pour un marché lointain, on cueille la tomate quand elle commence à rougir : elle finit de mûrir en chemin.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Verte",
+       "Commence à rougir",
+       "Rouge"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "loin = cueillir tôt"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "tomate ferme",
+        "taille": 1.0
+       },
+       {
+        "label": "tomate écrasée",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que la montaison de la laitue ?",
+     "La montaison, c'est quoi ?"
+    ],
+    "bonne": "Une tige monte pour faire les graines",
+    "fausses": [
+     "La laitue devient plus tendre",
+     "Le moment de la repiquer"
+    ],
+    "refutations": {
+     "La laitue devient plus tendre": "q2-n1",
+     "Le moment de la repiquer": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Tige au milieu",
+     "Laitue amère",
+     "Récolter avant"
+    ],
+    "pourquoi": "La montaison, c'est quand la laitue fait monter une tige pour ses graines : elle devient amère, il faut récolter avant.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Laitue tendre",
+       "Récolte",
+       "Montaison"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "récolter avant la tige"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "laitue tendre",
+        "taille": 1.0
+       },
+       {
+        "label": "laitue montée",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "À quel moment de la journée récolter ?",
+     "Quel est le meilleur moment pour récolter ?"
+    ],
+    "bonne": "Le matin, à la fraîche",
+    "fausses": [
+     "À midi, en plein soleil",
+     "Peu importe l'heure"
+    ],
+    "refutations": {
+     "À midi, en plein soleil": "q3-n1",
+     "Peu importe l'heure": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Le matin",
+     "Légumes gonflés d'eau",
+     "Ils tiennent plus longtemps"
+    ],
+    "pourquoi": "On récolte le matin, à la fraîche, quand les légumes sont gonflés d'eau.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Matin",
+       "Récolte",
+       "Ombre"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "récolté le matin",
+        "taille": 1.0
+       },
+       {
+        "label": "récolté à midi",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "fraîcheur = durée"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quand l'oignon est-il prêt ?",
+     "Comment savoir que l'oignon est mûr ?"
+    ],
+    "bonne": "Environ la moitié des feuilles se couchent",
+    "fausses": [
+     "Quand les feuilles sont toutes vertes et droites",
+     "Dès qu'on voit le bulbe"
+    ],
+    "refutations": {
+     "Quand les feuilles sont toutes vertes et droites": "q4-n1",
+     "Dès qu'on voit le bulbe": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Feuilles couchées",
+     "Environ la moitié",
+     "Stop eau 3-4 jours avant"
+    ],
+    "pourquoi": "L'oignon est prêt quand environ la moitié des feuilles jaunissent et se couchent.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Feuilles vertes",
+       "Feuilles couchées",
+       "Récolte"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "½ des feuilles couchées"
+     },
+     {
+      "type": "intervalle",
+      "min": "3 j",
+      "centre": "3-4 j",
+      "max": "4 j",
+      "label": "stop eau avant récolte"
+     }
+    ]
+   }
+  ]
+ }
+}

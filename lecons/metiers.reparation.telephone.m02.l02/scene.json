@@ -1,0 +1,299 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0202",
+ "titre": "Changer une batterie",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, on change une batterie. Dans un téléphone, c'est une batterie lithium, ou lithium-ion : une réserve d'énergie très puissante, qui peut chauffer et prendre feu si on l'abîme.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "CHANGER UNE BATTERIE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:batterie_lithium"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Une batterie usée se reconnaît vite : le téléphone se vide en quelques heures, il s'éteint alors qu'il affiche encore de la charge, ou il chauffe beaucoup.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-usee",
+     "zone": "droite",
+     "ancre": {
+      "mot": "usée"
+     },
+     "texte": "BATTERIE USÉE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-usee",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chauffe"
+     },
+     "texte": "se vide vite · s'éteint · chauffe",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Une batterie gonflée est plus dangereuse : la coque arrière se soulève, ou l'écran est poussé vers l'extérieur. Alors, on ne charge plus le téléphone et on ne l'utilise plus.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-gonf",
+     "zone": "droite",
+     "ancre": {
+      "mot": "gonflée"
+     },
+     "texte": "GONFLÉE = DANGER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-gonf",
+     "zone": "droite",
+     "ancre": {
+      "mot": "charge"
+     },
+     "texte": "ne plus charger, ne plus utiliser",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "dangereuse"
+     },
+     "cible": "n-gonf"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Prépare ton poste : une table qui ne brûle pas, en carrelage ou en métal, loin des tissus et des papiers. Garde près de toi une boîte en métal remplie de sable.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-poste",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sable"
+     },
+     "texte": "table qui ne brûle pas + boîte de sable",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Étape un : éteins le téléphone. Si tu peux, laisse d'abord la batterie descendre sous le quart de sa charge : moins chargée, elle est moins dangereuse. Étape deux : ouvre le téléphone avec des outils en plastique.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-batterie-1",
+     "ancre": {
+      "mot": "éteins"
+     },
+     "media": "img:recit:reparation:telephone-m2-batterie-1",
+     "dessin": "dessin:recit:reparation:telephone-m2-batterie-1"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Étape trois, la plus importante : déconnecte la batterie avant tout le reste. Elle est reliée à la carte mère, la grande plaque qui porte les puces, par une nappe, un ruban plat et souple plein de fils. Soulève son connecteur bien droit, avec la spatule.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-batterie-2",
+     "ancre": {
+      "mot": "déconnecte"
+     },
+     "media": "img:recit:reparation:telephone-m2-batterie-2",
+     "dessin": "dessin:recit:reparation:telephone-m2-batterie-2"
+    }
+   ],
+   "definit": [
+    "telephone:carte_mere",
+    "telephone:nappe"
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Étape quatre : décolle l'ancienne batterie. Tire lentement les languettes de colle, ou mets quelques gouttes d'alcool isopropylique pour ramollir la colle. Ne fais jamais levier avec du métal, ne la plie pas, ne la perce pas.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-batterie-3",
+     "ancre": {
+      "mot": "décolle"
+     },
+     "media": "img:recit:reparation:telephone-m2-batterie-3",
+     "dessin": "dessin:recit:reparation:telephone-m2-batterie-3"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Si elle chauffe, fume ou sent fort, pose-la tout de suite dans la boîte de sable, dehors, loin de tout. Ne respire pas la fumée.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "chauffe"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-feu",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sable"
+     },
+     "texte": "chauffe ou fume : boîte de sable, dehors",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "fumée"
+     },
+     "cible": "r-feu"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Étape cinq : pose une batterie neuve du même modèle, branche sa nappe, allume et vérifie la charge. Seulement ensuite, tu refermes.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "étape"
+     },
+     "cible": "r-poste"
+    },
+    {
+     "type": "board.write",
+     "id": "f1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "étape"
+     },
+     "texte": "1. éteindre · 2. ouvrir en plastique",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "nappe"
+     },
+     "texte": "3. déconnecter la batterie d'abord",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "refermes"
+     },
+     "texte": "4. décoller · 5. poser, tester, refermer",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "L'ancienne batterie ne va jamais à la poubelle ni au feu. Couvre ses contacts de ruban isolant, mets-la seule dans un sachet, et porte-la à un point de collecte des déchets électroniques. Ta mairie peut t'indiquer où.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-recy",
+     "zone": "bas",
+     "ancre": {
+      "mot": "collecte"
+     },
+     "texte": "ruban isolant · sachet · point de collecte",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : éteindre, ouvrir en plastique, déconnecter la batterie d'abord. Jamais percer, jamais plier, et toujours recycler l'ancienne.",
+   "commandes": [
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "jamais"
+     },
+     "cible": "r-recy"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, prépare ta boîte en métal avec du sable, et achète un rouleau de ruban isolant. Dans la prochaine leçon, nous changerons un écran cassé.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : changer un écran",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

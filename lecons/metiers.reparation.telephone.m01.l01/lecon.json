@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m01.l01",
+ "titre": "Réparateur de téléphones : un métier d'avenir",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 1,
+ "ordre": 1,
+ "statut": "publiee",
+ "auteur": "claude"
+}

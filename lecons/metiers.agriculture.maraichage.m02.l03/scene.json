@@ -1,0 +1,268 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0203",
+ "titre": "Nourrir la terre",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Tes légumes mangent la terre de ta planche. Si tu ne la nourris pas, elle s'épuise, et chaque récolte devient plus petite.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "NOURRIR LA TERRE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le premier repas de la terre, c'est le compost bien mûr. Avant chaque nouvelle culture, remets-en sur la planche, et mélange-le à la terre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "compost"
+     },
+     "texte": "COMPOST MÛR à chaque culture",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Le fumier nourrit aussi la terre, mais seulement bien décomposé : noir, sans odeur forte. Le fumier frais brûle les jeunes racines, et il peut salir les légumes qu'on mange crus.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "décomposé"
+     },
+     "texte": "FUMIER bien décomposé",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "frais"
+     },
+     "texte": "fumier frais = racines brûlées",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Comme repère, on met souvent deux à trois kilos de fumier décomposé par mètre carré, comme pour le compost.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-dose",
+     "zone": "bas",
+     "ancre": {
+      "mot": "repère"
+     },
+     "texte": "≈ 2 à 3 kg par m²",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Deuxième règle : la rotation des cultures. Faire une rotation, c'est ne pas remettre le même légume au même endroit, saison après saison.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "rotation"
+     },
+     "texte": "ROTATION = changer de place",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:rotation"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Le même légume, au même endroit, mange toujours la même nourriture, et ses maladies restent dans le sol. Pour la tomate, attends souvent deux à trois ans avant de revenir sur la même planche.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-tomate",
+     "zone": "bas",
+     "ancre": {
+      "mot": "attends"
+     },
+     "texte": "tomate : revenir après 2 à 3 ans",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde Awa dessiner le plan de son jardin.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-terre-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-terre-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-terre-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Sur chaque planche, elle change de légume chaque saison : la tomate, puis le haricot, puis l'oignon ou le chou. Le haricot enrichit même la terre pour le légume suivant.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-terre-2",
+     "ancre": {
+      "mot": "change"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-terre-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-terre-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Troisième règle : l'association de cultures, c'est faire pousser ensemble, sur la même planche, des légumes qui s'aident.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "troisième"
+     }
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensemble"
+     },
+     "cible": "r-dose"
+    },
+    {
+     "type": "board.write",
+     "id": "n4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ensemble"
+     },
+     "texte": "ASSOCIER des légumes",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:association_de_cultures"
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Par exemple, la laitue entre les choux, ou la carotte entre les lignes d'oignon. Mais ne mets pas l'oignon à côté du haricot : ils s'entendent mal.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "as1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "texte": "chou + laitue · oignon + carotte",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "as2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "haricot"
+     },
+     "texte": "oignon ≠ haricot",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : du compost ou du fumier bien décomposé à chaque culture, la rotation, et des légumes qui s'aident.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-terre",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "nourrir · tourner · associer",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, fais le plan de tes planches, avec le légume de chaque saison. Dans la prochaine leçon, nous protégerons tes légumes contre les insectes et les maladies.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : protéger ses légumes",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

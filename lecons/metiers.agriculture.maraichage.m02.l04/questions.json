@@ -1,0 +1,163 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0204-questions",
+ "pour_scene": "maraichage-scene-0204",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "C'est un produit naturel, mais prends des précautions : des gants, et jamais dans les yeux. Lave toujours les légumes avant de les manger.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Si le problème continue, montre une feuille abîmée au technicien agricole.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Au service de l'agriculture de ta commune, ou par ton groupement de maraîchers.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Apporte une feuille abîmée, ou une photo prise avec ton téléphone : il comprendra plus vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Non. Sans étiquette, tu ne sais ni ce qu'il contient, ni la dose, ni le délai à attendre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Achète seulement dans une boutique d'intrants sérieuse, sur le conseil du technicien.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Le neem est-il sans danger ?",
+   "titre": "Le neem, sans danger ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Gants, et laver les légumes",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Gants",
+       "Pulvériser",
+       "Laver"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Montrer au technicien",
+     "figure": {
+      "type": "symbole",
+      "label": "demander conseil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Où trouver le technicien agricole ?",
+   "titre": "Le technicien ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Service agricole ou groupement",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Commune",
+       "Groupement",
+       "Technicien"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Apporter une feuille ou une photo",
+     "figure": {
+      "type": "symbole",
+      "label": "photo = diagnostic rapide"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Puis-je acheter un produit sans étiquette au marché ?",
+   "titre": "Produit sans étiquette ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Jamais sans étiquette",
+     "figure": {
+      "type": "symbole",
+      "label": "pas d'étiquette = danger"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Boutique sérieuse et conseil",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Conseil",
+       "Boutique sérieuse",
+       "Étiquette lue"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

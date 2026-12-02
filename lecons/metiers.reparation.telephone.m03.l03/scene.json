@@ -1,0 +1,264 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0303",
+ "titre": "Gagner la confiance des clients",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Voici la dernière leçon du parcours. Aujourd'hui, tu vas apprendre à gagner la confiance des clients. Un client confiant revient, et il parle de toi autour de lui.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LA CONFIANCE DES CLIENTS",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Première règle : respecter les données du client. Son téléphone, c'est sa vie privée : ses photos, ses messages, son argent mobile. Ne regarde jamais son contenu, ne copie rien, ne partage rien.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "première"
+     },
+     "texte": "1. RESPECTER SES DONNÉES",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "photos"
+     },
+     "texte": "photos · messages · argent mobile",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Avant de réparer, conseille au client de sauvegarder ses photos et ses contacts, et de garder sa carte SIM et sa carte mémoire. Demande son code secret seulement si la réparation en a besoin.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-sauve",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sauvegarder"
+     },
+     "texte": "sauvegarder · garder SIM et carte mémoire",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Deuxième règle : tenir les délais. Si tu dis demain midi, le téléphone est prêt demain midi. Si une pièce manque, appelle le client avant l'heure promise et donne un nouveau délai.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "deuxième"
+     },
+     "texte": "2. TENIR LES DÉLAIS",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "appelle"
+     },
+     "texte": "retard : prévenir AVANT",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Un client prévenu reste calme. Un client qui attend pour rien ne revient plus, et il le raconte à tout le quartier.",
+   "commandes": [
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "prévenu"
+     },
+     "cible": "d2"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Car au quartier, le bouche-à-oreille est ta meilleure publicité. Un client content t'envoie ses amis, ses voisins et sa famille.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "car"
+     },
+     "cible": "r-sauve"
+    },
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "publicité"
+     },
+     "texte": "3. BOUCHE-À-OREILLE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Utilise aussi WhatsApp. Crée un compte pour ton atelier, avec ton nom, ton adresse et tes horaires. Montre tes réparations réussies sur ton statut, sans jamais montrer les données d'un client.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-wa",
+     "zone": "bas",
+     "ancre": {
+      "mot": "whatsapp"
+     },
+     "texte": "WhatsApp : nom · adresse · horaires",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde ce réparateur. Il rend un téléphone à l'heure promise, et le client repart content.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m3-confiance-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m3-confiance-1",
+     "dessin": "dessin:recit:reparation:telephone-m3-confiance-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Le soir, il ouvre son cahier des réparations. Pour chaque téléphone, il note la date, le client, son numéro, la panne, le prix, la garantie et le jour de remise.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m3-confiance-2",
+     "ancre": {
+      "mot": "cahier"
+     },
+     "media": "img:recit:reparation:telephone-m3-confiance-2",
+     "dessin": "dessin:recit:reparation:telephone-m3-confiance-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Si un client revient, il retrouve tout en une minute. Et à la fin du mois, il voit combien il a gagné, et quelles pannes reviennent le plus.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "retrouve"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-cahier",
+     "zone": "bas",
+     "ancre": {
+      "mot": "mois"
+     },
+     "texte": "CAHIER : date · client · panne · prix · garantie",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : respecte les données, tiens tes délais, soigne chaque client, et note tout dans ton cahier.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-conf",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "données · délais · bouche-à-oreille · cahier",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Bravo, félicitations ! Tu as terminé tout le parcours sur la réparation des téléphones. Tu connais les bases du métier, et tu sais ouvrir ton atelier. L'examen final est maintenant disponible : passe-le pour valider ton parcours.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "bravo"
+     },
+     "texte": "PARCOURS TERMINÉ ! Examen final disponible",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "parcours"
+     },
+     "cible": "bravo"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

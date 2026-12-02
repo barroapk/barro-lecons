@@ -1,0 +1,167 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0204-questions",
+ "pour_scene": "telephone-scene-0204",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Ne réinitialise pas. Aide-le d'abord à récupérer son compte, depuis un autre téléphone ou un ordinateur, avec son numéro ou son adresse de secours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "N'essaie jamais de contourner ce blocage : il protège les téléphones volés.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Le nom du client, le modèle du téléphone, la date, et une phrase claire : j'accepte que toutes les données soient effacées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Le client signe, et tu gardes le papier dans ton cahier d'atelier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Elle peut durer jusqu'à une heure environ. Garde le téléphone branché et ne l'éteins pas pendant ce temps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Ensuite, il faut encore remettre le compte et les sauvegardes : prévois ce temps dans ton prix.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si le client a oublié son mot de passe Google ?",
+   "titre": "Mot de passe oublié ?",
+   "a_partir_de": "v11",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Récupérer le compte d'abord",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Autre appareil",
+       "Récupérer le compte",
+       "Puis réinitialiser"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Ne jamais contourner",
+     "figure": {
+      "type": "symbole",
+      "label": "protection contre le vol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Que mettre dans l'accord écrit ?",
+   "titre": "L'accord écrit ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Nom, modèle, date, phrase claire",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Nom",
+       "Modèle",
+       "Date",
+       "Signature"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Garder le papier signé",
+     "figure": {
+      "type": "symbole",
+      "label": "signé et gardé"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Combien de temps dure une réinitialisation ?",
+   "titre": "Combien de temps ?",
+   "a_partir_de": "v11",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Jusqu'à une heure environ",
+     "figure": {
+      "type": "intervalle",
+      "min": "quelques min",
+      "centre": "30 min",
+      "max": "1 h",
+      "label": "jusqu'à 1 h environ"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Prévoir le temps de remise en place",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Réinitialiser",
+       "Compte Google",
+       "Sauvegardes"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

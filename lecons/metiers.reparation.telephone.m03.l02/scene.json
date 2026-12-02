@@ -1,0 +1,285 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0302",
+ "titre": "Fixer ses prix et faire un devis",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, tu vas apprendre à fixer tes prix et à faire un devis. Un devis, c'est un papier qui donne le prix de la réparation avant de commencer.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "PRIX ET DEVIS",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:devis"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Un prix de réparation a deux parties. D'abord, le prix de la pièce, ce que tu paies chez le vendeur de pièces. Ensuite, le prix de ton travail : ton temps, ton savoir et tes outils.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-prix",
+     "zone": "droite",
+     "ancre": {
+      "mot": "parties"
+     },
+     "texte": "PRIX = PIÈCE + TRAVAIL",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Voici un exemple. Un écran coûte quinze mille francs CFA chez ton vendeur de pièces. Tu ajoutes cinq mille francs pour ton travail. Le client paie vingt mille francs.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "ex1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "écran"
+     },
+     "texte": "écran : 15 000 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "ex2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ajoutes"
+     },
+     "texte": "+ travail : 5 000 F",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "ex3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "paie"
+     },
+     "texte": "= 20 000 F CFA",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Ces chiffres sont seulement un exemple. Demande les prix chez plusieurs vendeurs, regarde ce que font les autres réparateurs, et refais le calcul avec tes vrais prix.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-ex",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "texte": "exemple : refais avec TES prix",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "vrais"
+     },
+     "cible": "r-ex"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Avant de donner un prix, fais le diagnostic, c'est-à-dire chercher et trouver la vraie panne. Un téléphone qui ne charge plus peut avoir un câble usé, une prise sale ou une batterie fatiguée.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "avant"
+     },
+     "cible": "r-ex"
+    },
+    {
+     "type": "board.write",
+     "id": "e1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "diagnostic"
+     },
+     "texte": "1. diagnostic : trouver la panne",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:diagnostic"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Ensuite, fais le devis, toujours avant la réparation. Écris la panne, le prix de la pièce, le prix du travail, le total et le délai. Le client lit, il accepte, puis tu commences.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "e2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "texte": "2. devis : panne · pièce · travail · total · délai",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "toujours"
+     },
+     "cible": "e2"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde ce réparateur avec une cliente. Son téléphone a l'écran cassé.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m3-devis-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m3-devis-1",
+     "dessin": "dessin:recit:reparation:telephone-m3-devis-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Il écrit le devis sur son carnet : l'écran, le travail, le total, et le jour où ce sera prêt. La cliente lit, elle est d'accord, et elle signe.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m3-devis-2",
+     "ancre": {
+      "mot": "carnet"
+     },
+     "media": "img:recit:reparation:telephone-m3-devis-2",
+     "dessin": "dessin:recit:reparation:telephone-m3-devis-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Puis il lui promet une garantie, c'est-à-dire la promesse écrite de réparer gratuitement si la même panne revient vite. Par exemple, une garantie d'un mois sur l'écran.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "puis"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "e3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "promet"
+     },
+     "texte": "3. garantie écrite : ex. 1 mois",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:garantie"
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Ta garantie reste simple et écrite : la pièce changée, la durée, et ce qu'elle ne couvre pas, comme un téléphone tombé dans l'eau ou cassé à nouveau.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-gar",
+     "zone": "droite",
+     "ancre": {
+      "mot": "simple"
+     },
+     "texte": "pièce · durée · sauf eau ou chute",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : le prix, c'est la pièce plus le travail. Le diagnostic d'abord, le devis ensuite, et la garantie écrite à la fin.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-prix",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "diagnostic → devis → garantie",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, note le prix de trois pièces chez deux vendeurs, et prépare un petit carnet. Dans la prochaine leçon, nous verrons comment gagner la confiance des clients.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : la confiance des clients",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.agriculture.maraichage.m02.l01",
+ "titre": "Repiquer et semer en place",
+ "categorie": "metiers",
+ "domaine": "agriculture",
+ "parcours": "maraichage",
+ "module": 2,
+ "ordre": 1,
+ "statut": "publiee",
+ "auteur": "claude"
+}

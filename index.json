@@ -1,6 +1,6 @@
 {
  "format": 1,
- "maj": "2026-12-02T16:41:56.836439+00:00",
+ "maj": "2026-12-02T18:10:12.078940+00:00",
  "lecons": [
   {
    "id": "metiers.agriculture.maraichage.m01.l01",
@@ -70,6 +70,132 @@
     "scene": "lecons/metiers.agriculture.maraichage.m01.l05/scene.json",
     "quiz": "lecons/metiers.agriculture.maraichage.m01.l05/quiz.json",
     "questions": "lecons/metiers.agriculture.maraichage.m01.l05/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m02.l01",
+   "titre": "Repiquer et semer en place",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 2,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m02.l01/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m02.l01/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m02.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m02.l02",
+   "titre": "Arroser sans gaspiller",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 2,
+   "ordre": 2,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m02.l02/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m02.l02/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m02.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m02.l03",
+   "titre": "Nourrir la terre",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 2,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m02.l03/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m02.l03/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m02.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m02.l04",
+   "titre": "Protéger ses légumes naturellement",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 2,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m02.l04/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m02.l04/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m02.l04/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m02.l05",
+   "titre": "Tenir son cahier de jardin",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 2,
+   "ordre": 5,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m02.l05/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m02.l05/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m02.l05/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m03.l01",
+   "titre": "Récolter au bon moment",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 3,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m03.l01/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m03.l01/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m03.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m03.l02",
+   "titre": "Conserver et présenter ses légumes",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 3,
+   "ordre": 2,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m03.l02/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m03.l02/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m03.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m03.l03",
+   "titre": "Calculer ses coûts et fixer son prix",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 3,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m03.l03/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m03.l03/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m03.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.agriculture.maraichage.m03.l04",
+   "titre": "Trouver des clients et bien vendre",
+   "categorie": "metiers",
+   "domaine": "agriculture",
+   "parcours": "maraichage",
+   "module": 3,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.agriculture.maraichage.m03.l04/scene.json",
+    "quiz": "lecons/metiers.agriculture.maraichage.m03.l04/quiz.json",
+    "questions": "lecons/metiers.agriculture.maraichage.m03.l04/questions.json"
    }
   },
   {
@@ -294,6 +420,132 @@
     "scene": "lecons/metiers.elevage.poulet-chair.m03.l05/scene.json",
     "quiz": "lecons/metiers.elevage.poulet-chair.m03.l05/quiz.json",
     "questions": "lecons/metiers.elevage.poulet-chair.m03.l05/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m01.l01",
+   "titre": "Réparateur de téléphones : un métier d'avenir",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 1,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m01.l01/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m01.l01/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m01.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m01.l03",
+   "titre": "Les outils et la sécurité",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 1,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m01.l03/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m01.l03/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m01.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m02.l01",
+   "titre": "Le téléphone ne charge plus",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 2,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m02.l01/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m02.l01/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m02.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m02.l02",
+   "titre": "Changer une batterie",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 2,
+   "ordre": 2,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m02.l02/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m02.l02/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m02.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m02.l03",
+   "titre": "Changer un écran",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 2,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m02.l03/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m02.l03/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m02.l03/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m02.l04",
+   "titre": "Les pannes de logiciel",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 2,
+   "ordre": 4,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m02.l04/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m02.l04/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m02.l04/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m03.l01",
+   "titre": "Installer son petit atelier",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 3,
+   "ordre": 1,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m03.l01/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m03.l01/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m03.l01/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m03.l02",
+   "titre": "Fixer ses prix et faire un devis",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 3,
+   "ordre": 2,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m03.l02/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m03.l02/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m03.l02/questions.json"
+   }
+  },
+  {
+   "id": "metiers.reparation.telephone.m03.l03",
+   "titre": "Gagner la confiance des clients",
+   "categorie": "metiers",
+   "domaine": "reparation",
+   "parcours": "telephone",
+   "module": 3,
+   "ordre": 3,
+   "fichiers": {
+    "scene": "lecons/metiers.reparation.telephone.m03.l03/scene.json",
+    "quiz": "lecons/metiers.reparation.telephone.m03.l03/quiz.json",
+    "questions": "lecons/metiers.reparation.telephone.m03.l03/questions.json"
    }
   }
  ]

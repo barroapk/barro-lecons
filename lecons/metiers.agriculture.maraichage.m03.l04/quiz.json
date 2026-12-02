@@ -1,0 +1,551 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0304-quiz",
+ "pour_scene": "maraichage-scene-0304",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "À quoi servent les commandes à l'avance par WhatsApp ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Pourquoi prendre des commandes sur WhatsApp ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "WhatsApp sert ici au travail : une photo des légumes du jour, puis les commandes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Le but n'est pas de vendre plus cher, mais de ne rien récolter pour rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le matin, tu envoies une photo de tes légumes du jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Les clients commandent à l'avance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Tu récoltes juste ce qui est vendu : presque aucune perte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Quel est l'avantage de vendre aux revendeuses ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Pourquoi vendre en gros aux revendeuses ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "C'est l'inverse : tu gagnes un peu moins par kilo, car elles doivent aussi gagner leur vie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Les revendeuses sont une sorte de clients parmi d'autres. Garde aussi tes clients du marché.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Les revendeuses achètent une grande quantité à la fois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Tu gagnes un peu moins par kilo.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Mais tu vends tout, vite, et tu gagnes du temps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Le soir, tes laitues commencent à faner. Que faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Il te reste des laitues qui fanent en fin de journée. Quel est le bon choix ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Demain, elles seront encore plus fanées, et plus personne ne les voudra.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Les jeter, c'est perdre tout ton travail. Un petit prix vaut mieux que rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "La laitue fane vite et ne se garde pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Un prix un peu plus bas attire les derniers clients.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Mieux vaut gagner un peu que tout perdre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Comment garder ses clients ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Qu'est-ce qui fait revenir les clients ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Si tu changes de place, tes clients ne savent plus où te trouver.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Le client le découvre chez lui, et il ne revient plus. L'honnêteté fait revenir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Sers avec le sourire et donne le bon poids.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Reste au même endroit, et livre à l'heure promise.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Un petit cadeau de temps en temps fait plaisir.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "À quoi servent les commandes à l'avance par WhatsApp ?",
+     "Pourquoi prendre des commandes sur WhatsApp ?"
+    ],
+    "bonne": "Récolter ce qui est déjà vendu",
+    "fausses": [
+     "À envoyer des blagues aux clients",
+     "À vendre plus cher que le marché"
+    ],
+    "refutations": {
+     "À envoyer des blagues aux clients": "q1-n1",
+     "À vendre plus cher que le marché": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Photo du jour",
+     "Commandes à l'avance",
+     "Récolter juste"
+    ],
+    "pourquoi": "Les commandes à l'avance par WhatsApp permettent de récolter ce qui est déjà vendu, sans perte.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Photo",
+       "Commande",
+       "Récolte",
+       "Livraison"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "vendu avant d'être récolté"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pertes avec commandes",
+        "taille": 0.2
+       },
+       {
+        "label": "pertes sans commandes",
+        "taille": 1.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Quel est l'avantage de vendre aux revendeuses ?",
+     "Pourquoi vendre en gros aux revendeuses ?"
+    ],
+    "bonne": "Tout vendre d'un coup",
+    "fausses": [
+     "Gagner plus par kilo",
+     "Ne jamais aller au marché"
+    ],
+    "refutations": {
+     "Gagner plus par kilo": "q2-n1",
+     "Ne jamais aller au marché": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "En gros",
+     "Un peu moins par kilo",
+     "Tout vendu, vite"
+    ],
+    "pourquoi": "Vendre aux revendeuses permet de tout vendre d'un coup, même si on gagne un peu moins par kilo.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix au détail",
+        "taille": 1.0
+       },
+       {
+        "label": "prix en gros",
+        "taille": 0.8
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "vite et tout"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Récolter",
+       "Vendre en gros",
+       "Temps gagné"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Le soir, tes laitues commencent à faner. Que faire ?",
+     "Il te reste des laitues qui fanent en fin de journée. Quel est le bon choix ?"
+    ],
+    "bonne": "Baisser un peu le prix et tout vendre",
+    "fausses": [
+     "Les garder pour demain au même prix",
+     "Les jeter tout de suite"
+    ],
+    "refutations": {
+     "Les garder pour demain au même prix": "q3-n1",
+     "Les jeter tout de suite": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Baisser un peu",
+     "Tout vendre",
+     "Un peu > rien"
+    ],
+    "pourquoi": "Quand un légume commence à s'abîmer, on baisse un peu le prix pour tout vendre : mieux vaut gagner un peu que tout perdre.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vendu moins cher",
+        "taille": 0.6
+       },
+       {
+        "label": "jeté",
+        "taille": 0.0
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Fane",
+       "Petit prix",
+       "Vendu"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "vendre vite"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Comment garder ses clients ?",
+     "Qu'est-ce qui fait revenir les clients ?"
+    ],
+    "bonne": "Bon poids, sourire, même place",
+    "fausses": [
+     "Changer de place chaque jour",
+     "Cacher les légumes abîmés au fond du tas"
+    ],
+    "refutations": {
+     "Changer de place chaque jour": "q4-n1",
+     "Cacher les légumes abîmés au fond du tas": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Bon poids",
+     "Même place, à l'heure",
+     "Honnêteté"
+    ],
+    "pourquoi": "On garde ses clients avec le bon poids, le sourire, la même place et l'honnêteté.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Servir bien",
+       "Client content",
+       "Client fidèle"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "honnêteté = fidélité"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "client fidèle",
+        "taille": 1.0
+       },
+       {
+        "label": "client trompé",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

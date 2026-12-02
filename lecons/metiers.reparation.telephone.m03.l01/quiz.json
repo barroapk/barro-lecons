@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0301-quiz",
+ "pour_scene": "telephone-scene-0301",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Où installer son atelier ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Quel emplacement choisir pour son atelier ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Dans une ruelle calme, personne ne te voit : peu de passants, donc peu de clients.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Un atelier caché reste vide. Les clients viennent là où ils passent déjà.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Près d'un marché, d'une gare ou d'un carrefour, beaucoup de gens te voient chaque jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Plus de passants, c'est plus de clients.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "La lumière et un courant stable comptent aussi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pourquoi brancher tout sur une multiprise avec protection ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "À quoi sert la multiprise protégée ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Le nombre de prises aide, mais le vrai but est de protéger les appareils quand le courant varie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Si : les coupures et les variations de courant abîment les chargeurs et les téléphones des clients.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Le courant varie souvent, surtout au retour d'une coupure.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Ces variations peuvent abîmer un chargeur ou un téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Un appareil abîmé chez toi, c'est à toi de le payer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que doit porter chaque téléphone reçu ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Qu'écrit-on sur l'étiquette d'un téléphone ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Avec plusieurs téléphones, on finit toujours par mélanger. L'étiquette évite les erreurs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Beaucoup de téléphones ont la même marque. Il faut le nom et le numéro du client.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le nom et le numéro permettent d'appeler le client.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "La panne et la date rappellent ce qu'il faut faire, et depuis quand.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Les pièces de chaque téléphone vont dans leur propre tiroir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que faire d'une batterie gonflée ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Une batterie abîmée, comment la ranger ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Jamais ! Percer une batterie au lithium peut la faire brûler d'un coup.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "La chaleur augmente le risque de feu. Range-la à l'abri du soleil.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Une batterie au lithium abîmée peut chauffer et prendre feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Dans une boîte en métal, un départ de feu reste enfermé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Loin du soleil, elle chauffe moins.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Où installer son atelier ?",
+     "Quel emplacement choisir pour son atelier ?"
+    ],
+    "bonne": "Là où les gens passent beaucoup",
+    "fausses": [
+     "Au fond d'une ruelle calme",
+     "Loin de tout, pour être tranquille"
+    ],
+    "refutations": {
+     "Au fond d'une ruelle calme": "q1-n1",
+     "Loin de tout, pour être tranquille": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Beaucoup de passage",
+     "Marché, gare, carrefour",
+     "Être vu"
+    ],
+    "pourquoi": "On installe son atelier là où les gens passent beaucoup : marché, gare ou carrefour.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "carrefour animé",
+        "taille": 1.0
+       },
+       {
+        "label": "ruelle calme",
+        "taille": 0.3
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "passants = clients"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Passage",
+       "Être vu",
+       "Clients"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi brancher tout sur une multiprise avec protection ?",
+     "À quoi sert la multiprise protégée ?"
+    ],
+    "bonne": "Protéger le matériel des variations de courant",
+    "fausses": [
+     "Pour avoir plus de prises, c'est tout",
+     "Ça ne sert à rien"
+    ],
+    "refutations": {
+     "Pour avoir plus de prises, c'est tout": "q2-n1",
+     "Ça ne sert à rien": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Courant stable",
+     "Multiprise protégée",
+     "Matériel en sécurité"
+    ],
+    "pourquoi": "Une multiprise avec protection garde les chargeurs et les téléphones à l'abri des variations de courant.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "protection du courant"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Coupure",
+       "Variation",
+       "Protection"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "matériel protégé",
+        "taille": 1.0
+       },
+       {
+        "label": "matériel exposé",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que doit porter chaque téléphone reçu ?",
+     "Qu'écrit-on sur l'étiquette d'un téléphone ?"
+    ],
+    "bonne": "Nom, numéro, panne et date",
+    "fausses": [
+     "Rien, je me souviens de tout",
+     "Seulement la marque du téléphone"
+    ],
+    "refutations": {
+     "Rien, je me souviens de tout": "q3-n1",
+     "Seulement la marque du téléphone": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Nom + numéro",
+     "Panne + date",
+     "Un tiroir par téléphone"
+    ],
+    "pourquoi": "Chaque téléphone reçu porte une étiquette avec le nom, le numéro, la panne et la date.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Recevoir",
+       "Étiqueter",
+       "Ranger"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "une étiquette par téléphone"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "téléphones étiquetés",
+        "taille": 1.0
+       },
+       {
+        "label": "téléphones mélangés",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que faire d'une batterie gonflée ?",
+     "Une batterie abîmée, comment la ranger ?"
+    ],
+    "bonne": "À part, dans une boîte en métal, sans la percer",
+    "fausses": [
+     "La percer pour la dégonfler",
+     "La laisser au soleil sur la table"
+    ],
+    "refutations": {
+     "La percer pour la dégonfler": "q4-n1",
+     "La laisser au soleil sur la table": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Boîte en métal",
+     "Loin du soleil",
+     "Ne jamais percer"
+    ],
+    "pourquoi": "Une batterie gonflée se range à part, dans une boîte en métal, loin du soleil, et ne se perce jamais.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "danger : feu"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Repérer",
+       "Isoler",
+       "Boîte en métal"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "boîte en métal",
+        "taille": 1.0
+       },
+       {
+        "label": "sur la table",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

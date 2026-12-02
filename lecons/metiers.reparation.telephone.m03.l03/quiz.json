@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0303-quiz",
+ "pour_scene": "telephone-scene-0303",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Que fais-tu des photos et messages d'un client ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Le contenu du téléphone d'un client, qu'en fais-tu ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "C'est grave : c'est sa vie privée. Un client qui l'apprend ne revient jamais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Copier les données d'un client, c'est trahir sa confiance. Ne garde rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le téléphone contient les photos, les messages et l'argent mobile du client.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Tu répares l'appareil, pas sa vie privée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Ce respect fait ta réputation.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Une pièce manque, le téléphone ne sera pas prêt à l'heure. Que faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Tu vas être en retard. Comment faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Le client vient pour rien, il se fâche, et il le raconte au quartier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Sans explication, il croit que tu ne sais pas réparer. Préviens-le et donne un nouveau délai.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Un client prévenu reste calme.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Donne-lui un nouveau délai, et tiens-le.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Tenir parole, c'est la base de la confiance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Quelle est la meilleure publicité d'un réparateur de quartier ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Qu'est-ce qui amène le plus de clients au quartier ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Une affiche aide un peu, mais un client content qui parle de toi vaut beaucoup plus, et c'est gratuit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Travailler à perte te ruine. Un bon travail et des délais tenus attirent mieux les clients.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Un client content parle de toi à ses amis et à sa famille.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "WhatsApp aide à garder le contact et à montrer ton travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Mais tout commence par un travail bien fait.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que note-t-on dans le cahier des réparations ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Le cahier des réparations sert à noter quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "L'argent compte, mais sans le nom, la panne et la garantie, tu ne retrouves rien quand le client revient.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "La mémoire oublie. Le cahier garde tout, même après des mois.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le cahier retrouve vite une réparation et sa garantie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "À la fin du mois, il montre combien tu as gagné.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Il montre aussi les pannes les plus fréquentes, pour acheter les bonnes pièces.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Que fais-tu des photos et messages d'un client ?",
+     "Le contenu du téléphone d'un client, qu'en fais-tu ?"
+    ],
+    "bonne": "Je ne regarde rien, je ne copie rien",
+    "fausses": [
+     "Je regarde un peu, ce n'est pas grave",
+     "Je copie ce qui est utile"
+    ],
+    "refutations": {
+     "Je regarde un peu, ce n'est pas grave": "q1-n1",
+     "Je copie ce qui est utile": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Ne rien regarder",
+     "Ne rien copier",
+     "Ne rien partager"
+    ],
+    "pourquoi": "On ne regarde, ne copie et ne partage jamais les données d'un client.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "vie privée = respect"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Recevoir",
+       "Réparer",
+       "Rendre intact"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "réparateur discret",
+        "taille": 1.0
+       },
+       {
+        "label": "réparateur curieux",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Une pièce manque, le téléphone ne sera pas prêt à l'heure. Que faire ?",
+     "Tu vas être en retard. Comment faire ?"
+    ],
+    "bonne": "Appeler le client avant l'heure promise",
+    "fausses": [
+     "Ne rien dire et attendre",
+     "Lui rendre le téléphone sans explication"
+    ],
+    "refutations": {
+     "Ne rien dire et attendre": "q2-n1",
+     "Lui rendre le téléphone sans explication": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Prévenir avant",
+     "Nouveau délai",
+     "Tenir parole"
+    ],
+    "pourquoi": "Si tu vas être en retard, tu appelles le client avant l'heure promise et tu donnes un nouveau délai.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Retard",
+       "Appeler",
+       "Nouveau délai"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "prévenir = confiance"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "client prévenu",
+        "taille": 1.0
+       },
+       {
+        "label": "client surpris",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Quelle est la meilleure publicité d'un réparateur de quartier ?",
+     "Qu'est-ce qui amène le plus de clients au quartier ?"
+    ],
+    "bonne": "Le bouche-à-oreille des clients contents",
+    "fausses": [
+     "De grandes affiches chères",
+     "Des prix très bas, même à perte"
+    ],
+    "refutations": {
+     "De grandes affiches chères": "q3-n1",
+     "Des prix très bas, même à perte": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Client content",
+     "Bouche-à-oreille",
+     "WhatsApp en plus"
+    ],
+    "pourquoi": "Au quartier, la meilleure publicité est le bouche-à-oreille des clients contents.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Bon travail",
+       "Client content",
+       "Nouveaux clients"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "parole = publicité"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bouche-à-oreille",
+        "taille": 1.0
+       },
+       {
+        "label": "affiche",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que note-t-on dans le cahier des réparations ?",
+     "Le cahier des réparations sert à noter quoi ?"
+    ],
+    "bonne": "Date, client, numéro, panne, prix, garantie",
+    "fausses": [
+     "Seulement l'argent gagné",
+     "Rien, tout est dans ma tête"
+    ],
+    "refutations": {
+     "Seulement l'argent gagné": "q4-n1",
+     "Rien, tout est dans ma tête": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Tout noter",
+     "Retrouver vite",
+     "Compter ses gains"
+    ],
+    "pourquoi": "Dans le cahier, on note la date, le client, son numéro, la panne, le prix et la garantie.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Noter",
+       "Retrouver",
+       "Compter"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "cahier = mémoire"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "atelier avec cahier",
+        "taille": 1.0
+       },
+       {
+        "label": "atelier sans cahier",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

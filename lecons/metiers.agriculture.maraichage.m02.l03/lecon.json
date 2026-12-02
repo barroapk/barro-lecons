@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.agriculture.maraichage.m02.l03",
+ "titre": "Nourrir la terre",
+ "categorie": "metiers",
+ "domaine": "agriculture",
+ "parcours": "maraichage",
+ "module": 2,
+ "ordre": 3,
+ "statut": "publiee",
+ "auteur": "claude"
+}

@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m02.l02",
+ "titre": "Changer une batterie",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 2,
+ "ordre": 2,
+ "statut": "publiee",
+ "auteur": "claude"
+}

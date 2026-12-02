@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0302-questions",
+ "pour_scene": "maraichage-scene-0302",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Une tomate cueillie quand elle commence à rougir tient plusieurs jours de plus qu'une tomate très rouge.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Garde-les à l'ombre et à l'air, en couches basses, jamais en gros tas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Non. Vends-les moins cher, en petits tas à part. Beaucoup de familles cherchent des prix bas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Ou garde-les pour ta famille : rien ne se perd.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Pas toujours. Une tomate propre, un coup de chiffon suffit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Un légume lavé doit sécher à l'ombre avant d'être rangé, sinon il pourrit plus vite.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Combien de temps garder des tomates ?",
+   "titre": "Garder les tomates ?",
+   "a_partir_de": "v3",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Tomate tournante tient plus longtemps",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "commence à rougir",
+        "taille": 1.0
+       },
+       {
+        "label": "très rouge",
+        "taille": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Ombre, air, couches basses",
+     "figure": {
+      "type": "symbole",
+      "label": "pas de gros tas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Les petits légumes, on les jette ?",
+   "titre": "Les petits légumes ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Petits tas moins chers",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Trier",
+       "Petits tas",
+       "Petit prix"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Pour la famille",
+     "figure": {
+      "type": "symbole",
+      "label": "rien ne se perd"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Faut-il laver tous les légumes ?",
+   "titre": "Tout laver ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Chiffon pour la tomate",
+     "figure": {
+      "type": "symbole",
+      "label": "chiffon"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Sécher après lavage",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Laver",
+       "Sécher à l'ombre",
+       "Ranger"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

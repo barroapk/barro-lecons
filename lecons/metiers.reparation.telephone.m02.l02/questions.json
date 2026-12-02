@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0202-questions",
+ "pour_scene": "telephone-scene-0202",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Mets quelques gouttes d'alcool isopropylique sous la batterie, attends un peu, puis soulève doucement avec une carte en plastique.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Ne force jamais avec un tournevis : si la batterie se plie, elle peut chauffer et prendre feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Range-les au frais et à l'ombre, jamais en plein soleil ni dans une voiture chaude.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Ne les laisse pas longtemps vides ni pleines : environ quarante pour cent de charge, c'est un bon repère pour les garder.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Couvre-la de sable, ou utilise un extincteur, ou beaucoup d'eau. Puis éloigne-toi, et ne respire pas la fumée.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Pour l'éviter, ne laisse jamais une batterie en charge sans surveillance à l'atelier.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si la batterie est collée très fort ?",
+   "titre": "Collée très fort ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Alcool, patience, plastique",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Gouttes d'alcool",
+       "Attendre",
+       "Soulever"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Jamais forcer en métal",
+     "figure": {
+      "type": "symbole",
+      "label": "patience > force"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Comment garder des batteries neuves en stock ?",
+   "titre": "Les garder en stock ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Au frais, à l'ombre",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "à l'ombre",
+        "taille": 1.0
+       },
+       {
+        "label": "en plein soleil",
+        "taille": 0.2
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Environ 40 % de charge",
+     "figure": {
+      "type": "symbole",
+      "label": "~40 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si une batterie prend feu ?",
+   "titre": "Si elle prend feu ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Sable, puis s'éloigner",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Sable",
+       "S'éloigner",
+       "Aérer"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Jamais de charge sans surveillance",
+     "figure": {
+      "type": "symbole",
+      "label": "surveiller"
+     }
+    }
+   ]
+  }
+ ]
+}

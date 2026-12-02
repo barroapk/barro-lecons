@@ -1,0 +1,551 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0204-quiz",
+ "pour_scene": "telephone-scene-0204",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Que faire avant toute réparation de logiciel ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Quel est le premier geste avant de toucher au logiciel ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "La réinitialisation efface tout : c'est le dernier recours, jamais le premier geste.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Ajouter des applications ne protège rien. On sauvegarde d'abord les données.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Les photos et les contacts du client valent plus que le téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Une erreur peut tout effacer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "On copie tout sur le compte Google, une carte mémoire ou un ordinateur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pourquoi un téléphone devient-il souvent lent ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Quelle est une cause courante de lenteur ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Un écran sale gêne la vue, pas la vitesse. Un téléphone plein, lui, devient lent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Une batterie pleine ne ralentit pas le téléphone. C'est la mémoire pleine qui le ralentit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Vidéos, photos et applications remplissent la mémoire.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Un téléphone trop plein travaille lentement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "On supprime, avec le client, ce qui ne sert plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Quand fait-on une réinitialisation ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "La réinitialisation, c'est à quel moment ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "On essaie d'abord de redémarrer, de libérer la mémoire et de faire les mises à jour.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Elle efface tout : le client doit être d'accord, par écrit, avant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "La réinitialisation efface tout ce qu'il y a dans le téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "On la fait seulement quand les autres gestes n'ont pas marché.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Et seulement avec l'accord écrit et signé du client.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que doit connaître le client avant une réinitialisation ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Avant de réinitialiser, que faut-il vérifier ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Le prix ne sert à rien ici. Sans le mot de passe Google, le téléphone peut rester bloqué.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Le vendeur ne peut pas débloquer le téléphone. Il faut le mot de passe du compte Google.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Après une réinitialisation, le téléphone demande le compte Google.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Sans le mot de passe, il peut rester bloqué.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "On vérifie aussi que la batterie est chargée à au moins soixante-dix pour cent.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Que faire avant toute réparation de logiciel ?",
+     "Quel est le premier geste avant de toucher au logiciel ?"
+    ],
+    "bonne": "Sauvegarder les données du client",
+    "fausses": [
+     "Réinitialiser tout de suite",
+     "Installer des applications"
+    ],
+    "refutations": {
+     "Réinitialiser tout de suite": "q1-n1",
+     "Installer des applications": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Sauvegarder d'abord",
+     "Photos, contacts, discussions",
+     "Puis réparer"
+    ],
+    "pourquoi": "Avant toute réparation de logiciel, on sauvegarde les données du client.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Sauvegarder",
+       "Réparer",
+       "Vérifier"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "règle d'or"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "données sauvegardées",
+        "taille": 1.0
+       },
+       {
+        "label": "données perdues",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi un téléphone devient-il souvent lent ?",
+     "Quelle est une cause courante de lenteur ?"
+    ],
+    "bonne": "Sa mémoire est pleine",
+    "fausses": [
+     "Son écran est sale",
+     "Il est trop chargé en batterie"
+    ],
+    "refutations": {
+     "Son écran est sale": "q2-n1",
+     "Il est trop chargé en batterie": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Mémoire pleine = lent",
+     "Supprimer avec le client",
+     "Garder de la place libre"
+    ],
+    "pourquoi": "Un téléphone devient souvent lent quand sa mémoire est pleine.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "mémoire libre",
+        "taille": 1.0
+       },
+       {
+        "label": "mémoire pleine",
+        "taille": 0.3
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Vidéos en double",
+       "Supprimer",
+       "Plus rapide"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "de la place libre"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Quand fait-on une réinitialisation ?",
+     "La réinitialisation, c'est à quel moment ?"
+    ],
+    "bonne": "En dernier, avec l'accord écrit du client",
+    "fausses": [
+     "Dès que le téléphone est lent",
+     "Sans prévenir le client"
+    ],
+    "refutations": {
+     "Dès que le téléphone est lent": "q3-n1",
+     "Sans prévenir le client": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "En dernier recours",
+     "Elle efface tout",
+     "Accord écrit signé"
+    ],
+    "pourquoi": "On réinitialise en dernier recours, et seulement avec l'accord écrit du client.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Redémarrer",
+       "Libérer",
+       "Mettre à jour",
+       "Réinitialiser"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "accord écrit"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "autres gestes",
+        "taille": 1.0
+       },
+       {
+        "label": "réinitialisation",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que doit connaître le client avant une réinitialisation ?",
+     "Avant de réinitialiser, que faut-il vérifier ?"
+    ],
+    "bonne": "Le mot de passe de son compte Google",
+    "fausses": [
+     "Le prix de son téléphone",
+     "Le nom du vendeur"
+    ],
+    "refutations": {
+     "Le prix de son téléphone": "q4-n1",
+     "Le nom du vendeur": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Mot de passe Google",
+     "Sinon, bloqué",
+     "Batterie ≥ 70 %"
+    ],
+    "pourquoi": "Avant une réinitialisation, le client doit connaître le mot de passe de son compte Google.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Mot de passe",
+       "Batterie chargée",
+       "Réinitialiser"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "≥ 70 %"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "mot de passe connu",
+        "taille": 1.0
+       },
+       {
+        "label": "mot de passe oublié",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

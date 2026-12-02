@@ -1,0 +1,261 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0202",
+ "titre": "Arroser sans gaspiller",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! En saison sèche, l'eau demande du temps et des efforts. Aujourd'hui, tu vas apprendre à bien arroser, sans gaspiller.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "ARROSER SANS GASPILLER",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Arrose tôt le matin, ou le soir quand le soleil baisse. En pleine journée, une grande partie de l'eau s'évapore avant d'atteindre les racines.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "matin"
+     },
+     "texte": "TÔT LE MATIN OU LE SOIR",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "journée"
+     },
+     "texte": "en pleine journée, l'eau s'évapore",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Verse l'eau au pied des plants, là où sont les racines. Mouiller les feuilles ne sert à rien, et des feuilles souvent mouillées attrapent plus facilement des maladies.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "pied"
+     },
+     "texte": "AU PIED DES PLANTS",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Arrose doucement, avec la pomme de l'arrosoir. Un jet trop fort creuse la terre, et laisse les racines à nu.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-doux",
+     "zone": "bas",
+     "ancre": {
+      "mot": "doucement"
+     },
+     "texte": "doucement, avec la pomme",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Mieux vaut bien mouiller la terre en profondeur que mouiller seulement le dessus. Pour vérifier, enfonce un doigt dans la terre : si elle est sèche sous la surface, il est temps d'arroser.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-doigt",
+     "zone": "bas",
+     "ancre": {
+      "mot": "doigt"
+     },
+     "texte": "test du doigt : sec dessous = arroser",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Fais une petite cuvette autour de chaque pied de tomate ou de chou. L'eau reste au pied, et ne coule pas dans les allées.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "cuvette"
+     },
+     "cible": "r-doux"
+    },
+    {
+     "type": "board.write",
+     "id": "r-cuvette",
+     "zone": "bas",
+     "ancre": {
+      "mot": "cuvette"
+     },
+     "texte": "une cuvette autour du pied",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Et voici le grand secret : le paillage. Le paillage, c'est couvrir le sol de paille, d'herbes sèches ou de feuilles mortes, autour des plants.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "couvrir"
+     },
+     "texte": "PAILLAGE = couvrir le sol",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:paillage"
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde Awa pailler ses planches.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-paillage-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-paillage-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-paillage-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle étale une couche de paille de mil autour de ses tomates, en laissant un petit espace libre autour de chaque tige.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-paillage-2",
+     "ancre": {
+      "mot": "étale"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-paillage-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-paillage-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Sous la paille, le sol reste frais et humide plus longtemps. Awa arrose moins souvent, et les mauvaises herbes poussent moins.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "sous"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "d3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "humide"
+     },
+     "texte": "sol frais · moins d'eau · moins d'herbes",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : arroser tôt le matin ou le soir, au pied, en profondeur, et couvrir le sol de paille.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-eau",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "matin ou soir · au pied · en profondeur · paille",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "paille"
+     },
+     "cible": "c-eau"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, couvre une planche de paille, et compare-la avec une planche nue. Dans la prochaine leçon, nous verrons comment bien nourrir la terre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : nourrir la terre",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

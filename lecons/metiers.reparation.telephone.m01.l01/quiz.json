@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0101-quiz",
+ "pour_scene": "telephone-scene-0101",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce qu'un smartphone ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Le smartphone, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le chargeur donne l'énergie. Le smartphone, c'est le téléphone lui-même, à écran tactile.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Non, le smartphone est le téléphone entier, avec son grand écran tactile et ses applications.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le smartphone a un grand écran qu'on touche avec le doigt.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Il va sur internet et fait tourner des applications, comme WhatsApp.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "C'est le téléphone que tu répareras le plus souvent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pourquoi les clients viennent-ils chez le réparateur ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Pourquoi les gens font-ils réparer leur téléphone ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Non, la réparation se paie : la pièce et le travail. Mais elle coûte souvent moins qu'un téléphone neuf.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Les téléphones neufs se vendent partout. Mais ils coûtent cher, alors on préfère souvent réparer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Un téléphone neuf coûte cher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Changer une pièce coûte souvent bien moins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Et le client garde son téléphone, avec ses habitudes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que dis-tu au client sur la pièce ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Sur la pièce que tu poses, que dois-tu dire au client ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Dire « d'origine » pour une copie, c'est mentir. Le client finit par le savoir, et il ne revient plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Le client a le droit de savoir ce que tu poses dans son téléphone, et à quel prix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Une pièce d'origine coûte plus cher, une copie moins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Le client choisit, en connaissant la vérité.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Et le prix annoncé ne change pas à la fin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que fais-tu des photos et messages du client ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Les données du client, qu'en fais-tu ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Pour tester l'écran, pas besoin d'ouvrir ses photos. La vie privée du client se respecte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Copier les données d'un client, c'est le voler. C'est interdit et c'est la fin de ta réputation.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Le téléphone contient photos, messages et comptes de mobile money.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Tu ne fouilles jamais dedans, et tu ne copies rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Conseille au client de sauvegarder ses photos et de garder sa carte SIM.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'un smartphone ?",
+     "Le smartphone, c'est quoi ?"
+    ],
+    "bonne": "Un téléphone à écran tactile qui va sur internet",
+    "fausses": [
+     "Un chargeur de téléphone",
+     "Une pièce cachée dans le téléphone"
+    ],
+    "refutations": {
+     "Un chargeur de téléphone": "q1-n1",
+     "Une pièce cachée dans le téléphone": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Écran tactile",
+     "Internet et applications",
+     "Le plus réparé"
+    ],
+    "pourquoi": "Un smartphone est un téléphone à grand écran tactile, qui va sur internet et fait tourner des applications.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "écran tactile + internet"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Toucher",
+       "Internet",
+       "Applications"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "smartphones",
+        "taille": 1.0
+       },
+       {
+        "label": "petits téléphones à touches",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi les clients viennent-ils chez le réparateur ?",
+     "Pourquoi les gens font-ils réparer leur téléphone ?"
+    ],
+    "bonne": "Réparer coûte souvent moins cher que racheter",
+    "fausses": [
+     "Parce que réparer est toujours gratuit",
+     "Parce qu'on ne vend plus de téléphones neufs"
+    ],
+    "refutations": {
+     "Parce que réparer est toujours gratuit": "q2-n1",
+     "Parce qu'on ne vend plus de téléphones neufs": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Neuf = cher",
+     "Réparer = moins cher",
+     "Le client garde son téléphone"
+    ],
+    "pourquoi": "Les clients font réparer, car réparer coûte souvent moins cher que racheter un téléphone neuf.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "téléphone neuf",
+        "taille": 1.0
+       },
+       {
+        "label": "réparation",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "réparer < racheter"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Panne",
+       "Réparation",
+       "Téléphone sauvé"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que dis-tu au client sur la pièce ?",
+     "Sur la pièce que tu poses, que dois-tu dire au client ?"
+    ],
+    "bonne": "La vérité : pièce d'origine ou copie",
+    "fausses": [
+     "Toujours dire « d'origine »",
+     "Ne rien dire du tout"
+    ],
+    "refutations": {
+     "Toujours dire « d'origine »": "q3-n1",
+     "Ne rien dire du tout": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Dire la vérité",
+     "Le client choisit",
+     "Prix fixe"
+    ],
+    "pourquoi": "Le bon réparateur dit toujours la vérité sur la pièce : d'origine ou copie.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Expliquer",
+       "Le client choisit",
+       "Réparer"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "honnêteté = clients fidèles"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "réparateur honnête",
+        "taille": 1.0
+       },
+       {
+        "label": "réparateur menteur",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que fais-tu des photos et messages du client ?",
+     "Les données du client, qu'en fais-tu ?"
+    ],
+    "bonne": "Rien : je ne fouille pas et je ne copie rien",
+    "fausses": [
+     "Je regarde ses photos pour tester",
+     "Je copie ses contacts pour moi"
+    ],
+    "refutations": {
+     "Je regarde ses photos pour tester": "q4-n1",
+     "Je copie ses contacts pour moi": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Ne pas fouiller",
+     "Ne rien copier",
+     "SIM au client"
+    ],
+    "pourquoi": "Les données du client se respectent : on ne fouille pas et on ne copie rien.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "vie privée = sacrée"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Sauvegarder",
+       "Garder la SIM",
+       "Réparer"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "confiance",
+        "taille": 1.0
+       },
+       {
+        "label": "soupçon",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

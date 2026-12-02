@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m03.l01",
+ "titre": "Installer son petit atelier",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 3,
+ "ordre": 1,
+ "statut": "publiee",
+ "auteur": "claude"
+}

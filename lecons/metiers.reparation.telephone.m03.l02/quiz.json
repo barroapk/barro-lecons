@@ -1,0 +1,548 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0302-quiz",
+ "pour_scene": "telephone-scene-0302",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "De quoi est fait le prix d'une réparation ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Un prix de réparation, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Si tu ne comptes que la pièce, tu travailles gratuitement. Ton temps et ton savoir ont un prix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Un prix au hasard te fait perdre de l'argent, ou fait fuir le client. Calcule pièce plus travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "La pièce, c'est ce que tu paies au vendeur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Le travail paie ton temps, ton savoir et tes outils.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Les deux ensemble font le prix juste.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Un écran coûte quinze mille francs, et ton travail cinq mille. Quel prix pour le client ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Pièce à quinze mille francs, travail à cinq mille. Combien paie le client ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Quinze mille francs, c'est seulement la pièce : tu aurais travaillé pour rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Cinq mille francs, c'est seulement ton travail : tu perdrais le prix de l'écran.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "On ajoute la pièce et le travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Quinze mille plus cinq mille font vingt mille francs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Ce n'est qu'un exemple : refais le calcul avec tes vrais prix.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Quand faut-il faire le devis ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Le devis se fait à quel moment ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Si le client découvre le prix à la fin, il peut refuser de payer. Le devis vient toujours avant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Sans devis, les disputes arrivent. Un prix écrit et accepté protège le client et toi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "D'abord le diagnostic, pour trouver la vraie panne.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Puis le devis, que le client lit et accepte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Seulement après, tu répares.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Qu'est-ce qu'une garantie ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "La garantie, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "La garantie couvre la pièce changée et la même panne, pas un téléphone tombé ou mouillé.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Une promesse orale s'oublie. Écris la pièce, la durée et ce qui n'est pas couvert.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "La garantie rassure le client : il sait que tu es sérieux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Elle reste simple : la pièce, la durée, et ce qu'elle ne couvre pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Elle est toujours écrite, sur le devis ou un petit papier.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "De quoi est fait le prix d'une réparation ?",
+     "Un prix de réparation, c'est quoi ?"
+    ],
+    "bonne": "Le prix de la pièce plus le prix du travail",
+    "fausses": [
+     "Seulement le prix de la pièce",
+     "Un chiffre au hasard"
+    ],
+    "refutations": {
+     "Seulement le prix de la pièce": "q1-n1",
+     "Un chiffre au hasard": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Pièce",
+     "+ travail",
+     "= prix juste"
+    ],
+    "pourquoi": "Le prix d'une réparation, c'est le prix de la pièce plus le prix du travail.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Pièce",
+       "Travail",
+       "Prix"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pièce + travail"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pièce",
+        "taille": 0.75
+       },
+       {
+        "label": "travail",
+        "taille": 0.25
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Un écran coûte quinze mille francs, et ton travail cinq mille. Quel prix pour le client ?",
+     "Pièce à quinze mille francs, travail à cinq mille. Combien paie le client ?"
+    ],
+    "bonne": "20 000 F CFA",
+    "fausses": [
+     "15 000 F CFA",
+     "5 000 F CFA"
+    ],
+    "refutations": {
+     "15 000 F CFA": "q2-n1",
+     "5 000 F CFA": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "15 000 + 5 000",
+     "= 20 000 F CFA",
+     "Exemple à refaire"
+    ],
+    "pourquoi": "Quinze mille francs de pièce plus cinq mille de travail font vingt mille francs, dans cet exemple.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix client",
+        "taille": 1.0
+       },
+       {
+        "label": "pièce",
+        "taille": 0.75
+       },
+       {
+        "label": "travail",
+        "taille": 0.25
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "15 000",
+       "+ 5 000",
+       "20 000"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "refaire avec ses prix"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Quand faut-il faire le devis ?",
+     "Le devis se fait à quel moment ?"
+    ],
+    "bonne": "Après le diagnostic, avant la réparation",
+    "fausses": [
+     "Après la réparation",
+     "Jamais, on s'arrange à la fin"
+    ],
+    "refutations": {
+     "Après la réparation": "q3-n1",
+     "Jamais, on s'arrange à la fin": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Diagnostic",
+     "Devis accepté",
+     "Réparation"
+    ],
+    "pourquoi": "Le devis se fait après le diagnostic et avant la réparation, avec l'accord du client.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Diagnostic",
+       "Devis",
+       "Réparation"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "prix écrit et accepté"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "avec devis",
+        "taille": 1.0
+       },
+       {
+        "label": "sans devis",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'une garantie ?",
+     "La garantie, c'est quoi ?"
+    ],
+    "bonne": "La promesse écrite de réparer si la même panne revient vite",
+    "fausses": [
+     "Un remboursement pour toutes les pannes",
+     "Une promesse dite, sans papier"
+    ],
+    "refutations": {
+     "Un remboursement pour toutes les pannes": "q4-n1",
+     "Une promesse dite, sans papier": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Promesse écrite",
+     "Pièce + durée",
+     "Sauf eau ou chute"
+    ],
+    "pourquoi": "La garantie est la promesse écrite de réparer gratuitement si la même panne revient vite.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "garantie = confiance"
+     },
+     {
+      "type": "intervalle",
+      "min": "2 semaines",
+      "centre": "1 mois",
+      "max": "3 mois",
+      "label": "exemple de durée"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Réparer",
+       "Écrire",
+       "Garantir"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0204-quiz",
+ "pour_scene": "maraichage-scene-0204",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Qu'est-ce qu'un ravageur ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Un ravageur, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Ce n'est pas un outil : un ravageur, c'est une bête qui mange tes légumes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "L'acheteur, lui, paie tes légumes. Le ravageur les mange sans payer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Chenilles, pucerons, criquets, rats : ce sont des ravageurs.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Ils mangent ou abîment les feuilles, les fruits ou les racines.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Plus tu les vois tôt, plus c'est facile de les arrêter.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Que faire d'une feuille malade ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Tu trouves une feuille malade : que faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Laissée au pied, la maladie peut passer aux autres feuilles et aux autres plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Dans le compost, la maladie peut survivre, et revenir dans tes planches.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "La maladie passe d'une feuille à l'autre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "En enlevant vite la feuille, tu protèges tout le plant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Enterre-la ou brûle-la, loin du jardin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Avant d'utiliser un pesticide chimique, que faut-il faire ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Un pesticide chimique : qui doit te conseiller ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Une double dose est dangereuse pour toi, pour les acheteurs, et pour tes plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Mélanger des produits soi-même peut créer un poison encore plus dangereux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Les pesticides chimiques sont des poisons.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Le technicien agricole connaît le bon produit et la bonne dose.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Il te dira aussi comment te protéger.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Qu'est-ce que le délai avant récolte ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Le délai avant récolte, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Ça, c'est la levée. Le délai avant récolte concerne les produits de traitement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Le jour du marché n'a rien à voir : c'est le temps à attendre après un traitement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Après un traitement, le produit reste un moment sur les légumes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Le nombre de jours à attendre est écrit sur l'étiquette.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Récolter trop tôt, c'est vendre du poison à tes clients.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce qu'un ravageur ?",
+     "Un ravageur, c'est quoi ?"
+    ],
+    "bonne": "Un insecte ou un animal qui abîme les légumes",
+    "fausses": [
+     "Un outil pour désherber",
+     "Un acheteur au marché"
+    ],
+    "refutations": {
+     "Un outil pour désherber": "q1-n1",
+     "Un acheteur au marché": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Bête qui abîme les légumes",
+     "Chenilles, pucerons, rats",
+     "Les voir tôt"
+    ],
+    "pourquoi": "Un ravageur est un insecte ou un petit animal qui mange ou abîme les légumes.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Observer",
+       "Repérer",
+       "Agir"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "ravageur = ennemi"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "dégâts vus tôt",
+        "taille": 0.3
+       },
+       {
+        "label": "dégâts vus tard",
+        "taille": 1.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Que faire d'une feuille malade ?",
+     "Tu trouves une feuille malade : que faire ?"
+    ],
+    "bonne": "L'enlever et l'éloigner du jardin",
+    "fausses": [
+     "La laisser au pied du plant",
+     "La mettre dans le compost"
+    ],
+    "refutations": {
+     "La laisser au pied du plant": "q2-n1",
+     "La mettre dans le compost": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Enlever vite",
+     "Loin du jardin",
+     "Pas dans le compost"
+    ],
+    "pourquoi": "On enlève la feuille malade et on l'éloigne du jardin, jamais dans le compost.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Voir",
+       "Enlever",
+       "Éloigner"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pas dans le compost"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "plant protégé",
+        "taille": 1.0
+       },
+       {
+        "label": "maladie qui s'étend",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Avant d'utiliser un pesticide chimique, que faut-il faire ?",
+     "Un pesticide chimique : qui doit te conseiller ?"
+    ],
+    "bonne": "Demander l'avis du technicien agricole",
+    "fausses": [
+     "Mettre une double dose pour être sûr",
+     "Mélanger deux produits soi-même"
+    ],
+    "refutations": {
+     "Mettre une double dose pour être sûr": "q3-n1",
+     "Mélanger deux produits soi-même": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Jamais seul",
+     "Avis du technicien",
+     "Bonne dose, bon produit"
+    ],
+    "pourquoi": "On n'utilise jamais un pesticide chimique sans l'avis du technicien agricole.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "technicien d'abord"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Demander",
+       "Se protéger",
+       "Traiter"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "avec conseil",
+        "taille": 1.0
+       },
+       {
+        "label": "au hasard",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que le délai avant récolte ?",
+     "Le délai avant récolte, c'est quoi ?"
+    ],
+    "bonne": "Les jours à attendre entre traitement et récolte",
+    "fausses": [
+     "Le temps que met la graine à lever",
+     "Le jour du marché"
+    ],
+    "refutations": {
+     "Le temps que met la graine à lever": "q4-n1",
+     "Le jour du marché": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Jours à attendre",
+     "Écrit sur l'étiquette",
+     "Protéger les acheteurs"
+    ],
+    "pourquoi": "Le délai avant récolte est le nombre de jours à attendre entre un traitement et la récolte.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Traiter",
+       "Attendre",
+       "Récolter"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "lire l'étiquette"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "légumes sains",
+        "taille": 1.0
+       },
+       {
+        "label": "récolte trop tôt",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

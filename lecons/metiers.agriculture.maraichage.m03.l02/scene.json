@@ -1,0 +1,301 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0302",
+ "titre": "Conserver et présenter ses légumes",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Un légume bien récolté peut encore se perdre avant la vente. Aujourd'hui, tu apprends à garder tes légumes frais, et à les présenter pour bien vendre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "CONSERVER ET PRÉSENTER",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Premier ennemi : le soleil. Un légume laissé au soleil fane en quelques heures. Dès la récolte, mets les paniers à l'ombre, sous un arbre ou un hangar.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "paniers"
+     },
+     "texte": "1. L'OMBRE TOUT DE SUITE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "hangar"
+     },
+     "texte": "sous un arbre ou un hangar",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Garde-les dans un endroit frais et aéré. Pour la laitue et le chou, pose dessus un sac de jute mouillé. Ne les enferme jamais dans un sachet plastique au soleil.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-jute",
+     "zone": "bas",
+     "ancre": {
+      "mot": "jute"
+     },
+     "texte": "feuilles : sac de jute mouillé",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-plast",
+     "zone": "bas",
+     "ancre": {
+      "mot": "plastique"
+     },
+     "texte": "jamais de sachet au soleil",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Ensuite, trie. D'un côté les beaux légumes, de l'autre les petits, et à part les abîmés. Un fruit pourri fait vite pourrir ses voisins.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "cible": "r-plast"
+    },
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "trie"
+     },
+     "texte": "2. TRIER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "pourri"
+     },
+     "texte": "beaux · petits · abîmés à part",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Tu peux aussi calibrer : ranger tes légumes par taille, les gros ensemble, les moyens ensemble. Un tas de tomates de même taille fait sérieux et se vend mieux.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-calib",
+     "zone": "droite",
+     "ancre": {
+      "mot": "calibrer"
+     },
+     "texte": "CALIBRER = ranger par taille",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:calibrer"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Puis nettoie : enlève la terre avec un chiffon ou une brosse douce, et retire les feuilles jaunes du chou et de la laitue. Si tu laves, prends une eau propre, de puits ou de forage.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "nettoie"
+     },
+     "texte": "3. NETTOYER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "propre"
+     },
+     "texte": "eau propre seulement",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde Awa préparer son étal du samedi.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-etal-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-etal-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-etal-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Elle pose une natte propre, et range ses tomates en petits tas bien ronds, les plus rouges devant, avec le chou et la laitue bien verts à côté.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-etal-2",
+     "ancre": {
+      "mot": "natte"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-etal-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-etal-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle garde le reste de ses légumes sous un pagne mouillé, à l'ombre, et remplit son étal au fur et à mesure. Les clientes s'arrêtent : son étal donne envie.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "clientes"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-etal",
+     "zone": "bas",
+     "ancre": {
+      "mot": "envie"
+     },
+     "texte": "étal propre et rangé = envie d'acheter",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Les pertes après la récolte coûtent cher. Pour les réduire, récolte seulement ce que tu peux vendre, ne tasse pas les paniers, et transporte aux heures fraîches.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "pertes"
+     },
+     "cible": "r-jute"
+    },
+    {
+     "type": "board.write",
+     "id": "r-pertes",
+     "zone": "bas",
+     "ancre": {
+      "mot": "réduire"
+     },
+     "texte": "moins de pertes : récolter juste · ne pas tasser · rouler au frais",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : l'ombre, le tri, la propreté et une belle présentation. Un légume frais et bien rangé se vend plus vite, et plus cher.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-pres",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "ombre · tri · propreté · présentation",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "présentation"
+     },
+     "cible": "c-pres"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, prépare un petit étal chez toi, et regarde ce qui attire le regard. Dans la prochaine leçon, nous calculerons tes dépenses et ton prix de vente.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : coûts et prix",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

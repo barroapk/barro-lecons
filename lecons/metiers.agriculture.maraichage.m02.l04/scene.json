@@ -1,0 +1,266 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0204",
+ "titre": "Protéger ses légumes naturellement",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Insectes, chenilles, maladies : tes légumes ont des ennemis. Aujourd'hui, tu vas apprendre à les protéger, d'abord par des moyens naturels.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "PROTÉGER SES LÉGUMES",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Un ravageur, c'est un insecte ou un petit animal qui mange ou abîme tes légumes : chenilles, pucerons, criquets, et même les rats.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "ravageur"
+     },
+     "texte": "RAVAGEUR = mange tes légumes",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:ravageur"
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Ta meilleure arme, ce sont tes yeux. Fais le tour du jardin chaque matin, et regarde le dessous des feuilles : beaucoup d'insectes s'y cachent.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "matin"
+     },
+     "texte": "OBSERVER CHAQUE MATIN",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Dès que tu vois une feuille malade, tachée ou pourrie, enlève-la, puis enterre-la ou brûle-la loin du jardin. Ne la mets pas dans ton tas de compost.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-feuille",
+     "zone": "bas",
+     "ancre": {
+      "mot": "malade"
+     },
+     "texte": "feuille malade : enlever, loin du jardin",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Enlève aussi à la main les chenilles et les œufs que tu trouves. Un filet fin posé sur la pépinière empêche beaucoup d'insectes d'entrer.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-filet",
+     "zone": "bas",
+     "ancre": {
+      "mot": "filet"
+     },
+     "texte": "chenilles à la main · filet fin",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Regarde Awa préparer un produit naturel avec le neem. Le neem, c'est un arbre bien connu au Burkina : ses feuilles servent à faire un liquide qui éloigne certains insectes.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-neem-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-neem-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-neem-1"
+    }
+   ],
+   "definit": [
+    "maraichage:neem"
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Elle pile environ un kilo et demi de jeunes feuilles, les met dans cinq litres d'eau avec un peu de savon, et laisse reposer un jour entier. Puis elle filtre.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-neem-2",
+     "ancre": {
+      "mot": "pile"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-neem-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-neem-2"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Elle pulvérise tôt le matin ou vers dix-sept heures, avec des gants, et d'abord sur quelques plants pour vérifier. Le neem aide, mais il ne règle pas tous les problèmes.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "pulvérise"
+     }
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "gants"
+     },
+     "cible": "r-feuille"
+    },
+    {
+     "type": "board.write",
+     "id": "r-neem",
+     "zone": "bas",
+     "ancre": {
+      "mot": "aide"
+     },
+     "texte": "neem : 1,5 kg feuilles + 5 L d'eau + savon, 24 h",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Les pesticides chimiques, ce sont des produits achetés pour tuer les insectes ou les maladies. Ils sont dangereux : n'en utilise jamais sans l'avis du technicien agricole.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "chimiques"
+     },
+     "cible": "r-filet"
+    },
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dangereux"
+     },
+     "texte": "PESTICIDE : jamais sans le technicien",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "jamais"
+     },
+     "cible": "n3"
+    }
+   ],
+   "definit": [
+    "maraichage:pesticide"
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Si tu en utilises, respecte le délai avant récolte : le nombre de jours, écrit sur l'étiquette, à attendre entre le traitement et la récolte. Sinon, le poison reste sur les légumes.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "délai"
+     },
+     "texte": "DÉLAI AVANT RÉCOLTE : lire l'étiquette",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:delai_avant_recolte"
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Porte des gants, un masque et des manches longues. Garde les produits loin des enfants, et ne réutilise jamais un bidon vide pour l'eau ou la nourriture.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-secu",
+     "zone": "bas",
+     "ancre": {
+      "mot": "gants"
+     },
+     "texte": "gants · masque · loin des enfants",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, fais le tour de ton jardin chaque matin, et regarde le dessous des feuilles. Dans la prochaine leçon, nous apprendrons à tout noter dans un cahier.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : tout noter",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

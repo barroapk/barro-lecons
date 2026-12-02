@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m02.l01",
+ "titre": "Le téléphone ne charge plus",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 2,
+ "ordre": 1,
+ "statut": "publiee",
+ "auteur": "claude"
+}

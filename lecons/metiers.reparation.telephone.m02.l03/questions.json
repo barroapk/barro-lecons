@@ -1,0 +1,173 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0203-questions",
+ "pour_scene": "telephone-scene-0203",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Il existe plusieurs qualités d'écran, à des prix différents. Une copie coûte moins, mais l'image ou le tactile peuvent être moins bons.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Dis toujours au client quelle qualité tu poses, et écris-la sur le devis.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Séparer la vitre de l'afficheur demande des machines et beaucoup d'expérience : l'afficheur casse facilement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Au début, change le bloc entier : c'est plus sûr pour toi et pour le client.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Changer l'écran n'efface pas les données : elles sont gardées à l'intérieur du téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Conseille-lui quand même de sauvegarder avant, s'il le peut : un accident arrive vite.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Pièce d'origine ou copie ?",
+   "titre": "Origine ou copie ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Plusieurs qualités, plusieurs prix",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "origine",
+        "taille": 1.0
+       },
+       {
+        "label": "copie",
+        "taille": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Annoncer la qualité",
+     "figure": {
+      "type": "symbole",
+      "label": "honnêteté"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si seule la vitre est cassée ?",
+   "titre": "Juste la vitre ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Séparer, c'est difficile",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "changer le bloc",
+        "taille": 1.0
+       },
+       {
+        "label": "séparer la vitre",
+        "taille": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Au début : le bloc entier",
+     "figure": {
+      "type": "symbole",
+      "label": "bloc entier"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Le client va-t-il perdre ses photos ?",
+   "titre": "Ses photos ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "L'écran n'efface rien",
+     "figure": {
+      "type": "symbole",
+      "label": "données gardées"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Sauvegarder par prudence",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Sauvegarder",
+       "Réparer",
+       "Rendre"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

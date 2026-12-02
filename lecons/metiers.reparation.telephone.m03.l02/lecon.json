@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m03.l02",
+ "titre": "Fixer ses prix et faire un devis",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 3,
+ "ordre": 2,
+ "statut": "publiee",
+ "auteur": "claude"
+}

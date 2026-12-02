@@ -1,0 +1,305 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0301",
+ "titre": "Installer son petit atelier",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Voici le dernier module : ouvrir ton atelier. Aujourd'hui, tu vas installer ton petit atelier de réparation, simple et bien pensé.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "INSTALLER SON ATELIER",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "D'abord, l'emplacement. Choisis un endroit où les gens passent beaucoup : près d'un marché, d'une gare routière ou d'un carrefour animé. Plus il y a de passants, plus il y a de clients.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "choisis"
+     },
+     "texte": "1. DU PASSAGE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "marché"
+     },
+     "texte": "marché · gare · carrefour",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Ensuite, la lumière. Les vis d'un téléphone sont minuscules. Place ta table près de l'entrée, à la lumière du jour, et ajoute une lampe puissante pour le soir.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "lumière"
+     },
+     "texte": "2. BONNE LUMIÈRE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "lampe"
+     },
+     "texte": "jour + lampe pour le soir",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Troisième point : un courant stable. Les coupures et les variations de courant abîment les chargeurs et les téléphones. Branche tout sur une multiprise avec protection, et garde une lampe rechargeable pour les coupures.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "troisième"
+     },
+     "texte": "3. COURANT STABLE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "multiprise"
+     },
+     "texte": "multiprise protégée",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Pour commencer, pas besoin de tout acheter. Il te faut un jeu de petits tournevis, des spatules en plastique pour ouvrir sans rayer, une pince fine, une loupe et un chargeur pour tester.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "commencer"
+     },
+     "cible": "d1"
+    },
+    {
+     "type": "board.write",
+     "id": "f1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "tournevis"
+     },
+     "texte": "tournevis · spatules · pince",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "loupe"
+     },
+     "texte": "loupe · chargeur de test",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Pose un tapis propre sur ta table : les petites vis ne roulent pas et ne se perdent pas. Plus tard, avec tes premiers gains, tu achèteras un fer à souder, un outil chaud qui colle les petits fils.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "f3",
+     "zone": "bas",
+     "ancre": {
+      "mot": "tapis"
+     },
+     "texte": "tapis : vis jamais perdues",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "f4",
+     "zone": "bas",
+     "ancre": {
+      "mot": "gains"
+     },
+     "texte": "plus tard : fer à souder",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde ce jeune réparateur. Il a installé sa table à l'entrée d'une boutique, juste à côté du marché du quartier.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m3-atelier-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m3-atelier-1",
+     "dessin": "dessin:recit:reparation:telephone-m3-atelier-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Sur sa table : une lampe, ses outils bien rangés, et une boîte à petits tiroirs. Chaque tiroir garde les vis et les pièces d'un seul téléphone.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m3-atelier-2",
+     "ancre": {
+      "mot": "tiroirs"
+     },
+     "media": "img:recit:reparation:telephone-m3-atelier-2",
+     "dessin": "dessin:recit:reparation:telephone-m3-atelier-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Chaque téléphone reçu porte une étiquette : le nom du client, son numéro, la panne et la date. Ainsi, tu ne mélanges jamais deux téléphones, et tu peux appeler le client.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "ainsi"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-etiq",
+     "zone": "droite",
+     "ancre": {
+      "mot": "étiquette"
+     },
+     "texte": "ÉTIQUETTE : nom · numéro · panne · date",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Attention à la batterie au lithium, la batterie des téléphones : abîmée ou gonflée, elle peut chauffer et prendre feu. Range-la à part, dans une boîte en métal, loin du soleil, et ne la perce jamais.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-feu",
+     "zone": "bas",
+     "ancre": {
+      "mot": "attention"
+     },
+     "texte": "batterie gonflée : boîte en métal, jamais percer",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "feu"
+     },
+     "cible": "r-feu"
+    }
+   ],
+   "definit": [
+    "telephone:batterie_lithium"
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : du passage, de la lumière, un courant stable, et chaque téléphone étiqueté et rangé à part.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-atelier",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "passage · lumière · courant · étiquettes",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, repère deux ou trois emplacements près de chez toi, et compte les passants. Dans la prochaine leçon, nous fixerons tes prix.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : fixer ses prix",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0303-questions",
+ "pour_scene": "maraichage-scene-0303",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Il ne coûte presque rien en argent. Mais compte le fumier acheté et son transport.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Ton temps aussi a de la valeur : ta marge, c'est le salaire de ton travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Ne vends pas à perte longtemps. Cherche à réduire tes dépenses, ou vends à d'autres clients, comme un restaurant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Les prix baissent quand tout le monde récolte en même temps. Décale un peu ta récolte, si tu peux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Utilise la calculatrice de ton téléphone : le total des dépenses, divisé par le nombre de kilos.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Les premières fois, demande à quelqu'un de confiance de vérifier avec toi.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Le compost que je fais moi-même, je le compte ?",
+   "titre": "Mon compost ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Compter ce qui est payé",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Fumier acheté",
+       "Transport",
+       "Dépenses"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "La marge paie ton travail",
+     "figure": {
+      "type": "symbole",
+      "label": "marge = salaire"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si le prix du marché est sous mon coût ?",
+   "titre": "Prix trop bas ?",
+   "a_partir_de": "v11",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Réduire les dépenses, changer de client",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Réduire",
+       "Chercher",
+       "Vendre mieux"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Décaler sa récolte",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "prix quand c'est rare",
+        "taille": 1.0
+       },
+       {
+        "label": "prix quand tout le monde récolte",
+        "taille": 0.5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Je ne sais pas bien calculer, comment faire ?",
+   "titre": "Calculer ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Calculatrice du téléphone",
+     "figure": {
+      "type": "symbole",
+      "label": "total ÷ kilos"
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Vérifier à deux",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Calculer",
+       "Vérifier",
+       "Noter"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

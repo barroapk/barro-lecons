@@ -1,0 +1,313 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0103",
+ "titre": "Les outils et la sécurité",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, nous préparons ton atelier : les bons outils, et les règles pour travailler sans danger.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "OUTILS ET SÉCURITÉ",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le premier outil, c'est le tournevis de précision : un petit tournevis à bout très fin, pour les toutes petites vis. Il t'en faut plusieurs formes, car les vis changent selon les marques.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-tourn",
+     "zone": "droite",
+     "ancre": {
+      "mot": "précision"
+     },
+     "texte": "TOURNEVIS DE PRÉCISION",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-tourn",
+     "zone": "droite",
+     "ancre": {
+      "mot": "formes"
+     },
+     "texte": "plusieurs bouts",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Pour ouvrir, on prend une spatule en plastique, et une ventouse, qu'on colle sur l'écran pour le soulever un peu. Le plastique ne raye pas et ne perce rien, contrairement au métal.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-spat",
+     "zone": "droite",
+     "ancre": {
+      "mot": "spatule"
+     },
+     "texte": "spatule plastique + ventouse",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "r-plast",
+     "zone": "droite",
+     "ancre": {
+      "mot": "raye"
+     },
+     "texte": "plastique : ne raye pas, ne perce pas",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "La pince fine attrape les petites pièces et les nappes. Et le bracelet antistatique, relié à la terre par un fil, enlève l'électricité de ton corps, qui pourrait griller une puce de la carte mère.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-pince",
+     "zone": "droite",
+     "ancre": {
+      "mot": "pince"
+     },
+     "texte": "pince fine",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "n-brac",
+     "zone": "bas",
+     "ancre": {
+      "mot": "bracelet"
+     },
+     "texte": "BRACELET ANTISTATIQUE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:antistatique"
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Ton plan de travail doit être propre, bien éclairé, et sans boisson à côté. Pose un tissu clair : une petite vis tombée s'y voit tout de suite.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-table",
+     "zone": "bas",
+     "ancre": {
+      "mot": "éclairé"
+     },
+     "texte": "table propre · lumière · pas de boisson",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Range les vis dans l'ordre où tu les enlèves, dans une boîte à cases ou sur un papier où tu dessines le téléphone. Attention : une vis trop longue remise au mauvais endroit peut abîmer la carte mère.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-vis",
+     "zone": "bas",
+     "ancre": {
+      "mot": "range"
+     },
+     "texte": "vis rangées dans l'ordre",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "attention"
+     },
+     "cible": "r-vis"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde Issa. Un client lui apporte un téléphone dont l'écran se soulève tout seul. Issa comprend tout de suite : la batterie a gonflé.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-batterie-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m1-batterie-1",
+     "dessin": "dessin:recit:reparation:telephone-m1-batterie-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Une batterie gonflée est dangereuse : elle peut chauffer, fumer, et même prendre feu. Issa éteint le téléphone, et il ne le met surtout pas en charge.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-batterie-2",
+     "ancre": {
+      "mot": "éteint"
+     },
+     "media": "img:recit:reparation:telephone-m1-batterie-2",
+     "dessin": "dessin:recit:reparation:telephone-m1-batterie-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Il retire la batterie doucement, avec un outil en plastique. Il ne la perce jamais, ne la plie jamais, et ne la chauffe jamais. Puis il la pose dans une boîte en métal remplie de sable.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-batterie-3",
+     "ancre": {
+      "mot": "retire"
+     },
+     "media": "img:recit:reparation:telephone-m1-batterie-3",
+     "dessin": "dessin:recit:reparation:telephone-m1-batterie-3"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Si le téléphone est brûlant, s'il sent fort ou s'il fume, ne l'ouvre pas : pose-le dehors, sur du sable ou du ciment, loin des gens, et ne respire pas la fumée.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "brûlant"
+     }
+    },
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "dehors"
+     },
+     "cible": [
+      "r-spat",
+      "r-plast",
+      "r-pince"
+     ]
+    },
+    {
+     "type": "board.write",
+     "id": "n-gonf",
+     "zone": "droite",
+     "ancre": {
+      "mot": "fume"
+     },
+     "texte": "BATTERIE GONFLÉE = DANGER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-gonf",
+     "zone": "droite",
+     "ancre": {
+      "mot": "dehors"
+     },
+     "texte": "jamais : percer · plier · chauffer",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "loin"
+     },
+     "cible": "d-gonf"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Une vieille batterie ne va jamais à la poubelle, ni au feu. Garde-la dans le sable, à l'abri du soleil, puis confie-la à un point de collecte des déchets électroniques.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-vieille",
+     "zone": "bas",
+     "ancre": {
+      "mot": "poubelle"
+     },
+     "texte": "vieille batterie : ni poubelle, ni feu",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Retiens : du plastique pour ouvrir, des vis rangées dans l'ordre, et une batterie gonflée, on ne la perce pas, on ne la plie pas, on ne la chauffe pas. Avant la prochaine leçon, prépare ta table et une boîte pour les vis. Ensuite, tu apprendras à trouver la panne.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-secu",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "plastique · vis en ordre · batterie : ni percer, ni plier, ni chauffer",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "ensuite"
+     },
+     "texte": "Suite : trouver la panne",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

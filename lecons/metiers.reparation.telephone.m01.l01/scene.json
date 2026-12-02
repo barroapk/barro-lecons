@@ -1,0 +1,282 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0101",
+ "titre": "Réparateur de téléphones : un métier d'avenir",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-1"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, tu commences un nouveau métier : réparer les téléphones. Tu vas surtout travailler sur le smartphone, c'est-à-dire un téléphone à grand écran tactile, qui va sur internet et fait tourner des applications.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "RÉPARER UN TÉLÉPHONE",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:smartphone"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Au Burkina, en ville comme au village, beaucoup de gens ont un téléphone : pour appeler, pour le mobile money, pour WhatsApp. Quand il tombe en panne, ils veulent une solution vite.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-dem",
+     "zone": "droite",
+     "ancre": {
+      "mot": "Burkina"
+     },
+     "texte": "LA DEMANDE",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-dem",
+     "zone": "droite",
+     "ancre": {
+      "mot": "solution"
+     },
+     "texte": "appels · mobile money · WhatsApp",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Et les pannes ne manquent pas : un écran cassé après une chute, une batterie qui ne tient plus la journée, un téléphone qui ne charge plus.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-pannes",
+     "zone": "droite",
+     "ancre": {
+      "mot": "chute"
+     },
+     "texte": "écran cassé · batterie · charge",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Réparer coûte souvent moins cher que racheter un téléphone neuf. C'est pour cela que les clients viennent chez le réparateur du quartier.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-moins",
+     "zone": "bas",
+     "ancre": {
+      "mot": "racheter"
+     },
+     "texte": "réparer coûte moins que racheter",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Pour commencer, il faut peu de matériel : des tournevis de précision, une spatule en plastique, une ventouse, une pince fine, une bonne lampe et une table propre. Nous les verrons en détail plus tard.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "commencer"
+     },
+     "cible": "r-moins"
+    },
+    {
+     "type": "board.write",
+     "id": "o1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "tournevis"
+     },
+     "texte": "tournevis · spatule · ventouse",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "o2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "lampe"
+     },
+     "texte": "pince · lampe · table propre",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Regarde Issa. Il a ouvert un petit atelier au bord du marché, avec une table, une lampe et sa boîte d'outils.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-atelier-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m1-atelier-1",
+     "dessin": "dessin:recit:reparation:telephone-m1-atelier-1"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Une cliente apporte un téléphone à l'écran cassé. Avant de commencer, Issa lui dit le prix, et il lui montre la pièce neuve qu'il va poser.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m1-atelier-2",
+     "ancre": {
+      "mot": "cliente"
+     },
+     "media": "img:recit:reparation:telephone-m1-atelier-2",
+     "dessin": "dessin:recit:reparation:telephone-m1-atelier-2"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Le secret d'Issa, c'est l'honnêteté. Il dit toujours la vérité sur la pièce : d'origine, ou copie moins chère. Et il ne change pas le prix à la fin.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "secret"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "n-hon",
+     "zone": "droite",
+     "ancre": {
+      "mot": "vérité"
+     },
+     "texte": "HONNÊTETÉ : pièce et prix",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Le téléphone contient la vie privée du client : ses photos, ses messages, ses comptes de mobile money. Tu ne fouilles jamais dedans, et tu ne copies rien.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "téléphone"
+     },
+     "cible": [
+      "o1",
+      "o2"
+     ]
+    },
+    {
+     "type": "board.write",
+     "id": "r-donnees",
+     "zone": "bas",
+     "ancre": {
+      "mot": "fouilles"
+     },
+     "texte": "données du client : on n'y touche pas",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "jamais"
+     },
+     "cible": "r-donnees"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Avant de prendre un téléphone, conseille au client de sauvegarder ses photos, et de garder avec lui sa carte SIM et sa carte mémoire.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-sim",
+     "zone": "bas",
+     "ancre": {
+      "mot": "sauvegarder"
+     },
+     "texte": "SIM + carte mémoire : au client",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : un bon réparateur est honnête sur la pièce et sur le prix, et il respecte les données du client. C'est ainsi qu'il garde ses clients pendant des années.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "c-hon",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "honnête : pièce · prix · données",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, observe bien ton téléphone : ses boutons, ses petits trous, sa prise de charge. Dans la prochaine leçon, nous verrons ce qu'il y a dedans, pièce par pièce.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : dans le téléphone",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

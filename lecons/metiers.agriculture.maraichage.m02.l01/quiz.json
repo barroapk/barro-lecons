@@ -1,0 +1,549 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0201-quiz",
+ "pour_scene": "maraichage-scene-0201",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "À quel moment de la journée faut-il repiquer ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Quand repiquer les jeunes plants ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "À midi, le soleil brûle le jeune plant, qui n'a pas encore de racines installées.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Le moment compte : le soir, le plant a toute la nuit pour se remettre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Juste après le repiquage, le plant est fragile.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Le soir, la fraîcheur de la nuit l'aide à s'installer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "On garde la motte de terre, et on arrose tout de suite au pied.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Qu'est-ce que l'écartement ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "L'écartement, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "La profondeur, c'est autre chose. L'écartement, c'est la place laissée entre deux plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Le nombre de graines ne change pas la place. L'écartement, c'est la distance entre deux plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Chaque plant a besoin de sa part d'eau, de lumière et de nourriture.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Trop serrés, les plants restent petits et tombent plus souvent malades.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Trop écartés, tu perds de la place sur ta planche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Quel écartement, environ, entre deux pieds de tomate ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Pour la tomate, quelle distance laisser entre deux pieds ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Cinq centimètres, c'est beaucoup trop serré : les tomates s'étouffent et donnent peu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Deux mètres, c'est trop : tu perds presque toute la place de ta planche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Le pied de tomate devient grand et large.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Environ cinquante centimètres lui laisse de la place et de l'air.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Vérifie toujours le repère sur le sachet de ta variété.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Quels légumes sème-t-on directement dans la planche ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Le semis direct, c'est pour quels légumes ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "La tomate et le chou passent d'abord par la pépinière, puis on les repique.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "L'oignon et la tomate naissent en pépinière : leurs graines sont petites et fragiles.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Les graines de gombo et de haricot sont grosses et solides.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On les sème directement à leur place, dans un poquet.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Ainsi, pas besoin de les repiquer.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "À quel moment de la journée faut-il repiquer ?",
+     "Quand repiquer les jeunes plants ?"
+    ],
+    "bonne": "Le soir, à la fraîche",
+    "fausses": [
+     "À midi, en plein soleil",
+     "N'importe quand"
+    ],
+    "refutations": {
+     "À midi, en plein soleil": "q1-n1",
+     "N'importe quand": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Repiquer le soir",
+     "Garder la motte",
+     "Arroser tout de suite"
+    ],
+    "pourquoi": "On repique le soir, avec la motte, puis on arrose tout de suite.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Soir",
+       "Repiquer",
+       "Arroser"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "repiqué le soir",
+        "taille": 1.0
+       },
+       {
+        "label": "repiqué à midi",
+        "taille": 0.3
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "la fraîcheur aide"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que l'écartement ?",
+     "L'écartement, c'est quoi ?"
+    ],
+    "bonne": "La distance entre deux plants",
+    "fausses": [
+     "La profondeur du trou",
+     "Le nombre de graines"
+    ],
+    "refutations": {
+     "La profondeur du trou": "q2-n1",
+     "Le nombre de graines": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Distance entre deux plants",
+     "Pas trop serré",
+     "Pas trop écarté"
+    ],
+    "pourquoi": "L'écartement, c'est la distance à laisser entre deux plants.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "plants bien écartés",
+        "taille": 1.0
+       },
+       {
+        "label": "plants trop serrés",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "chaque plant a sa place"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Mesurer",
+       "Planter",
+       "Bien pousser"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Quel écartement, environ, entre deux pieds de tomate ?",
+     "Pour la tomate, quelle distance laisser entre deux pieds ?"
+    ],
+    "bonne": "Environ 50 cm",
+    "fausses": [
+     "5 cm",
+     "2 m"
+    ],
+    "refutations": {
+     "5 cm": "q3-n1",
+     "2 m": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Tomate ≈ 50 cm",
+     "Place et air",
+     "Vérifier le sachet"
+    ],
+    "pourquoi": "On laisse environ cinquante centimètres entre deux pieds de tomate.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "≈ 50 cm"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "50 cm",
+        "taille": 1.0
+       },
+       {
+        "label": "5 cm : trop serré",
+        "taille": 0.2
+       }
+      ]
+     },
+     {
+      "type": "intervalle",
+      "min": "40 cm",
+      "centre": "50 cm",
+      "max": "60 cm",
+      "label": "environ 50 cm"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Quels légumes sème-t-on directement dans la planche ?",
+     "Le semis direct, c'est pour quels légumes ?"
+    ],
+    "bonne": "Le gombo et le haricot",
+    "fausses": [
+     "La tomate et le chou",
+     "L'oignon et la tomate"
+    ],
+    "refutations": {
+     "La tomate et le chou": "q4-n1",
+     "L'oignon et la tomate": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Gombo et haricot",
+     "Semés en place",
+     "Pas de repiquage"
+    ],
+    "pourquoi": "Le gombo et le haricot se sèment directement dans la planche.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Poquet",
+       "Graines",
+       "Levée"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "gombo, haricot : en place",
+        "taille": 1.0
+       },
+       {
+        "label": "tomate, chou : pépinière",
+        "taille": 1.0
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "grosses graines = semis direct"
+     }
+    ]
+   }
+  ]
+ }
+}

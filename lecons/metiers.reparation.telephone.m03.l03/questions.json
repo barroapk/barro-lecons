@@ -1,0 +1,163 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0303-questions",
+ "pour_scene": "telephone-scene-0303",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Rassure-le, et propose-lui de rester pendant la réparation s'il le souhaite. La transparence rassure.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Conseille-lui de sauvegarder ses photos et d'enlever sa carte mémoire avant de te confier le téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Écoute-le calmement, sans te fâcher. Regarde le devis et la garantie ensemble.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Si la faute vient de toi, répare-la sans discuter. Un client bien traité après un problème devient souvent fidèle.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Pas au début. Ton statut WhatsApp, une petite enseigne et tes clients contents suffisent souvent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Donne une petite carte avec ton nom et ton numéro à chaque client : il la passera à ses amis.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si le client a peur que je regarde ses photos ?",
+   "titre": "Peur pour ses photos ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Le client peut rester",
+     "figure": {
+      "type": "symbole",
+      "label": "travailler devant lui"
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Sauvegarder avant",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Sauvegarder",
+       "Enlever la carte",
+       "Confier"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Et si un client n'est pas content ?",
+   "titre": "Client mécontent ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Écouter, puis vérifier",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Écouter",
+       "Vérifier",
+       "Proposer"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Réparer sa faute",
+     "figure": {
+      "type": "symbole",
+      "label": "reconnaître et réparer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Faut-il payer pour faire de la publicité ?",
+   "titre": "Payer la publicité ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Commencer sans dépenser",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Statut",
+       "Enseigne",
+       "Clients"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Une carte pour chaque client",
+     "figure": {
+      "type": "symbole",
+      "label": "nom + numéro"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0301-questions",
+ "pour_scene": "maraichage-scene-0301",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Le matin reste le meilleur moment. Si tu dois récolter le soir, attends la fin de la chaleur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Puis garde les légumes à l'ombre, au frais et à l'air, toute la nuit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Ne les mélange pas aux beaux : un légume pourri fait vite pourrir ses voisins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Mange ceux qui sont encore bons à la maison, et mets les autres au compost.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Plie la pointe du fruit. Si elle casse net, il est tendre. Si elle plie sans casser, il est déjà dur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Récolte souvent : plus tu cueilles, plus le plant donne de nouveaux fruits.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Peut-on récolter le soir ?",
+   "titre": "Récolter le soir ?",
+   "a_partir_de": "v9",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Le matin d'abord",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "matin",
+        "taille": 1.0
+       },
+       {
+        "label": "soir",
+        "taille": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "La nuit à l'ombre et à l'air",
+     "figure": {
+      "type": "symbole",
+      "label": "ombre + air"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Que faire des légumes abîmés ?",
+   "titre": "Légumes abîmés ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Les séparer tout de suite",
+     "figure": {
+      "type": "symbole",
+      "label": "pourri = à part"
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Maison ou compost",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Trier",
+       "Manger",
+       "Composter"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Comment savoir si le gombo est encore tendre ?",
+   "titre": "Gombo tendre ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Pointe qui casse = tendre",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pointe qui casse",
+        "taille": 1.0
+       },
+       {
+        "label": "pointe qui plie",
+        "taille": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Cueillir souvent",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Cueillir",
+       "Fleurs",
+       "Nouveaux fruits"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0203",
+ "titre": "Changer un écran",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "telephone:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Aujourd'hui, on change un écran. C'est une réparation très demandée : un téléphone tombe vite, au marché comme à la maison.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "CHANGER UN ÉCRAN",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Un écran, c'est deux couches collées : la vitre, que le doigt touche, et l'afficheur dessous, qui fait l'image. Sur beaucoup de téléphones, on change les deux ensemble, en un seul bloc.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-ecran",
+     "zone": "droite",
+     "ancre": {
+      "mot": "vitre"
+     },
+     "texte": "ÉCRAN = vitre + afficheur",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-ecran",
+     "zone": "droite",
+     "ancre": {
+      "mot": "bloc"
+     },
+     "texte": "souvent changés ensemble, en un bloc",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Il y a trois pannes. La vitre est fêlée, mais l'image reste belle. Ou l'image est noire, pleine de taches ou de lignes. Ou le tactile est mort : c'est la partie qui sent le doigt, et plus rien ne réagit au toucher.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "p1",
+     "zone": "bas",
+     "ancre": {
+      "mot": "fêlée"
+     },
+     "texte": "vitre fêlée · image noire ou rayée",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "p2",
+     "zone": "bas",
+     "ancre": {
+      "mot": "tactile"
+     },
+     "texte": "tactile mort : ne réagit plus",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Fais d'abord ton diagnostic : redémarre le téléphone. Un tactile bloqué revient parfois après un simple redémarrage, sans aucune pièce.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-redem",
+     "zone": "droite",
+     "ancre": {
+      "mot": "redémarre"
+     },
+     "texte": "d'abord : redémarrer",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Ensuite, fais le devis : le prix annoncé au client avant de commencer, avec le prix de la pièce et celui de ton travail. Le client dit oui, puis tu commandes.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n-devis",
+     "zone": "droite",
+     "ancre": {
+      "mot": "devis"
+     },
+     "texte": "DEVIS = prix annoncé avant",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d-devis",
+     "zone": "droite",
+     "ancre": {
+      "mot": "travail"
+     },
+     "texte": "pièce + travail",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "telephone:devis"
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Par exemple : une pièce à quinze mille francs, plus ton travail à cinq mille francs, cela fait un devis de vingt mille francs CFA. Ce sont des exemples : refais le calcul avec tes prix.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "cible": "r-redem"
+    },
+    {
+     "type": "board.write",
+     "id": "r-ex",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exemple"
+     },
+     "texte": "ex. 15 000 + 5 000 = 20 000 FCFA",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Commande la pièce du modèle exact. Lis ce modèle dans les paramètres, à la rubrique « À propos du téléphone ». L'écran d'un modèle voisin n'entre pas, ou sa nappe ne se branche pas.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-modele",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exact"
+     },
+     "texte": "pièce du modèle EXACT",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "modèle"
+     },
+     "cible": "r-modele"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Regarde ce réparateur. Le téléphone est éteint. Il chauffe doucement le bord de l'écran pour ramollir la colle, sans trop, car la batterie est juste dessous. Puis il glisse une spatule en plastique.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-ecran-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:reparation:telephone-m2-ecran-1",
+     "dessin": "dessin:recit:reparation:telephone-m2-ecran-1"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Il déconnecte d'abord la batterie, puis la nappe de l'écran cassé. Il branche le nouvel écran, sans le coller.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-ecran-2",
+     "ancre": {
+      "mot": "déconnecte"
+     },
+     "media": "img:recit:reparation:telephone-m2-ecran-2",
+     "dessin": "dessin:recit:reparation:telephone-m2-ecran-2"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Il rebranche la batterie et allume. Avant de refermer, il teste tout : l'image, la lumière, et le tactile dans tous les coins, en glissant un doigt partout.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "telephone-m2-ecran-3",
+     "ancre": {
+      "mot": "teste"
+     },
+     "media": "img:recit:reparation:telephone-m2-ecran-3",
+     "dessin": "dessin:recit:reparation:telephone-m2-ecran-3"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Tout marche. Il éteint, déconnecte encore la batterie, colle l'écran et referme. Retiens : on teste toujours avant de refermer, car décoller un écran neuf peut le casser.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "tout"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "c-test",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "TESTER avant de refermer",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Avant la prochaine leçon, trouve le modèle exact de trois téléphones de ta famille, dans les paramètres. Dans la prochaine leçon, nous réglerons les pannes de logiciel.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "suite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "prochaine",
+      "n": 2
+     },
+     "texte": "Suite : les pannes de logiciel",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

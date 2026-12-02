@@ -1,0 +1,554 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0302-quiz",
+ "pour_scene": "maraichage-scene-0302",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Où mettre les légumes juste après la récolte ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Après la récolte, où poser les paniers ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Au soleil, les légumes perdent leur eau et fanent en quelques heures.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Un sachet fermé chauffe et garde l'humidité : les légumes pourrissent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le soleil est le premier ennemi du légume récolté.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "À l'ombre et à l'air, il garde sa fraîcheur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Un sac de jute mouillé aide la laitue et le chou.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Pourquoi mettre les légumes abîmés à part ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Pourquoi séparer les légumes abîmés ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Un légume abîmé ne se vend pas plus cher : il se vend mal, ou pas du tout.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Si : laissé au milieu des beaux, un fruit pourri les gâte vite.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "La pourriture passe d'un légume à l'autre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "En triant tout de suite, tu sauves les beaux légumes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Les abîmés encore bons se mangent à la maison.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que veut dire calibrer ses légumes ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Calibrer, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Peser, c'est autre chose. Calibrer, c'est mettre ensemble les légumes de même taille.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Laver, c'est nettoyer. Calibrer, c'est ranger par taille.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "On met les gros ensemble, et les moyens ensemble.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Un tas de même taille fait sérieux et inspire confiance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "Il se vend plus vite, et souvent un peu plus cher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Comment réduire les pertes après la récolte ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Quel geste fait perdre moins de légumes ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Des paniers trop pleins écrasent les légumes du fond : ils s'abîment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Ce que tu ne peux pas vendre vite finit par s'abîmer. Récolte selon tes ventes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Récolte seulement ce que tu peux vendre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Ne tasse pas les paniers, pose les légumes doucement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Transporte tôt le matin ou le soir, aux heures fraîches.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Où mettre les légumes juste après la récolte ?",
+     "Après la récolte, où poser les paniers ?"
+    ],
+    "bonne": "À l'ombre, tout de suite",
+    "fausses": [
+     "Au soleil, pour les sécher",
+     "Dans un sachet plastique fermé"
+    ],
+    "refutations": {
+     "Au soleil, pour les sécher": "q1-n1",
+     "Dans un sachet plastique fermé": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Ombre tout de suite",
+     "Endroit aéré",
+     "Jute mouillé pour les feuilles"
+    ],
+    "pourquoi": "Juste après la récolte, on met les légumes à l'ombre, dans un endroit frais et aéré.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "à l'ombre",
+        "taille": 1.0
+       },
+       {
+        "label": "au soleil",
+        "taille": 0.3
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "ombre = fraîcheur"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Récolter",
+       "Ombre",
+       "Vendre"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi mettre les légumes abîmés à part ?",
+     "Pourquoi séparer les légumes abîmés ?"
+    ],
+    "bonne": "Un fruit pourri fait pourrir ses voisins",
+    "fausses": [
+     "Pour les vendre plus cher",
+     "Ça ne sert à rien"
+    ],
+    "refutations": {
+     "Pour les vendre plus cher": "q2-n1",
+     "Ça ne sert à rien": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Trier tout de suite",
+     "Sauver les beaux",
+     "Abîmés à part"
+    ],
+    "pourquoi": "On met les légumes abîmés à part, car un fruit pourri fait vite pourrir ses voisins.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Beaux",
+       "Petits",
+       "Abîmés"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pourri = à part"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "panier trié",
+        "taille": 1.0
+       },
+       {
+        "label": "panier mélangé",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que veut dire calibrer ses légumes ?",
+     "Calibrer, c'est quoi ?"
+    ],
+    "bonne": "Les ranger par taille",
+    "fausses": [
+     "Les peser un par un",
+     "Les laver à grande eau"
+    ],
+    "refutations": {
+     "Les peser un par un": "q3-n1",
+     "Les laver à grande eau": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Ranger par taille",
+     "Gros avec gros",
+     "Plus sérieux, mieux vendu"
+    ],
+    "pourquoi": "Calibrer, c'est ranger ses légumes par taille, pour des tas réguliers qui se vendent mieux.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "gros",
+        "taille": 1.0
+       },
+       {
+        "label": "moyens",
+        "taille": 0.7
+       },
+       {
+        "label": "petits",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "même taille = confiance"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Trier",
+       "Calibrer",
+       "Présenter"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Comment réduire les pertes après la récolte ?",
+     "Quel geste fait perdre moins de légumes ?"
+    ],
+    "bonne": "Ne pas tasser les paniers, rouler au frais",
+    "fausses": [
+     "Remplir les paniers à ras bord",
+     "Tout récolter d'un coup, même sans acheteur"
+    ],
+    "refutations": {
+     "Remplir les paniers à ras bord": "q4-n1",
+     "Tout récolter d'un coup, même sans acheteur": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Récolter juste",
+     "Ne pas tasser",
+     "Transporter au frais"
+    ],
+    "pourquoi": "Pour réduire les pertes, on récolte selon ses ventes, on ne tasse pas les paniers, et on transporte aux heures fraîches.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Récolter juste",
+       "Panier léger",
+       "Route au frais"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "panier léger",
+        "taille": 1.0
+       },
+       {
+        "label": "panier tassé",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "moins de pertes = plus d'argent"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0304",
+ "titre": "Trouver des clients et bien vendre",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-3"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Voici la dernière leçon du parcours. Tes légumes sont beaux, ton prix est juste. Aujourd'hui, tu apprends à trouver des clients et à bien vendre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "TROUVER DES CLIENTS",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "Le marché est le premier lieu de vente. Viens tôt, et installe-toi toujours au même endroit : tes clients savent où te trouver.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "marché"
+     },
+     "texte": "1. LE MARCHÉ",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.write",
+     "id": "d1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "endroit"
+     },
+     "texte": "tôt · toujours la même place",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Pense aussi à tes voisins et à ton quartier. Ils aiment acheter des légumes frais, cueillis le matin même, juste à côté de chez eux.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "voisins"
+     },
+     "texte": "2. VOISINS, QUARTIER",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Les restaurants et les maquis achètent chaque jour, et en quantité. Propose-leur un prix fixe et une livraison régulière.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "restaurants"
+     },
+     "texte": "3. RESTAURANTS, MAQUIS",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Les revendeuses achètent en gros, pour revendre au détail. Tu gagnes un peu moins par kilo, mais tu vends tout d'un coup, et tu gagnes du temps.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n4",
+     "zone": "droite",
+     "ancre": {
+      "mot": "revendeuses"
+     },
+     "texte": "4. REVENDEUSES : en gros",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Utilise WhatsApp. Envoie chaque matin une photo de tes légumes du jour, et prends les commandes à l'avance. Ainsi, tu récoltes ce qui est déjà vendu.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-wa",
+     "zone": "bas",
+     "ancre": {
+      "mot": "WhatsApp"
+     },
+     "texte": "WhatsApp : photo du jour + commandes à l'avance",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "vendu"
+     },
+     "cible": "r-wa"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde Awa avec son téléphone.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-vente-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-vente-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-vente-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "La veille au soir, elle reçoit trois commandes : deux voisines et un petit restaurant. Le matin, elle récolte juste ce qu'il faut, et livre à l'heure promise.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-vente-2",
+     "ancre": {
+      "mot": "veille"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-vente-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-vente-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Au marché, elle sert avec le sourire, donne le bon poids, et ajoute parfois un petit cadeau. Ses clientes reviennent chaque semaine.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m3-vente-3",
+     "ancre": {
+      "mot": "sourire"
+     },
+     "media": "img:recit:agriculture:maraichage-m3-vente-3",
+     "dessin": "dessin:recit:agriculture:maraichage-m3-vente-3"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Le soir, il lui reste quelques laitues qui commencent à faner. Elle baisse un peu le prix, et vend tout : mieux vaut gagner un peu que tout perdre.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "soir"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "r-vite",
+     "zone": "bas",
+     "ancre": {
+      "mot": "baisse"
+     },
+     "texte": "vendre avant que ça s'abîme",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : plusieurs sortes de clients, des commandes à l'avance, un service honnête, et vendre vite ce qui s'abîme.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "cible": "r-vite"
+    },
+    {
+     "type": "board.write",
+     "id": "c-vente",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "clients variés · commandes · honnêteté · vendre vite",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Félicitations ! Tu as terminé tout le parcours de maraîchage. Tu sais préparer ta terre, cultiver, récolter, conserver, fixer ton prix et vendre. L'examen final est maintenant disponible : passe-le quand tu te sens prêt. Bonne chance !",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "félicitations"
+     },
+     "texte": "PARCOURS TERMINÉ ! Examen final disponible",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "final"
+     },
+     "cible": "bravo"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

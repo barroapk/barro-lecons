@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0205-questions",
+ "pour_scene": "maraichage-scene-0205",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Tu peux faire de petits dessins : une tomate, un sac de fumier, une pièce. Et écrire les nombres.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Tu peux aussi demander à un proche de t'aider à écrire, ou enregistrer un message vocal sur ton téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Oui, note-les aussi, avec leur prix au marché : ils font partie de ce que ton jardin te rapporte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Ainsi, tu vois la vraie valeur de ton jardin.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Garde-le plusieurs saisons : en comparant, tu vois quel légume et quelle saison rapportent le plus.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Range-le dans un sac plastique, à l'abri de l'eau et des termites.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Je ne sais pas bien écrire, comment faire ?",
+   "titre": "Pas bien écrire ?",
+   "a_partir_de": "v1",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Dessins et nombres",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Dessin",
+       "Nombre",
+       "Date"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Un proche ou un message vocal",
+     "figure": {
+      "type": "symbole",
+      "label": "chacun sa façon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Faut-il noter les légumes que je mange ?",
+   "titre": "Les légumes mangés ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Noter aussi ce qu'on mange",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vendus",
+        "taille": 1.0
+       },
+       {
+        "label": "mangés",
+        "taille": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "La vraie valeur du jardin",
+     "figure": {
+      "type": "symbole",
+      "label": "tout compte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Combien de temps garder mon cahier ?",
+   "titre": "Garder le cahier ?",
+   "a_partir_de": "v11",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Plusieurs saisons",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Saison passée",
+       "Comparer",
+       "Mieux choisir"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "À l'abri de l'eau",
+     "figure": {
+      "type": "symbole",
+      "label": "cahier protégé"
+     }
+    }
+   ]
+  }
+ ]
+}

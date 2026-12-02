@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0201-questions",
+ "pour_scene": "maraichage-scene-0201",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "C'est fréquent le premier jour. Arrose au pied, matin et soir : en quelques jours, ils se redressent.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "S'il fait très chaud, pose quelques branches au-dessus pour leur faire un peu d'ombre les premiers jours.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Coupe un bâton à la bonne longueur, et sers-t'en comme règle pour chaque trou.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Tends une ficelle entre deux piquets : tes lignes seront bien droites.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Ressème quelques graines dans le trou vide, sans attendre trop longtemps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Vérifie aussi la profondeur : une graine trop enterrée n'arrive pas à sortir.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si mes plants fanent après le repiquage ?",
+   "titre": "Plants fanés ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Arroser au pied, matin et soir",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Faner",
+       "Arroser",
+       "Se redresser"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Un peu d'ombre au début",
+     "figure": {
+      "type": "symbole",
+      "label": "ombre légère"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Je n'ai pas de mètre, comment mesurer ?",
+   "titre": "Pas de mètre ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Un bâton comme règle",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Couper",
+       "Mesurer",
+       "Planter"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Une ficelle pour les lignes",
+     "figure": {
+      "type": "symbole",
+      "label": "lignes droites"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si un poquet ne lève pas ?",
+   "titre": "Rien ne pousse ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Ressemer le trou vide",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Vérifier",
+       "Ressemer",
+       "Arroser"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Pas trop profond",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "bonne profondeur",
+        "taille": 1.0
+       },
+       {
+        "label": "trop profond",
+        "taille": 0.3
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

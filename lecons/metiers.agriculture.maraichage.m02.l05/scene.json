@@ -1,0 +1,249 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0205",
+ "titre": "Tenir son cahier de jardin",
+ "version": 1,
+ "voix_possibles": [
+  "nicolas",
+  "henri"
+ ],
+ "zones": [
+  "titre",
+  "principal",
+  "brouillon"
+ ],
+ "controle": {
+  "pause_tactile": true,
+  "synchronisation": "reperes_mot",
+  "conserver_tableau": true
+ },
+ "sources": [
+  "maraichage:module-2"
+ ],
+ "segments": [
+  {
+   "id": "v1",
+   "texte": "Bonjour ! Un bon maraîcher ne compte pas seulement sur sa mémoire. Aujourd'hui, tu vas tenir ton cahier de jardin : un simple cahier où tu notes tout ce qui se passe au jardin.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "titre",
+     "zone": "titre",
+     "ancre": {
+      "mot": "bonjour"
+     },
+     "texte": "LE CAHIER DE JARDIN",
+     "style": "titre",
+     "animation": "ecriture_manuscrite"
+    }
+   ],
+   "definit": [
+    "maraichage:cahier_de_jardin"
+   ]
+  },
+  {
+   "id": "v2",
+   "texte": "En notant, tu sauras ce qui marche, ce qui ne marche pas, et si ton jardin te rapporte vraiment de l'argent.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "n1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "notant"
+     },
+     "texte": "NOTER = savoir si on gagne",
+     "style": "notion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "texte": "Première partie : les travaux. Note la date de chaque semis, de chaque repiquage, et le légume de chaque planche.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "p1",
+     "zone": "droite",
+     "ancre": {
+      "mot": "travaux"
+     },
+     "texte": "1. TRAVAUX : dates, légumes",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "texte": "Note aussi les problèmes : un ravageur, une maladie, un traitement. Ainsi, la saison suivante, tu sauras quoi surveiller.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "p1b",
+     "zone": "droite",
+     "ancre": {
+      "mot": "problèmes"
+     },
+     "texte": "+ problèmes et traitements",
+     "style": "explication",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "texte": "Deuxième partie : les dépenses. Note chaque franc dépensé : semences, fumier, sacs, transport, location de la parcelle.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "p2",
+     "zone": "droite",
+     "ancre": {
+      "mot": "deuxième"
+     },
+     "texte": "2. DÉPENSES",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "texte": "Troisième partie : les récoltes et les ventes. Note le jour, la quantité récoltée, ce que tu as vendu, et à quel prix.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "p3",
+     "zone": "droite",
+     "ancre": {
+      "mot": "troisième"
+     },
+     "texte": "3. RÉCOLTES ET VENTES",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "texte": "Regarde Awa remplir son cahier, un soir, après le marché.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-cahier-1",
+     "ancre": {
+      "mot": "regarde"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-cahier-1",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-cahier-1"
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "texte": "Sur ses planches de tomates, elle a dépensé, par exemple, quinze mille francs CFA : semences, fumier et transport. Elle a vendu pour quarante mille francs CFA.",
+   "commandes": [
+    {
+     "type": "recit.planche",
+     "id": "maraichage-m2-cahier-2",
+     "ancre": {
+      "mot": "dépensé"
+     },
+     "media": "img:recit:agriculture:maraichage-m2-cahier-2",
+     "dessin": "dessin:recit:agriculture:maraichage-m2-cahier-2"
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "texte": "Elle calcule : quarante mille moins quinze mille, il lui reste vingt-cinq mille francs CFA. C'est son gain sur ces planches.",
+   "commandes": [
+    {
+     "type": "recit.fin",
+     "ancre": {
+      "mot": "calcule"
+     }
+    },
+    {
+     "type": "board.write",
+     "id": "calc",
+     "zone": "bas",
+     "ancre": {
+      "mot": "calcule"
+     },
+     "texte": "40 000 − 15 000 = 25 000 FCFA",
+     "style": "repere",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "texte": "Ces prix sont des exemples : refais le calcul avec tes propres chiffres, et les prix de ton marché. Si le gain est faible, ton cahier te montre où tu perds.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "r-ex",
+     "zone": "bas",
+     "ancre": {
+      "mot": "exemples"
+     },
+     "texte": "exemple : refaire avec tes prix",
+     "style": "note",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "texte": "Retiens : dans ton cahier, les travaux, les dépenses, les récoltes et les ventes. Écris le jour même, pour ne rien oublier.",
+   "commandes": [
+    {
+     "type": "board.erase",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "cible": "r-ex"
+    },
+    {
+     "type": "board.write",
+     "id": "c-cahier",
+     "zone": "bas",
+     "ancre": {
+      "mot": "retiens"
+     },
+     "texte": "travaux · dépenses · récoltes · ventes",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "texte": "Bravo, tu as fini le deuxième module ! Avant le prochain module, ouvre ton cahier et note ta première dépense. Dans le module trois, Récolter et vendre, tu apprendras à récolter au bon moment et à bien vendre.",
+   "commandes": [
+    {
+     "type": "board.write",
+     "id": "bravo",
+     "zone": "bas",
+     "ancre": {
+      "mot": "bravo"
+     },
+     "texte": "MODULE 2 TERMINÉ ! Suite : récolter et vendre",
+     "style": "conclusion",
+     "animation": "ecriture_manuscrite"
+    },
+    {
+     "type": "board.underline",
+     "ancre": {
+      "mot": "module"
+     },
+     "cible": "bravo"
+    }
+   ],
+   "pause_apres_ms": 2000
+  }
+ ]
+}

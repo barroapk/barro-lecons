@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0202-questions",
+ "pour_scene": "maraichage-scene-0202",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Après la récolte, les tiges de mil et de sorgho font une très bonne paille. Les herbes sèches et les feuilles mortes conviennent aussi.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Évite les herbes pleines de graines : elles germeraient dans ta planche.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Oui, mais verse doucement, avec une boîte percée ou une calebasse, pour ne pas creuser la terre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "L'important, c'est de verser au pied, sans jet fort.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Quand il fait très chaud, les jeunes plants ont souvent besoin d'eau matin et soir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Plus tard, et avec de la paille, une fois par jour suffit souvent. Le test du doigt te le dira.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Où trouver de la paille ?",
+   "titre": "La paille ?",
+   "a_partir_de": "v7",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Tiges de mil, herbes sèches",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Mil",
+       "Sorgho",
+       "Feuilles mortes"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Pas d'herbes à graines",
+     "figure": {
+      "type": "symbole",
+      "label": "paille sans graines"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Peut-on arroser avec un seau ?",
+   "titre": "Avec un seau ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Verser doucement",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Seau",
+       "Calebasse",
+       "Pied du plant"
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Au pied, sans jet fort",
+     "figure": {
+      "type": "symbole",
+      "label": "doux et au pied"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Combien de fois par jour arroser ?",
+   "titre": "Combien de fois ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Jeunes plants : souvent matin et soir",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "jeunes plants",
+        "taille": 1.0
+       },
+       {
+        "label": "plants installés",
+        "taille": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Vérifier avec le doigt",
+     "figure": {
+      "type": "symbole",
+      "label": "le doigt décide"
+     }
+    }
+   ]
+  }
+ ]
+}

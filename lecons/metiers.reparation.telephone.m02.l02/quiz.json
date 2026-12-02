@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0202-quiz",
+ "pour_scene": "telephone-scene-0202",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Quel signe montre une batterie gonflée ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Comment reconnaître une batterie gonflée ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Le son n'a rien à voir avec la batterie. Une batterie gonflée pousse la coque ou l'écran.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "La lumière de l'écran ne dit rien de la batterie. On regarde si la coque se soulève.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "En gonflant, la batterie prend plus de place.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Elle pousse la coque arrière, ou l'écran vers l'extérieur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Dès ce signe, on ne charge plus et on n'utilise plus le téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Une fois le téléphone ouvert, que fais-tu en premier ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Quel est le premier geste après l'ouverture ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Décoller une batterie encore branchée, c'est risquer un court-circuit. On la déconnecte d'abord.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "On ne touche à rien d'autre avant d'avoir coupé le courant : la batterie se déconnecte en premier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "La batterie est reliée à la carte mère par une nappe.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "En soulevant son connecteur, on coupe le courant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Ensuite seulement, on peut travailler sans danger de court-circuit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que ne faut-il jamais faire à une batterie lithium ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Quel geste est interdit avec une batterie lithium ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Le carrelage ne brûle pas : c'est justement une bonne surface de travail.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Le ruban isolant protège des courts-circuits : c'est un bon geste.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Une batterie percée ou pliée peut chauffer très fort.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Elle peut alors fumer, puis prendre feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "On utilise des outils en plastique, et jamais de levier en métal.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Que faire de l'ancienne batterie ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Où va la batterie usée ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "À la poubelle, elle peut être écrasée et prendre feu. Elle va dans un point de collecte.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Au feu, une batterie peut exploser et faire une fumée toxique. Jamais au feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Même usée, une batterie garde de l'énergie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "On couvre ses contacts de ruban isolant, et on la met seule dans un sachet.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Puis on la porte à un point de collecte des déchets électroniques.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Quel signe montre une batterie gonflée ?",
+     "Comment reconnaître une batterie gonflée ?"
+    ],
+    "bonne": "La coque arrière se soulève",
+    "fausses": [
+     "Le téléphone sonne plus fort",
+     "L'écran est plus lumineux"
+    ],
+    "refutations": {
+     "Le téléphone sonne plus fort": "q1-n1",
+     "L'écran est plus lumineux": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Coque soulevée",
+     "Écran poussé",
+     "Ne plus charger"
+    ],
+    "pourquoi": "Une batterie gonflée soulève la coque arrière ou pousse l'écran : on ne charge plus le téléphone.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Batterie gonfle",
+       "Coque soulevée",
+       "Ne plus charger"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "gonflée = danger"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "batterie gonflée",
+        "taille": 1.0
+       },
+       {
+        "label": "batterie normale",
+        "taille": 0.6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Une fois le téléphone ouvert, que fais-tu en premier ?",
+     "Quel est le premier geste après l'ouverture ?"
+    ],
+    "bonne": "Déconnecter la batterie",
+    "fausses": [
+     "Décoller la batterie",
+     "Retirer l'écran"
+    ],
+    "refutations": {
+     "Décoller la batterie": "q2-n1",
+     "Retirer l'écran": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Déconnecter d'abord",
+     "Couper le courant",
+     "Puis travailler"
+    ],
+    "pourquoi": "Après l'ouverture, on déconnecte la batterie avant de toucher à quoi que ce soit.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Ouvrir",
+       "Déconnecter",
+       "Travailler"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "courant coupé"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "batterie déconnectée",
+        "taille": 1.0
+       },
+       {
+        "label": "batterie branchée",
+        "taille": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que ne faut-il jamais faire à une batterie lithium ?",
+     "Quel geste est interdit avec une batterie lithium ?"
+    ],
+    "bonne": "La percer ou la plier",
+    "fausses": [
+     "La poser sur du carrelage",
+     "Couvrir ses contacts de ruban isolant"
+    ],
+    "refutations": {
+     "La poser sur du carrelage": "q3-n1",
+     "Couvrir ses contacts de ruban isolant": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Jamais percer",
+     "Jamais plier",
+     "Outils en plastique"
+    ],
+    "pourquoi": "On ne perce jamais et on ne plie jamais une batterie lithium : elle peut prendre feu.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "ni percer, ni plier"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "batterie intacte",
+        "taille": 1.0
+       },
+       {
+        "label": "batterie percée",
+        "taille": 0.1
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Percée",
+       "Chauffe",
+       "Feu"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Que faire de l'ancienne batterie ?",
+     "Où va la batterie usée ?"
+    ],
+    "bonne": "Dans un point de collecte, contacts couverts",
+    "fausses": [
+     "À la poubelle",
+     "Au feu, pour la détruire"
+    ],
+    "refutations": {
+     "À la poubelle": "q4-n1",
+     "Au feu, pour la détruire": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Ruban isolant",
+     "Seule dans un sachet",
+     "Point de collecte"
+    ],
+    "pourquoi": "L'ancienne batterie, contacts couverts de ruban isolant, va dans un point de collecte, jamais à la poubelle.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Ruban isolant",
+       "Sachet",
+       "Point de collecte"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "jamais poubelle, jamais feu"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "collecte",
+        "taille": 1.0
+       },
+       {
+        "label": "poubelle",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

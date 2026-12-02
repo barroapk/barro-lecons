@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m02.l03",
+ "titre": "Changer un écran",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 2,
+ "ordre": 3,
+ "statut": "publiee",
+ "auteur": "claude"
+}

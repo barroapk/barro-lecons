@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m01.l03",
+ "titre": "Les outils et la sécurité",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 1,
+ "ordre": 3,
+ "statut": "publiee",
+ "auteur": "claude"
+}

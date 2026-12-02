@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0101-questions",
+ "pour_scene": "telephone-scene-0101",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Beaucoup de réparateurs ont appris en atelier, à côté d'un ancien. Ce parcours, plus un stage chez un réparateur sérieux du quartier, est un bon départ.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Chez un ancien, tu apprends les gestes, les fournisseurs et les prix du marché.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Un petit kit de tournevis de précision, avec spatules et ventouse, se trouve souvent pour quelques milliers de francs CFA. C'est un exemple : compare chez les vendeurs de ton quartier.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Commence avec le kit de base, puis achète d'autres outils avec l'argent de tes premières réparations.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Tu peux poser une copie, si tu lui dis clairement que c'est une copie : moins chère, mais souvent moins solide.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Écris le type de pièce et le prix sur un papier que tu lui donnes : pas de dispute après.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Faut-il un diplôme pour commencer ?",
+   "titre": "Un diplôme ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Apprendre puis faire un stage",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Apprendre",
+       "Stage",
+       "Atelier"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "L'ancien montre les gestes",
+     "figure": {
+      "type": "symbole",
+      "label": "apprendre à côté d'un ancien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Combien coûtent les outils de départ ?",
+   "titre": "Les outils, combien ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Un petit kit pour commencer",
+     "figure": {
+      "type": "symbole",
+      "label": "kit de base"
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Grandir avec ses gains",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Kit de base",
+       "Premiers gains",
+       "Plus d'outils"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si le client veut une pièce moins chère ?",
+   "titre": "Pièce moins chère ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Copie, oui, mais annoncée",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pièce d'origine",
+        "taille": 1.0
+       },
+       {
+        "label": "copie",
+        "taille": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Tout écrire",
+     "figure": {
+      "type": "symbole",
+      "label": "écrit = pas de dispute"
+     }
+    }
+   ]
+  }
+ ]
+}

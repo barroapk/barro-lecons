@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "metiers.reparation.telephone.m02.l04",
+ "titre": "Les pannes de logiciel",
+ "categorie": "metiers",
+ "domaine": "reparation",
+ "parcours": "telephone",
+ "module": 2,
+ "ordre": 4,
+ "statut": "publiee",
+ "auteur": "claude"
+}

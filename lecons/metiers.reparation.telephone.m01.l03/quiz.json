@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "telephone-scene-0103-quiz",
+ "pour_scene": "telephone-scene-0103",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "Pourquoi ouvrir avec une spatule en plastique ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Pour ouvrir un téléphone, pourquoi préférer le plastique ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "Une spatule ne coupe pas. Le plastique est choisi parce qu'il ne raye pas et ne perce pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Un couteau en métal raye les pièces, et il peut percer la batterie : c'est dangereux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "On glisse la spatule doucement pour décoller.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "Le plastique ne raye pas les pièces.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Surtout, il ne perce pas la batterie.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "À quoi sert le bracelet antistatique ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Pourquoi porter un bracelet antistatique ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Ce n'est pas un bijou : il évite de griller les puces avec l'électricité de ton corps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Il ne charge rien : il enlève l'électricité de ton corps, par un fil relié à la terre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Ton corps garde un peu d'électricité, sans que tu le sentes.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "Une petite décharge peut griller une puce de la carte mère.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Le bracelet, relié à la terre, enlève cette électricité.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Que ne fait-on jamais avec une batterie gonflée ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Une batterie gonflée : quels gestes sont interdits ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Jamais de charge : une batterie gonflée peut chauffer et prendre feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Appuyer ou plier une batterie gonflée peut la faire prendre feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "Une batterie gonflée peut chauffer, fumer et prendre feu.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "On éteint le téléphone, et on ne le charge pas.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "On la retire avec du plastique, puis on la garde dans le sable.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Comment ranger les vis ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Quand tu démontes, que fais-tu des vis ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "Mélangées, tu ne sais plus où va chaque vis. Une vis trop longue peut abîmer la carte mère.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Une petite vis roule et se perd vite. Range-les dans l'ordre, dans une boîte à cases.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Les vis n'ont pas toutes la même longueur.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Une vis trop longue au mauvais endroit abîme le téléphone.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Une boîte à cases, ou un dessin du téléphone, garde le bon ordre.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "Pourquoi ouvrir avec une spatule en plastique ?",
+     "Pour ouvrir un téléphone, pourquoi préférer le plastique ?"
+    ],
+    "bonne": "Le plastique ne raye pas et ne perce rien",
+    "fausses": [
+     "Parce qu'il coupe mieux",
+     "Un couteau en métal, c'est pareil"
+    ],
+    "refutations": {
+     "Parce qu'il coupe mieux": "q1-n1",
+     "Un couteau en métal, c'est pareil": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Glisser doucement",
+     "Ne raye pas",
+     "Ne perce pas la batterie"
+    ],
+    "pourquoi": "On ouvre avec une spatule en plastique, car elle ne raye pas et ne perce rien.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "spatule en plastique",
+        "taille": 1.0
+       },
+       {
+        "label": "couteau en métal",
+        "taille": 0.2
+       }
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "plastique = sécurité"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Ventouse",
+       "Spatule",
+       "Ouvert"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "À quoi sert le bracelet antistatique ?",
+     "Pourquoi porter un bracelet antistatique ?"
+    ],
+    "bonne": "Enlever l'électricité du corps",
+    "fausses": [
+     "À décorer le poignet",
+     "À charger le téléphone"
+    ],
+    "refutations": {
+     "À décorer le poignet": "q2-n1",
+     "À charger le téléphone": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Électricité du corps",
+     "Peut griller une puce",
+     "Bracelet relié à la terre"
+    ],
+    "pourquoi": "Le bracelet antistatique enlève l'électricité de ton corps, pour protéger les puces.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Corps",
+       "Bracelet",
+       "Terre"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "pas de décharge"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "avec bracelet",
+        "taille": 1.0
+       },
+       {
+        "label": "sans bracelet",
+        "taille": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Que ne fait-on jamais avec une batterie gonflée ?",
+     "Une batterie gonflée : quels gestes sont interdits ?"
+    ],
+    "bonne": "La percer, la plier ou la chauffer",
+    "fausses": [
+     "La mettre en charge pour la réparer",
+     "L'appuyer pour la faire dégonfler"
+    ],
+    "refutations": {
+     "La mettre en charge pour la réparer": "q3-n1",
+     "L'appuyer pour la faire dégonfler": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Ni percer, ni plier, ni chauffer",
+     "Pas de charge",
+     "Garder dans le sable"
+    ],
+    "pourquoi": "Une batterie gonflée, on ne la perce pas, on ne la plie pas, on ne la chauffe pas.",
+    "figures": [
+     {
+      "type": "symbole",
+      "label": "batterie gonflée = danger"
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Éteindre",
+       "Retirer au plastique",
+       "Sable"
+      ]
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "geste doux",
+        "taille": 1.0
+       },
+       {
+        "label": "percer ou plier",
+        "taille": 0.1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Comment ranger les vis ?",
+     "Quand tu démontes, que fais-tu des vis ?"
+    ],
+    "bonne": "Dans l'ordre où je les enlève",
+    "fausses": [
+     "Toutes ensemble dans la main",
+     "Sur la table, n'importe où"
+    ],
+    "refutations": {
+     "Toutes ensemble dans la main": "q4-n1",
+     "Sur la table, n'importe où": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Pas toutes pareilles",
+     "Mauvais trou = dégâts",
+     "Boîte à cases"
+    ],
+    "pourquoi": "On range les vis dans l'ordre où on les enlève, pour les remettre à la bonne place.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Enlever",
+       "Ranger dans l'ordre",
+       "Remonter"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "chaque vis à sa place"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "vis rangées",
+        "taille": 1.0
+       },
+       {
+        "label": "vis mélangées",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

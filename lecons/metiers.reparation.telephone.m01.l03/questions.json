@@ -1,0 +1,167 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0103-questions",
+ "pour_scene": "telephone-scene-0103",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "En attendant, touche souvent une partie en métal reliée à la terre avant de toucher la carte mère, et évite les tissus synthétiques.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Le bracelet ne coûte pas cher : achète-le dès que tu peux.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Non. Un tournevis trop gros abîme la tête des petites vis, et tu ne peux plus les enlever.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Prends toujours le bout qui entre exactement dans la vis, et tourne sans forcer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Éloigne les gens, et étouffe le feu avec beaucoup de sable, ou noie-le avec beaucoup d'eau. Puis reste à distance.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Ne respire pas la fumée. Quand tout est froid, garde la batterie dehors, dans le sable.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si je n'ai pas encore de bracelet antistatique ?",
+   "titre": "Pas de bracelet ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Toucher du métal relié à la terre",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Toucher le métal",
+       "Puis la carte mère"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "L'acheter vite",
+     "figure": {
+      "type": "symbole",
+      "label": "petit prix, grande protection"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Peut-on utiliser un tournevis ordinaire ?",
+   "titre": "Tournevis ordinaire ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Gros tournevis = vis abîmée",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "tournevis de précision",
+        "taille": 1.0
+       },
+       {
+        "label": "tournevis ordinaire",
+        "taille": 0.2
+       }
+      ]
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Le bon bout, sans forcer",
+     "figure": {
+      "type": "symbole",
+      "label": "bon bout"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Que faire si une batterie prend feu ?",
+   "titre": "Batterie en feu ?",
+   "a_partir_de": "v10",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Sable ou beaucoup d'eau",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Éloigner les gens",
+       "Sable ou eau",
+       "Distance"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Pas de fumée dans les poumons",
+     "figure": {
+      "type": "symbole",
+      "label": "fumée = danger"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "format": 2,
+ "scene": "maraichage-scene-0202-quiz",
+ "pour_scene": "maraichage-scene-0202",
+ "segments": [
+  {
+   "id": "f1",
+   "texte": "Bravo, c'est exactement ça !",
+   "commandes": []
+  },
+  {
+   "id": "f2",
+   "texte": "Très bien ! Tu as bien retenu.",
+   "commandes": []
+  },
+  {
+   "id": "f3",
+   "texte": "C'est excellent, bonne réponse !",
+   "commandes": []
+  },
+  {
+   "id": "f4",
+   "texte": "C'est juste, continue comme ça !",
+   "commandes": []
+  },
+  {
+   "id": "f5",
+   "texte": "Parfait ! Tu as tout compris.",
+   "commandes": []
+  },
+  {
+   "id": "f6",
+   "texte": "Oui, bien joué !",
+   "commandes": []
+  },
+  {
+   "id": "f7",
+   "texte": "Bonne réponse, tu avances bien !",
+   "commandes": []
+  },
+  {
+   "id": "f8",
+   "texte": "C'est exact ! Tu progresses vite.",
+   "commandes": []
+  },
+  {
+   "id": "r1",
+   "texte": "Pas tout à fait.",
+   "commandes": []
+  },
+  {
+   "id": "r2",
+   "texte": "Presque ! Regardons ça ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "r3",
+   "texte": "Ce n'est pas la bonne réponse, mais ce n'est pas grave.",
+   "commandes": []
+  },
+  {
+   "id": "r4",
+   "texte": "Ce n'est pas ça, mais je vais t'aider.",
+   "commandes": []
+  },
+  {
+   "id": "i1",
+   "texte": "Petit quiz, pour vérifier que tout est clair !",
+   "commandes": []
+  },
+  {
+   "id": "i2",
+   "texte": "Voyons ensemble ce que tu as retenu.",
+   "commandes": []
+  },
+  {
+   "id": "z1",
+   "texte": "Le quiz est terminé. Bravo pour tes efforts !",
+   "commandes": []
+  },
+  {
+   "id": "z2",
+   "texte": "C'est fini pour ce quiz. Tu as bien travaillé !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-1",
+   "texte": "Parfait ! Tu as tout juste. Bravo !",
+   "commandes": []
+  },
+  {
+   "id": "fin_parfait-2",
+   "texte": "C'est un sans-faute ! Je suis content de toi.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-1",
+   "texte": "C'est bien ! Regardons ensemble les petites erreurs.",
+   "commandes": []
+  },
+  {
+   "id": "fin_moyen-2",
+   "texte": "Bon travail ! Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-1",
+   "texte": "Ce n'est pas grave. On va revoir tout ça ensemble, pas à pas.",
+   "commandes": []
+  },
+  {
+   "id": "fin_faible-2",
+   "texte": "Pas de souci, c'est comme ça qu'on apprend. Voyons la correction ensemble.",
+   "commandes": []
+  },
+  {
+   "id": "q1-e1",
+   "texte": "À quel moment arroser ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-e2",
+   "texte": "Quelle est la meilleure heure pour arroser ?",
+   "commandes": []
+  },
+  {
+   "id": "q1-n1",
+   "texte": "À midi, une grande partie de l'eau s'évapore avant d'arriver aux racines.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-n2",
+   "texte": "Quand les feuilles tombent, le plant souffre déjà. On arrose avant, au bon moment.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x1",
+   "texte": "Le matin et le soir, il fait plus frais.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x2",
+   "texte": "L'eau a le temps d'entrer dans la terre avant de s'évaporer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q1-x3",
+   "texte": "Tu gagnes de l'eau, et de la fatigue.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-e1",
+   "texte": "Où faut-il verser l'eau ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-e2",
+   "texte": "Quand tu arroses, où vises-tu ?",
+   "commandes": []
+  },
+  {
+   "id": "q2-n1",
+   "texte": "Les feuilles ne boivent pas l'eau d'arrosage, et trop mouillées, elles tombent plus souvent malades.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-n2",
+   "texte": "Dans les allées, il n'y a pas de racines : c'est de l'eau perdue.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x1",
+   "texte": "Les racines sont au pied du plant, dans la terre.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x2",
+   "texte": "C'est là que l'eau est utile.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q2-x3",
+   "texte": "Une petite cuvette autour du pied garde l'eau au bon endroit.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-e1",
+   "texte": "Qu'est-ce que le paillage ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-e2",
+   "texte": "Le paillage, c'est quoi ?",
+   "commandes": []
+  },
+  {
+   "id": "q3-n1",
+   "texte": "Brûler la paille ne protège rien : le paillage, c'est laisser la paille couvrir le sol.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-n2",
+   "texte": "Les chèvres, ce n'est pas le sujet : le paillage, c'est couvrir le sol autour des plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x1",
+   "texte": "On étale de la paille, des herbes sèches ou des feuilles mortes autour des plants.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x2",
+   "texte": "Le sol reste frais et garde son humidité.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q3-x3",
+   "texte": "On arrose moins, et les mauvaises herbes poussent moins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-e1",
+   "texte": "Comment savoir s'il faut arroser ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-e2",
+   "texte": "Quel test simple montre que la terre a soif ?",
+   "commandes": []
+  },
+  {
+   "id": "q4-n1",
+   "texte": "En saison sèche, le ciel ne t'aide pas. C'est la terre qu'il faut toucher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-n2",
+   "texte": "Trop d'eau, c'est de l'eau perdue, et les racines peuvent pourrir.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x1",
+   "texte": "Enfonce un doigt dans la terre, près du plant.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x2",
+   "texte": "Si elle est sèche sous la surface, il est temps d'arroser.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "q4-x3",
+   "texte": "Si elle est encore humide, tu peux attendre.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "quiz": {
+  "questions_par_quiz": 3,
+  "felicitations": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8"
+  ],
+  "erreurs": [
+   "r1",
+   "r2",
+   "r3",
+   "r4"
+  ],
+  "intro": [
+   "i1",
+   "i2"
+  ],
+  "fin": [
+   "z1",
+   "z2"
+  ],
+  "fin_parfait": [
+   "fin_parfait-1",
+   "fin_parfait-2"
+  ],
+  "fin_moyen": [
+   "fin_moyen-1",
+   "fin_moyen-2"
+  ],
+  "fin_faible": [
+   "fin_faible-1",
+   "fin_faible-2"
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "enonces": [
+     "q1-e1",
+     "q1-e2"
+    ],
+    "textes_enonces": [
+     "À quel moment arroser ?",
+     "Quelle est la meilleure heure pour arroser ?"
+    ],
+    "bonne": "Tôt le matin ou le soir",
+    "fausses": [
+     "À midi, en plein soleil",
+     "Seulement quand les feuilles tombent"
+    ],
+    "refutations": {
+     "À midi, en plein soleil": "q1-n1",
+     "Seulement quand les feuilles tombent": "q1-n2"
+    },
+    "explications": [
+     "q1-x1",
+     "q1-x2",
+     "q1-x3"
+    ],
+    "retenir": [
+     "Matin ou soir",
+     "Moins d'évaporation",
+     "Moins de fatigue"
+    ],
+    "pourquoi": "On arrose tôt le matin ou le soir, quand l'eau s'évapore moins.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau gardée le matin",
+        "taille": 1.0
+       },
+       {
+        "label": "eau gardée à midi",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Matin",
+       "Midi : non",
+       "Soir"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "fraîcheur = eau gardée"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "enonces": [
+     "q2-e1",
+     "q2-e2"
+    ],
+    "textes_enonces": [
+     "Où faut-il verser l'eau ?",
+     "Quand tu arroses, où vises-tu ?"
+    ],
+    "bonne": "Au pied des plants",
+    "fausses": [
+     "Sur les feuilles",
+     "Dans les allées"
+    ],
+    "refutations": {
+     "Sur les feuilles": "q2-n1",
+     "Dans les allées": "q2-n2"
+    },
+    "explications": [
+     "q2-x1",
+     "q2-x2",
+     "q2-x3"
+    ],
+    "retenir": [
+     "Au pied",
+     "Là où sont les racines",
+     "Une cuvette aide"
+    ],
+    "pourquoi": "On verse l'eau au pied des plants, là où sont les racines.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Arrosoir",
+       "Pied",
+       "Racines"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "au pied"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "eau au pied",
+        "taille": 1.0
+       },
+       {
+        "label": "eau sur les feuilles",
+        "taille": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "enonces": [
+     "q3-e1",
+     "q3-e2"
+    ],
+    "textes_enonces": [
+     "Qu'est-ce que le paillage ?",
+     "Le paillage, c'est quoi ?"
+    ],
+    "bonne": "Couvrir le sol de paille",
+    "fausses": [
+     "Brûler la paille sur la planche",
+     "Donner la paille aux chèvres"
+    ],
+    "refutations": {
+     "Brûler la paille sur la planche": "q3-n1",
+     "Donner la paille aux chèvres": "q3-n2"
+    },
+    "explications": [
+     "q3-x1",
+     "q3-x2",
+     "q3-x3"
+    ],
+    "retenir": [
+     "Couvrir le sol",
+     "Garde l'humidité",
+     "Moins d'arrosage"
+    ],
+    "pourquoi": "Le paillage, c'est couvrir le sol de paille pour garder l'humidité.",
+    "figures": [
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "sol couvert",
+        "taille": 1.0
+       },
+       {
+        "label": "sol nu",
+        "taille": 0.4
+       }
+      ]
+     },
+     {
+      "type": "frise",
+      "etapes": [
+       "Paille",
+       "Sol frais",
+       "Moins d'eau"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "paille = humidité gardée"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "enonces": [
+     "q4-e1",
+     "q4-e2"
+    ],
+    "textes_enonces": [
+     "Comment savoir s'il faut arroser ?",
+     "Quel test simple montre que la terre a soif ?"
+    ],
+    "bonne": "Le test du doigt",
+    "fausses": [
+     "Regarder le ciel",
+     "Arroser jusqu'à inonder l'allée"
+    ],
+    "refutations": {
+     "Regarder le ciel": "q4-n1",
+     "Arroser jusqu'à inonder l'allée": "q4-n2"
+    },
+    "explications": [
+     "q4-x1",
+     "q4-x2",
+     "q4-x3"
+    ],
+    "retenir": [
+     "Enfoncer un doigt",
+     "Sec dessous = arroser",
+     "Humide = attendre"
+    ],
+    "pourquoi": "On enfonce un doigt dans la terre : si elle est sèche sous la surface, on arrose.",
+    "figures": [
+     {
+      "type": "frise",
+      "etapes": [
+       "Toucher",
+       "Sentir",
+       "Arroser ou attendre"
+      ]
+     },
+     {
+      "type": "symbole",
+      "label": "le doigt dit tout"
+     },
+     {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "arrosage juste",
+        "taille": 1.0
+       },
+       {
+        "label": "arrosage au hasard",
+        "taille": 0.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "scene": "maraichage-scene-0203-questions",
+ "pour_scene": "maraichage-scene-0203",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Commence un nouveau tas chaque mois, et ramasse le fumier chez les éleveurs voisins.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "En attendant, garde ton compost pour les légumes les plus gourmands, comme la tomate et le chou.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Certains maraîchers l'utilisent, mais demande la bonne dose au technicien agricole : trop d'engrais brûle les plants et coûte cher.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Le compost reste la base : il nourrit la terre pour longtemps, et il ne coûte presque rien.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Partage ta planche en trois morceaux, et fais tourner tes légumes d'un morceau à l'autre chaque saison.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Note dans ton cahier quel légume était où, pour ne pas te tromper.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Je n'ai pas assez de compost, que faire ?",
+   "titre": "Pas assez de compost ?",
+   "a_partir_de": "v2",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Un nouveau tas chaque mois",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Ramasser",
+       "Composter",
+       "Étaler"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "D'abord tomate et chou",
+     "figure": {
+      "type": "symbole",
+      "label": "priorité aux gourmands"
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Puis-je utiliser de l'engrais chimique ?",
+   "titre": "Engrais chimique ?",
+   "a_partir_de": "v4",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Dose donnée par le technicien",
+     "figure": {
+      "type": "symbole",
+      "label": "jamais au hasard"
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Le compost reste la base",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "compost",
+        "taille": 1.0
+       },
+       {
+        "label": "engrais seul",
+        "taille": 0.5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "J'ai une seule planche, comment faire la rotation ?",
+   "titre": "Une seule planche ?",
+   "a_partir_de": "v6",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Partager en trois morceaux",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Morceau un",
+       "Morceau deux",
+       "Morceau trois"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Noter pour ne pas se tromper",
+     "figure": {
+      "type": "symbole",
+      "label": "noter"
+     }
+    }
+   ]
+  }
+ ]
+}

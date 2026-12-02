@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "scene": "telephone-scene-0302-questions",
+ "pour_scene": "telephone-scene-0302",
+ "intro": [
+  "b1",
+  "b2",
+  "b3"
+ ],
+ "outro": [
+  "o1",
+  "o2"
+ ],
+ "segments": [
+  {
+   "id": "b1",
+   "texte": "Bonne question !",
+   "commandes": []
+  },
+  {
+   "id": "b2",
+   "texte": "Ah, très bonne question. Regardons ça.",
+   "commandes": []
+  },
+  {
+   "id": "b3",
+   "texte": "Je t'explique tout de suite.",
+   "commandes": []
+  },
+  {
+   "id": "o1",
+   "texte": "Très bien. Reprenons le cours.",
+   "commandes": []
+  },
+  {
+   "id": "o2",
+   "texte": "Parfait, on continue là où on s'était arrêtés.",
+   "commandes": []
+  },
+  {
+   "id": "qa-r1",
+   "texte": "Explique-lui calmement le prix de la pièce et celui du travail. Un client qui comprend accepte plus facilement.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qa-r2",
+   "texte": "Tu peux proposer une pièce moins chère, en disant clairement qu'elle dure souvent moins longtemps.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r1",
+   "texte": "Beaucoup de réparateurs le font gratuitement si le client accepte la réparation. C'est un bon moyen d'attirer des clients.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qb-r2",
+   "texte": "Si le diagnostic est long et que le client refuse la réparation, un petit prix est juste. Annonce-le avant de commencer.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r1",
+   "texte": "Arrête-toi et appelle le client. Explique la nouvelle panne et donne un nouveau devis.",
+   "commandes": [],
+   "debit": "-8%"
+  },
+  {
+   "id": "qc-r2",
+   "texte": "Ne répare jamais sans son accord : il pourrait refuser de payer, et il aurait raison.",
+   "commandes": [],
+   "debit": "-8%"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qa",
+   "texte": "Et si le client trouve mon prix trop cher ?",
+   "titre": "Trop cher ?",
+   "a_partir_de": "v3",
+   "reponses": [
+    {
+     "id": "qa-r1",
+     "retenir": "Expliquer pièce et travail",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Pièce",
+       "Travail",
+       "Total"
+      ]
+     }
+    },
+    {
+     "id": "qa-r2",
+     "retenir": "Proposer un autre choix, honnêtement",
+     "figure": {
+      "type": "comparaison",
+      "items": [
+       {
+        "label": "pièce de qualité",
+        "taille": 1.0
+       },
+       {
+        "label": "pièce moins chère",
+        "taille": 0.6
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qb",
+   "texte": "Faut-il faire payer le diagnostic ?",
+   "titre": "Payer le diagnostic ?",
+   "a_partir_de": "v5",
+   "reponses": [
+    {
+     "id": "qb-r1",
+     "retenir": "Souvent gratuit si on répare",
+     "figure": {
+      "type": "symbole",
+      "label": "diagnostic offert"
+     }
+    },
+    {
+     "id": "qb-r2",
+     "retenir": "Annoncer le prix avant",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Annoncer",
+       "Chercher",
+       "Payer"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "qc",
+   "texte": "Et si je découvre une autre panne pendant la réparation ?",
+   "titre": "Une autre panne ?",
+   "a_partir_de": "v8",
+   "reponses": [
+    {
+     "id": "qc-r1",
+     "retenir": "Arrêter et prévenir",
+     "figure": {
+      "type": "frise",
+      "etapes": [
+       "Arrêter",
+       "Appeler",
+       "Nouveau devis"
+      ]
+     }
+    },
+    {
+     "id": "qc-r2",
+     "retenir": "Jamais sans accord",
+     "figure": {
+      "type": "symbole",
+      "label": "accord d'abord"
+     }
+    }
+   ]
+  }
+ ]
+}
